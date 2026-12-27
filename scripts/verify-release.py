@@ -135,8 +135,10 @@ def compare(path, expected, actual):
     # Keep full original addresses in the local content fingerprint.
     if '/cdn-cgi/l/email-protection' in str(actual['links']) or '[email protected]' in actual['body']:
         def normalize(page):
-            return dict(page, body=re.sub(r'[\w.+-]+@dearpassengers\.net|\[email\s+protected\]',
-                                          '<mail>', page['body'], flags=re.I),
+            body = re.sub(r'[\w.+-]+@dearpassengers\.net|\[email\s+protected\]',
+                          '<mail>', page['body'], flags=re.I)
+            # Wrapping a plain address in an anchor splits the text before a period.
+            return dict(page, body=body.replace('<mail> .', '<mail>.'),
                         links=[s for s in page['links'] if not s.startswith(
                             ('mailto:', ORIGIN + '/cdn-cgi/l/email-protection'))])
         expected, actual = normalize(expected), normalize(actual)
