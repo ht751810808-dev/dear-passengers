@@ -121,6 +121,9 @@ export default function PortugueseGuidePage({
               <span className="kicker">{section.kicker}</span><h2><RichText text={section.heading} /></h2>
               {section.paragraphs.map((paragraph, index) => <p key={index}><RichText text={paragraph} /></p>)}
               {section.bullets && <ul>{section.bullets.map((item) => <li key={item}><RichText text={item} /></li>)}</ul>}
+              {guide.slug === 'dear-passengers-data-de-lancamento' && section.id === 'preco-plataformas' && (
+                <p>Veja como conferir o <Link href="/pt-br/dear-passengers-preco/">preço em reais</Link> e o que se sabe sobre <Link href="/pt-br/dear-passengers-ps5/">Dear Passengers no PS5</Link>.</p>
+              )}
             </section>)}
             <section id="busca-brasileira">
               <span className="kicker">CONTEXTO DE BUSCA NO BRASIL</span><h2>Por que usamos “{guide.keyword}”?</h2>
@@ -129,7 +132,7 @@ export default function PortugueseGuidePage({
             <section id="verificacao">
               <span className="kicker">MÉTODO DE VERIFICAÇÃO</span><h2>Como verificamos informações sobre {guide.keyword}?</h2>
               <p>Primeiro conferimos a página oficial da Steam para plataforma, janela de lançamento, modos de jogo, idiomas e hardware. Entrevistas diretas com a FLEXUS ajudam a entender planos de desenvolvimento, mas “planejado” não significa “disponível”. A mesma afirmação repetida por vários sites não se torna confirmação quando todos deixam de indicar a origem.</p>
-              <p>“Confirmado” é o dado expresso em fonte primária. “Observação” descreve apenas o que uma imagem ou um vídeo oficial realmente mostra. “Plano” é uma meta da desenvolvedora e pode mudar. “Não informado” é a resposta correta para preço, dia exato, limite de jogadores, consoles e outros detalhes ainda não anunciados.</p>
+              <p>“Confirmado” é o dado expresso em fonte primária. “Observação” descreve apenas o que uma imagem ou um vídeo oficial realmente mostra. “Plano” é uma meta da desenvolvedora e pode mudar. “Não informado” é a resposta correta para preço, dia exato, salas para mais de quatro pessoas, consoles e outros detalhes ainda não anunciados.</p>
               <p><RichText text="DearPassengers.net é um guia independente e não tem vínculo com FLEXUS, Valve ou Steam. Imagens oficiais são usadas em contexto editorial e pertencem a seus titulares. Uma correção com fonte pode ser enviada pela [[/pt-br/contato/|página de contato em português]]; quando um fato compartilhado muda, revisamos também as versões em outros idiomas." /></p>
             </section>
             <section id="perguntas"><span className="kicker">PERGUNTAS FREQUENTES</span><h2>Dúvidas sobre {guide.keyword}</h2><p>As respostas usam vocabulário brasileiro natural. Uma lacuna oficial não é preenchida com palpite para parecer completa.</p><FAQ items={guide.faqs} /></section>

@@ -164,6 +164,12 @@ const czechPaths = [
 // The launch review covered the guides and two localized editorial examples.
 const scheduleReview = '2026-12-27';
 const guidePaths = [
+  '/dear-passengers-roblox/',
+  '/pt-br/dear-passengers-preco/',
+  '/it/dear-passengers-ps5/',
+  '/pt-br/dear-passengers-ps5/',
+  '/es/dear-passengers-ps5/',
+  '/fr/dear-passengers-date-de-sortie/',
   '/',
   '/game-dear-passengers/',
   '/dear-passengers-steam/',

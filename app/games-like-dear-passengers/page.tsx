@@ -364,10 +364,9 @@ export default function GamesLikePage() {
                   <div role="row"><strong role="cell">Dear Passengers public demo</strong><span role="cell">Wait for FLEXUS</span><span role="cell">No public download yet</span></div>
                 </div>
                 <p>
-                  The map prevents a common mistake: treating “friendslop” as a complete specification. Dear Passengers
-                  may share social energy with popular co-op games, but Dear Passengers still needs its own evidence for
-                  controls, player count, voice, routes, progression, and solo automation. Similar games can fill the
-                  waiting period; they cannot confirm those product details.
+                  FLEXUS confirms up to four players and progression between flights in Dear Passengers. Details such as
+                  support for larger groups, voice range, routes, progression rewards and solo assistance still need
+                  confirmation. How other co-op games handle those features tells you what to expect from those games only.
                 </p>
               </section>
 

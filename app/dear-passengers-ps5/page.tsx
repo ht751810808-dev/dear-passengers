@@ -22,7 +22,7 @@ export const metadata: Metadata = {
     languages: {
       en: '/dear-passengers-ps5/',
       de: '/de/dear-passengers-ps5/',
-      tr: '/tr/dear-passengers-ps5/',
+      tr: '/tr/dear-passengers-ps5/', it: '/it/dear-passengers-ps5/', es: '/es/dear-passengers-ps5/', 'pt-BR': '/pt-br/dear-passengers-ps5/',
       'x-default': '/dear-passengers-ps5/',
     },
   },

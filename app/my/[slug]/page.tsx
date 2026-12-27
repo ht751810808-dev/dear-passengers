@@ -36,7 +36,10 @@ export function generateMetadata({ params }: { params: { slug: string } }): Meta
   if (russian) languages.ru = `/ru/${russian.slug}/`;
   const czech = czechGuideByEnglishPath.get(guide.englishPath);
   if (czech) languages.cs = `/cs/${czech.slug}/`;
-  if (guide.englishPath === '/dear-passengers-release-date/') languages.it = '/it/dear-passengers-data-di-uscita/';
+  if (guide.englishPath === '/dear-passengers-release-date/') {
+    languages.it = '/it/dear-passengers-data-di-uscita/';
+    languages.fr = '/fr/dear-passengers-date-de-sortie/';
+  }
   return {
     title: { absolute: guide.title },
     description: guide.description,

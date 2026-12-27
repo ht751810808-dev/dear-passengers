@@ -562,7 +562,7 @@ export const germanGuides: GermanGuide[] = [
         'Community-Wünsche, Tags und Vergleiche sind keine Produktfelder. Sie zeigen Nachfrage oder Genre-Einordnung. Wenn Nutzer Voice-Chat wünschen, bestätigt das nur die Frage. Wenn Steam-Nutzer einen Tag hinzufügen, ist er nicht automatisch eine Entwicklerentscheidung.'
       ]},
       { id: 'modi', kicker: 'SPIELMODI', heading: 'Solo und Online-Koop sind bestätigt', paragraphs: [
-        'Steam führt Einzelspieler und Online-Koop. Das sind zwei bestätigte Dear Passengers Features. Online-Koop wird ausdrücklich mit Freunden beschrieben, und die Grundidee verteilt Arbeit zwischen Cockpit und Kabine. Eine maximale Spielerzahl wird nicht genannt. Sichtbare Figuren im Trailer dürfen nicht zu einer Zahl addiert werden.',
+        'Steam führt Einzelspieler und Online-Koop. Das sind zwei bestätigte Dear Passengers Features. Online-Koop wird ausdrücklich mit Freunden beschrieben, und die Grundidee verteilt Arbeit zwischen Cockpit und Kabine. FLEXUS nennt in den Antworten vom 2. Oktober ein aktuelles Maximum von vier Personen pro Gruppe. Auch zu zweit könnt ihr spielen.',
         'Für den Online-Koop nennt FLEXUS bis zu vier Personen, Einladungen, Raumcodes und einen entfernungsabhängigen Sprachchat. Lokaler Koop, Splitscreen, Crossplay, öffentliche Lobbys und ein Serverbrowser sind noch nicht bestätigt.',
         'Beim Einzelspieler ist offen, wie mehrere Rollen funktionieren. KI-Crew, Rollenwechsel und vereinfachte Aufgaben wären mögliche Lösungen, aber keine bestätigten Dear Passengers Features. [[/de/dear-passengers-spielerzahl/|Der Spielerzahl-Guide]] verfolgt Multiplayerdetails separat.'
       ]},
@@ -729,7 +729,7 @@ export const germanGuides: GermanGuide[] = [
     englishPath: '/games-like-dear-passengers/',
     keyword: 'Spiele wie Dear Passengers',
     title: 'Spiele wie Dear Passengers: Koop-Chaos im Vergleich',
-    description: 'Spiele wie Dear Passengers: Koop-Titel mit Physik, Crew-Aufgaben und gemeinsamem Chaos fair vergleichen – darunter R.E.P.O., Lethal Company und PlateUp!.',
+    description: 'Spiele wie Dear Passengers: Koop-Titel mit Physik, Crew-Aufgaben und gemeinsamem Chaos fair vergleichen – darunter R.E.P.O., Lethal Company und PlateUp!',
     eyebrow: 'DEUTSCHER KOOP-VERGLEICH · STAND 27.12.2026',
     h1: 'Spiele wie Dear Passengers:',
     h1Accent: 'Koop, Physik und Crew-Chaos',

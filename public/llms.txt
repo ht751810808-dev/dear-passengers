@@ -4,6 +4,8 @@
 
 Steam lists a planned Windows PC release in Q1 2027, from January through March. As of December 27, 2026, the store has no exact day, price, public demo download or open Playtest signup. FLEXUS described a current limit of four players and plans for closed tests in its October 2 Q&A.
 
+The Roblox experience Dear Passengers Chaos by SurvivalMbGames (place 123652716967642) and FLYFISH's Dear Passengers: Airline Chaos (Steam 5303060) are separate products. Their prices and release dates do not apply to FLEXUS.
+
 ## Official sources
 
 - [FLEXUS on Steam](https://store.steampowered.com/app/4534960/Dear_Passengers/)
@@ -11,6 +13,8 @@ Steam lists a planned Windows PC release in Q1 2027, from January through March.
 
 ## Independent guides
 
+- [Compare Steam listings by app ID](https://dearpassengers.net/dear-passengers-steam/#compare-games)
+- [Roblox creator and place ID](https://dearpassengers.net/dear-passengers-roblox/)
 - [Game overview](https://dearpassengers.net/)
 - [Release window and changes](https://dearpassengers.net/dear-passengers-release-date/)
 - [Demo and playtest availability](https://dearpassengers.net/dear-passengers-demo/)
@@ -21,8 +25,16 @@ Steam lists a planned Windows PC release in Q1 2027, from January through March.
 
 The browser game Cabin Crisis is a fan project. Its features and availability are separate from the official game.
 
+## Platform and price guides
+
+- [PS5 in Italia](https://dearpassengers.net/it/dear-passengers-ps5/)
+- [PS5 en España](https://dearpassengers.net/es/dear-passengers-ps5/)
+- [PS5 no Brasil](https://dearpassengers.net/pt-br/dear-passengers-ps5/)
+- [Preço em reais](https://dearpassengers.net/pt-br/dear-passengers-preco/)
+
 ## Local release guides
 
+- [Français](https://dearpassengers.net/fr/dear-passengers-date-de-sortie/)
 - [العربية](https://dearpassengers.net/ar/dear-passengers-release/)
 - [Deutsch](https://dearpassengers.net/de/dear-passengers-release/)
 - [Türkçe](https://dearpassengers.net/tr/dear-passengers-cikis-tarihi/)

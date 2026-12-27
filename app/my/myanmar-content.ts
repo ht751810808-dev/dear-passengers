@@ -701,7 +701,7 @@ export const myanmarGuides: MyanmarGuide[] = [
     heroImage: '/images/hero-bg.webp',
     heroAlt: 'Dear Passengers နှင့်ဆင်တူသော co-op ဂိမ်းများ လမ်းညွှန်အတွက် cabin ပုံ',
     confirmed: ['Online co-op', 'Passenger နှင့် object physics', 'တစ်ပြိုင်နက် တာဝန်များ', 'Risk အတွက် reward ပိုများခြင်း'],
-    unknown: ['Final pace နှင့် difficulty', 'Progression နှင့် replayability', 'လေးဦးထက်ပိုသော အဖွဲ့များအတွက် ပံ့ပိုးမှု', 'Price နှင့် public reception'],
+    unknown: ['Final pace နှင့် difficulty', 'တိုးတက်မှုစနစ် အသေးစိတ်နှင့် replayability', 'လေးဦးထက်ပိုသော အဖွဲ့များအတွက် ပံ့ပိုးမှု', 'Price နှင့် public reception'],
     sections: [
       {
         id: 'criteria',

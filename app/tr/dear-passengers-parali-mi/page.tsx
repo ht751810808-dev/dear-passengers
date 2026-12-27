@@ -18,7 +18,7 @@ const faqs = [
 export const metadata: Metadata = {
   title: { absolute: 'Dear Passengers Paralı mı? Fiyat ve Ücretsiz Durumu' },
   description: 'Dear Passengers paralı mı? Steam fiyatını, Free to Play etiketini, Türkiye tutarını, sürümleri ve resmî iş modeli kanıtını kontrol edin.',
-  alternates: { canonical: '/tr/dear-passengers-parali-mi/', languages: { en: '/dear-passengers-price/', es: '/es/precio-de-dear-passengers/', cs: '/cs/cena-dear-passengers/', it: '/it/prezzo-di-dear-passengers/', tr: '/tr/dear-passengers-parali-mi/', 'x-default': '/dear-passengers-price/' } },
+  alternates: { canonical: '/tr/dear-passengers-parali-mi/', languages: { en: '/dear-passengers-price/', es: '/es/precio-de-dear-passengers/', cs: '/cs/cena-dear-passengers/', it: '/it/prezzo-di-dear-passengers/', tr: '/tr/dear-passengers-parali-mi/', 'pt-BR': '/pt-br/dear-passengers-preco/', 'x-default': '/dear-passengers-price/' } },
   openGraph: { title: 'Dear Passengers Paralı mı? Resmî Fiyat Durumu', description: 'Steam’de fiyat, ücretsiz lisans ve Türkiye tutarı henüz yayımlanmadı.', url: PAGE_URL, locale: 'tr_TR', type: 'article', images: [{ url: '/images/og-image.png', width: 1200, height: 630, alt: 'Dear Passengers paralı mı sorusu için Türkiye fiyat durum panosu' }] },
   twitter: { card: 'summary_large_image', title: 'Dear Passengers Paralı mı? Fiyat Durumu', description: 'Kullanıcı etiketi ile resmî mağaza fiyatını ayıran Türkçe kontrol.', images: ['/images/og-image.png'] },
 };

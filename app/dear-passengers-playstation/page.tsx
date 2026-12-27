@@ -346,8 +346,8 @@ export default function PlayStationPage() {
                 <span className="kicker">PLAY MODES</span>
                 <h2>Dear Passengers PlayStation Co-op, Local Play and Crossplay</h2>
                 <p>
-                  Steam confirms single-player and online co-op for Windows, but the maximum crew size remains
-                  unpublished. Those labels do not establish Dear Passengers PlayStation matchmaking, invites, voice
+                  Steam confirms single-player for Windows. FLEXUS confirms online co-op for up to four people.
+                  These details alone do not establish Dear Passengers PlayStation matchmaking, invites, voice
                   chat, private lobbies or account requirements. Sony network behavior needs a platform-specific
                   statement.
                 </p>

@@ -1,4 +1,5 @@
 import type { Metadata } from 'next';
+import Link from 'next/link';
 import PriceGuidePage from '@/components/PriceGuidePage';
 
 const PAGE_URL = 'https://dearpassengers.net/it/prezzo-di-dear-passengers/';
@@ -14,7 +15,7 @@ const faqs = [
 export const metadata: Metadata = {
   title: { absolute: 'Prezzo di Dear Passengers: costo e stato su Steam' },
   description: 'Il prezzo di Dear Passengers non ha ancora una cifra. Verifica costo in euro, Free to Play, edizioni, preordine, sconti e fonte ufficiale Steam.',
-  alternates: { canonical: '/it/prezzo-di-dear-passengers/', languages: { en: '/dear-passengers-price/', es: '/es/precio-de-dear-passengers/', cs: '/cs/cena-dear-passengers/', it: '/it/prezzo-di-dear-passengers/', tr: '/tr/dear-passengers-parali-mi/', 'x-default': '/dear-passengers-price/' } },
+  alternates: { canonical: '/it/prezzo-di-dear-passengers/', languages: { en: '/dear-passengers-price/', es: '/es/precio-de-dear-passengers/', cs: '/cs/cena-dear-passengers/', it: '/it/prezzo-di-dear-passengers/', tr: '/tr/dear-passengers-parali-mi/', 'pt-BR': '/pt-br/dear-passengers-preco/', 'x-default': '/dear-passengers-price/' } },
   openGraph: { title: 'Prezzo di Dear Passengers: stato ufficiale', description: 'Guida italiana a costo, modello commerciale e valori regionali ancora mancanti.', url: PAGE_URL, locale: 'it_IT', type: 'article', images: [{ url: '/images/og-image.png', width: 1200, height: 630, alt: 'Guida italiana al prezzo di Dear Passengers' }] },
 };
 const articleSchema = { '@context': 'https://schema.org', '@type': 'Article', inLanguage: 'it-IT', headline: 'Prezzo di Dear Passengers: costo e stato su Steam', mainEntityOfPage: PAGE_URL, datePublished: '2026-08-27', dateModified: '2026-12-27', author: { '@type': 'Organization', name: 'Redazione italiana di DearPassengers.net' }, publisher: { '@type': 'Organization', name: 'DearPassengers.net', url: 'https://dearpassengers.net/' }, citation: [STEAM_URL, COMMUNITY_URL] };
@@ -36,7 +37,7 @@ export default function ItalianPricePage() { return <>
     sections={[
       { id: 'risposta', kicker: 'RISPOSTA DIRETTA', heading: 'Quanto costerà Dear Passengers?', paragraphs: [<><strong>Il prezzo di Dear Passengers non ha un numero ufficiale.</strong> Un moderatore ha scritto che sarà in linea con giochi simili del genere, senza indicare una fascia. I confronti con altri titoli sono quindi stime e non un annuncio numerico di FLEXUS.</>]},
       { id: 'gratis', kicker: 'MODELLO COMMERCIALE', heading: 'Il prezzo di Dear Passengers sarà gratuito?', paragraphs: [<>Free to Play compare tra i tag popolari creati dagli utenti. Non rende nullo il prezzo di Dear Passengers: mancano licenza gratuita e installazione. Neppure un importo a pagamento è confermato, perché non esiste un riquadro d’acquisto.</>]},
-      { id: 'euro', kicker: 'MERCATO ITALIANO', heading: 'Prezzo di Dear Passengers in euro', paragraphs: [<>Non esiste un prezzo di Dear Passengers in euro o altre valute. Steam può usare valori regionali e imposte locali, quindi una conversione anticipata sarebbe fuorviante. Il valore verrà registrato dalla scheda italiana ufficiale.</>]},
+      { id: 'euro', kicker: 'MERCATO ITALIANO', heading: 'Prezzo di Dear Passengers in euro', paragraphs: [<>Non esiste un prezzo di Dear Passengers in euro o altre valute. Steam può usare valori regionali e imposte locali, quindi una conversione anticipata sarebbe fuorviante. Una <Link href="/it/dear-passengers-ps5/" hrefLang="it">versione per PS5</Link> non è stata annunciata.</>]},
       { id: 'verifica', kicker: 'VERIFICA', heading: 'Come verificare il prezzo di Dear Passengers', paragraphs: [<>Apri <a href={STEAM_URL} target="_blank" rel="noopener noreferrer">Steam App 4534960</a>, controlla FLEXUS e cerca il riquadro di acquisto. La <a href={COMMUNITY_URL} target="_blank" rel="noopener noreferrer">discussione ufficiale</a> dà solo un orientamento. Key e preordini non autorizzati non fissano il prezzo di Dear Passengers.</>]},
     ]}
     faqsHeading="Domande sul prezzo di Dear Passengers" faqs={faqs} sourcesHeading="Fonti del prezzo di Dear Passengers"

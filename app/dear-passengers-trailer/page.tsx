@@ -376,7 +376,7 @@ export default function DearPassengersTrailerPage() {
                 <div className="fact-callout">
                   <span>TRAILER-SAFE SUMMARY</span>
                   <strong>Choose · Fly · Serve · Contain · Arrive</strong>
-                  <p>The exact scoring, progression, mission order, and failure conditions remain unannounced.</p>
+                  <p>FLEXUS confirms progression between flights. Rewards, scoring, mission order and failure conditions remain unannounced.</p>
                 </div>
               </section>
 

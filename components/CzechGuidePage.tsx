@@ -113,7 +113,7 @@ export default function CzechGuidePage({ guide, canonicalPath }: { guide: CzechG
             <section id="verification">
               <span className="kicker">METODA OVĚŘENÍ</span><h2>Jak ověřujeme informace o Dear Passengers?</h2>
               <p>Nejdříve kontrolujeme českou kartu Steam: platformu, okno vydání, režimy, jazyky a požadavky na PC. Přímá vyjádření a rozhovory FLEXUS doplňují plány, ale plán nepovažujeme za hotovou funkci. Diskuse a sociální sítě používáme k hledání otázek publika, nikoli jako náhradu odpovědi vývojáře.</p>
-              <p>„Potvrzeno“ znamená přímý údaj primárního zdroje. „Pozorování“ popisuje pouze to, co je vidět v oficiálním videu nebo obrázku. „Plán“ se může změnit. „Nezveřejněno“ je přesná odpověď pro cenu, den vydání, počet hráčů, češtinu a další chybějící údaje.</p>
+              <p>„Potvrzeno“ znamená přímý údaj primárního zdroje. „Pozorování“ popisuje pouze to, co je vidět v oficiálním videu nebo obrázku. „Plán“ se může změnit. „Nezveřejněno“ je přesná odpověď pro cenu, den vydání, hru ve více než čtyřech, češtinu a další chybějící údaje.</p>
               <p>DearPassengers.net je nezávislý neoficiální průvodce bez spojení s FLEXUS, Valve nebo Steamem. Oficiální obrázky citujeme v redakčním kontextu a patří jejich vlastníkům. Opravu doloženou zdrojem lze poslat přes <Link href="/contact" hrefLang="en">kontaktní stránku</Link>.</p>
             </section>
             <section id="faq"><span className="kicker">ČASTÉ OTÁZKY</span><h2>Otázky k tématu {guide.keyword}</h2><p>Odpovědi používají přirozenou češtinu a nevyplňují neznámé údaje dohady.</p><FAQ items={guide.faqs} /></section>

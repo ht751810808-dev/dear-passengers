@@ -77,7 +77,7 @@ const faqs: FaqItem[] = [
   {
     question: 'Can I download the Dear Passengers demo?',
     answer:
-      'Not yet. FLEXUS founder Semen Kozyura has said that a Gamescom demo is being prepared and that a public Dear Passengers demo will follow later. The public build has no announced date or official download method, and Steam does not currently show a Download Demo button.',
+      'Not yet. In July, FLEXUS founder Semen Kozyura outlined plans for a Gamescom build and a later public Dear Passengers demo. Gamescom ended in August. The public build has no announced date or official download method, and Steam does not currently show a Download Demo button.',
   },
   {
     question: 'Can I play Dear Passengers online without downloading it?',
@@ -221,8 +221,8 @@ export default function DearPassengersDownloadPage() {
                   store record that connects the Dear Passengers game to FLEXUS and Steam app 4534960.
                 </p>
                 <p>
-                  FLEXUS has confirmed plans for a Gamescom build and a later public demo, but neither statement creates
-                  a public Dear Passengers download today. The <Link href="/dear-passengers-demo">Dear Passengers demo
+                  FLEXUS outlined plans for a public demo in July and closed tests in October. Neither announcement included
+                  a public Dear Passengers download link. The <Link href="/dear-passengers-demo">Dear Passengers demo
                   tracker</Link> owns event, beta, Playtest, and demo timing, while this page owns full-game access,
                   installer verification, APK confusion, and the safest route to the official product.
                 </p>
@@ -349,15 +349,15 @@ export default function DearPassengersDownloadPage() {
                 <h2>Dear Passengers Demo Download and Steam Playtest Status</h2>
                 <p>
                   A public Dear Passengers demo is planned, but no public Dear Passengers download method is live.
-                  Founder Semen Kozyura has said that FLEXUS is preparing a Gamescom demo and will release a public demo
-                  later. The statement does not name Steam as the distribution method, publish a date, or promise that
-                  the event and public builds will be identical.
+                  In July, founder Semen Kozyura said FLEXUS was preparing a Gamescom build and planned a public demo
+                  afterward. Gamescom ended on August 30. The statement gave no release date or download platform
+                  and made no promise that the builds would be identical.
                 </p>
                 <p>
                   Steam currently has no Dear Passengers Download Demo button and no request-access panel for Steam
-                  Playtest. A demo, Playtest, closed beta, and Early Access release are different formats. FLEXUS has only
-                  confirmed the Gamescom build and later public demo. Our <Link href="/dear-passengers-demo">full Dear
-                  Passengers demo guide</Link> tracks that narrower intent without turning the plan into an installer.
+                  Playtest. On October 2, FLEXUS directed players to Discord for news of planned closed tests. These
+                  tests are separate from a public demo. Our <Link href="/dear-passengers-demo">full Dear
+                  Passengers demo guide</Link> tracks who can play and how to get access.
                 </p>
                 <h3>Prepare Without Downloading an Unofficial Build</h3>
                 <p>

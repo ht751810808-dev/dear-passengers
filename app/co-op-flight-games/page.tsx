@@ -275,8 +275,8 @@ export default function CoopFlightGamesPage() {
                       food and drink service, physical emergencies, dynamic weather, turbulence, single-player, and
                       online co-op. The official Steam page names Windows PC and a Q1 2027 window.
                     </p><p>
-                      It is an upcoming recommendation, not something to buy or install today. The maximum player count,
-                      local co-op, exact controls, price, public demo date, and final progression remain open. Use our{' '}
+                      Steam offers wishlisting only. FLEXUS confirmed a current limit of four players and progression between flights.
+                      Local co-op, the full control list, price, public demo date and progression rewards remain open. Use our{' '}
                       <Link href="/dear-passengers-steam">Steam identity guide</Link> before trusting any download page.
                     </p></div>
                   </article>

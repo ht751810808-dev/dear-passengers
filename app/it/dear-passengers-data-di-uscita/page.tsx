@@ -28,6 +28,7 @@ export const metadata: Metadata = {
       ru: '/ru/dear-passengers-data-vyhoda/',
       cs: '/cs/dear-passengers-datum-vydani/',
       it: '/it/dear-passengers-data-di-uscita/',
+      fr: '/fr/dear-passengers-date-de-sortie/',
       'zh-CN': '/zh-cn/dear-passengers-release-date/',
       'x-default': '/dear-passengers-release-date/',
     },
@@ -297,7 +298,7 @@ export default function ItalianReleaseDatePage() {
                 </div>
                 <p>
                   FLEXUS prevede il supporto per i controller. Restano da confermare Steam Deck, cross-play e VR. Per
-                  un controllo più ampio consulta lo <Link href="/dear-passengers-platforms/" hrefLang="en">stato delle piattaforme di Dear Passengers</Link>, disponibile in inglese e aggiornato separatamente. Qui manteniamo il focus sulla data di uscita italiana e sulle domande che precedono il lancio.
+                  un controllo più ampio consulta lo <Link href="/dear-passengers-platforms/" hrefLang="en">stato delle piattaforme di Dear Passengers</Link>, disponibile in inglese e aggiornato separatamente. Se giochi su console, consulta anche la guida italiana a <Link href="/it/dear-passengers-ps5/" hrefLang="it">Dear Passengers su PS5</Link>.
                 </p>
               </section>
 

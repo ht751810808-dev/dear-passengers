@@ -312,13 +312,12 @@ export default function PlatformsPage() {
                   Google Play and App Store results now place several developer identities behind closely matching
                   names, while direct search questions ask whether the FLEXUS game runs on Android or iPhone. The{' '}
                   <Link href="/dear-passengers-mobile/">Dear Passengers mobile status and app identity guide</Link>
-                  compares those store IDs and owns the phone-platform question. This hub keeps the wider platform map.
+                  compares those store IDs with the FLEXUS listing.
                 </p>
                 <p>
-                  Dear Passengers Roblox searches are also not evidence of an official experience. No Roblox edition or
-                  partnership is announced in the current first-party sources. Fan-made games, recreations, clips,
-                  or names that happen to match may exist independently. Players should not enter credentials, install
-                  files, or pay for access because a result uses its artwork or keywords.
+                  <Link href="/dear-passengers-roblox/">Dear Passengers Roblox listings</Link> can lead to <em>Dear Passengers Chaos</em>,
+                  a Roblox experience by SurvivalMbGames. The FLEXUS game is on Steam under app 4534960. FLEXUS has
+                  not announced a Roblox edition or partnership. Check the creator and place number before joining friends.
                 </p>
                 <div className="fact-callout">
                   <span>IDENTITY CHECK</span>

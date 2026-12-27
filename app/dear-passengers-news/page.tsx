@@ -343,7 +343,7 @@ export default function DearPassengersNewsPage() {
                 <p>
                   A separate listing, <em>Dear Passengers: Airline Chaos</em> from FLYFISH, carried an AI disclosure
                   when we checked on November 11. It belonged to a different game. Check for FLEXUS and Steam app
-                  4534960 to identify the game covered here.
+                  4534960 to identify the game covered here. <Link href="/dear-passengers-steam/#compare-games">Compare both Steam listings</Link>.
                 </p>
                 <div className="platform-table" role="table" aria-label="Dear Passengers community update evidence">
                   <div className="platform-head" role="row"><span role="columnheader">Topic</span><span role="columnheader">Evidence status</span><span role="columnheader">Current conclusion</span></div>

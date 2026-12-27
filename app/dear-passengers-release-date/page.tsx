@@ -28,6 +28,7 @@ export const metadata: Metadata = {
       ru: '/ru/dear-passengers-data-vyhoda/',
       cs: '/cs/dear-passengers-datum-vydani/',
       it: '/it/dear-passengers-data-di-uscita/',
+      fr: '/fr/dear-passengers-date-de-sortie/',
       'zh-CN': '/zh-cn/dear-passengers-release-date/',
       'x-default': '/dear-passengers-release-date/',
     },
@@ -463,6 +464,7 @@ export default function ReleaseDatePage() {
                   <Link className="button button-ghost" href="/de/dear-passengers-release/" hrefLang="de">Deutscher Release-Guide →</Link>
                   <Link className="button button-ghost" href="/zh-cn/dear-passengers-release-date" hrefLang="zh-CN">中文发售指南 →</Link>
                   <Link className="button button-ghost" href="/it/dear-passengers-data-di-uscita/" hrefLang="it">Guida italiana all’uscita →</Link>
+                  <Link className="button button-ghost" href="/fr/dear-passengers-date-de-sortie/" hrefLang="fr" lang="fr">Date de sortie en France</Link>
                 </div>
               </section>
             </div>

@@ -59,7 +59,7 @@ function FriendLinks({ title }: { title: string }) {
   );
 }
 
-export default function Footer({ locale = 'en' }: { locale?: 'en' | 'zh-CN' | 'de' | 'ar' | 'tr' | 'pt-BR' | 'es' | 'my-MM' | 'ru' | 'cs' | 'it' }) {
+export default function Footer({ locale = 'en' }: { locale?: 'en' | 'zh-CN' | 'de' | 'ar' | 'tr' | 'pt-BR' | 'es' | 'my-MM' | 'ru' | 'cs' | 'it' | 'fr' }) {
   const isChinese = locale === 'zh-CN';
   const isGerman = locale === 'de';
   const isArabic = locale === 'ar';
@@ -492,6 +492,31 @@ export default function Footer({ locale = 'en' }: { locale?: 'en' | 'zh-CN' | 'd
     );
   }
 
+  if (locale === 'fr') {
+    return (
+      <footer className="site-footer" lang="fr">
+        <div className="container footer-grid">
+          <div className="footer-brand"><Link className="brand" href="/">DEAR PASSENGERS</Link>
+            <p>Guide indépendant sans affiliation avec FLEXUS, Valve ou Sony.</p>
+          </div>
+          <div><h2>Sources</h2>
+            <a href={STEAM_URL + '?l=french'}>Fiche Steam</a>
+            <a href="https://steamcommunity.com/app/4534960/allnews/?l=french">Actualités Steam</a>
+          </div>
+          <div><h2>Guides en anglais</h2>
+            <Link href="/dear-passengers-demo/" hrefLang="en">Démo et tests</Link>
+            <Link href="/dear-passengers-price/" hrefLang="en">Prix et précommandes</Link>
+          </div>
+          <div><h2>Le site</h2>
+            <Link href="/contact/" hrefLang="en">Contact (EN)</Link>
+            <Link href="/privacy-policy/" hrefLang="en">Confidentialité (EN)</Link>
+            <PrivacySettingsButton locale="fr" className="footer-privacy-button" />
+          </div>
+        </div>
+      </footer>
+    );
+  }
+
   if (isItalian) {
     return (
       <footer className="site-footer" lang="it">
@@ -506,7 +531,8 @@ export default function Footer({ locale = 'en' }: { locale?: 'en' | 'zh-CN' | 'd
           <div>
             <h2>Guida italiana</h2>
             <Link href="/it/dear-passengers-data-di-uscita/#uscita">Data di uscita</Link>
-            <Link href="/it/dear-passengers-data-di-uscita/#prezzo">Prezzo</Link>
+            <Link href="/it/prezzo-di-dear-passengers/">Prezzo</Link>
+            <Link href="/it/dear-passengers-ps5/">PS5</Link>
             <Link href="/it/dear-passengers-data-di-uscita/#piattaforme">PC, PS5 e Xbox</Link>
             <Link href="/it/dear-passengers-data-di-uscita/#demo">Demo e Playtest</Link>
             <Link href="/it/dear-passengers-data-di-uscita/#lingua">Lingua italiana</Link>

@@ -16,7 +16,7 @@ export const metadata: Metadata = {
   description: 'Dear Passengers PS5 auf Deutsch prüfen: PlayStation Store, Release, Preis, PS Plus, DualSense, Trophäen, Koop und Crossplay.',
   alternates: {
     canonical: '/de/dear-passengers-ps5/',
-    languages: { en: '/dear-passengers-ps5/', de: '/de/dear-passengers-ps5/', tr: '/tr/dear-passengers-ps5/', 'x-default': '/dear-passengers-ps5/' },
+    languages: { en: '/dear-passengers-ps5/', de: '/de/dear-passengers-ps5/', tr: '/tr/dear-passengers-ps5/', it: '/it/dear-passengers-ps5/', es: '/es/dear-passengers-ps5/', 'pt-BR': '/pt-br/dear-passengers-ps5/', 'x-default': '/dear-passengers-ps5/' },
   },
   openGraph: {
     title: 'Dear Passengers PS5: Deutscher Release- und Store-Status',

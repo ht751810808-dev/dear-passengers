@@ -213,6 +213,7 @@ export default function DearPassengersSteamPage() {
               <p>STORE CHECK</p>
               <a href="#answer">Direct answer</a>
               <a href="#identity">Official App ID</a>
+              <a href="#compare-games">Airline Chaos comparison</a>
               <a href="#actions">Wishlist & access</a>
               <a href="#fields">Store fields</a>
               <a href="#labels">Official vs user labels</a>
@@ -225,7 +226,7 @@ export default function DearPassengersSteamPage() {
             <div className="article-prose prose">
               <EditorialNote
                 checked="December 27, 2026"
-                note="This Dear Passengers Steam page owns the official store identity and access task. Release timing, platforms, downloads, demos, PC requirements, and gameplay remain on their specialist pages so the answers can be updated without duplication."
+                note="Check your Dear Passengers Steam link against the app number and studio below. Similar titles have separate release dates, prices and downloads."
               />
 
               <section id="answer">
@@ -290,6 +291,24 @@ export default function DearPassengersSteamPage() {
                   <div><dt>Dear Passengers Steam release state</dt><dd>{fullGameAvailability.shortValue}</dd><small>{fullGameAvailability.summary}</small></div>
                   <div><dt>Dear Passengers Steam platform</dt><dd>Windows PC</dd><small>No Mac, Linux, or console listing</small></div>
                 </dl>
+              </section>
+
+              <section id="compare-games">
+                <span className="kicker">TWO STORE RECORDS</span>
+                <h2>Dear Passengers Steam listings compared</h2>
+                <div className="status-grid">
+                  <div className="fact-callout">
+                    <span>FLEXUS</span>
+                    <strong>Dear Passengers</strong>
+                    <p><a href={STEAM_URL}>Steam app 4534960</a> lists Windows PC, a Q1 2027 target and a wishlist button.</p>
+                  </div>
+                  <div className="fact-callout">
+                    <span>FLYFISH</span>
+                    <strong>Dear Passengers: Airline Chaos</strong>
+                    <p><a href="https://steamcommunity.com/app/5303060/">Steam app 5303060</a> has its own announcements. Its December 10 release news applies only to Airline Chaos.</p>
+                  </div>
+                </div>
+                <p>Before sharing a Dear Passengers Steam link, compare the number after /app/. A link containing /games/ on Roblox points to a different platform. <Link href="/dear-passengers-roblox/">Check the Roblox creator and place ID</Link>.</p>
               </section>
 
               <section id="actions">

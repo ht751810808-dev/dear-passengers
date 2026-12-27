@@ -29,7 +29,7 @@ GAME = '/play/cabin-crisis/'
 FIRST = '2026-12-27'
 UA = 'Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36'
 LANGS = {'zh-cn': 'zh-CN', 'pt-br': 'pt-BR', 'my': 'my-MM',
-         **{x: x for x in ('ar', 'tr', 'es', 'de', 'ru', 'cs', 'it')}}
+         **{x: x for x in ('ar', 'tr', 'es', 'de', 'ru', 'cs', 'it', 'fr')}}
 BLOCKED = re.compile(r'\b(noindex|none)\b', re.I)
 
 
@@ -157,7 +157,7 @@ def sitemap(xml):
         require(re.fullmatch(r'/(?:[a-z0-9-]+/)*', path) and path not in result and path != GAME,
                 f'noncanonical, excluded or repeated sitemap URL {path}')
         result[path] = dt.date.fromisoformat(entry.findtext('{*}lastmod', '')[:10]).isoformat()
-    require(len(result) >= 174 and '/' in result, 'sitemap incomplete')
+    require(len(result) >= 180 and '/' in result, 'sitemap incomplete')
     return result
 
 
