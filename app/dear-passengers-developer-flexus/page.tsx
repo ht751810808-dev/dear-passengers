@@ -1,3 +1,4 @@
+import { officialUrls } from '@/lib/game-facts';
 import type { Metadata } from 'next';
 import Image from 'next/image';
 import Link from 'next/link';
@@ -48,7 +49,7 @@ export const metadata: Metadata = {
   twitter: {
     card: 'summary_large_image',
     title: 'Dear Passengers Developer: Who Is FLEXUS Games?',
-    description: 'Studio history, previous games, viral reveal, demo plan, and 2026 release comments.',
+    description: 'FLEXUS studio history, Steam wishlist milestones, closed test plans and the Q1 2027 release window.',
     images: ['/images/og-image.png'],
   },
 };
@@ -77,7 +78,7 @@ const faqs: FaqItem[] = [
   {
     question: 'How many wishlists did Dear Passengers receive?',
     answer:
-      'FLEXUS announced one million Steam wishlists in two days, followed by 1.5 million on July 19 and two million on July 31. Kozyura also reported about 1.2 million in a July 17 interview. These are dated developer figures, not publicly auditable Steam statistics, sales, downloads, or active-player counts.',
+      'In the Games Gathering Kyiv announcement, FLEXUS reported more than 3 million Steam wishlists. In July the studio had reported one million in two days, 1.5 million on July 19 and two million on July 31.',
   },
   {
     question: 'What has the developer said about the Dear Passengers release?',
@@ -315,7 +316,7 @@ export default function DearPassengersDeveloperPage() {
 
               <section id="viral">
                 <span className="kicker">VIRAL REVEAL</span>
-                <h2>How the Dear Passengers Reveal Reached Two Million Wishlists</h2>
+                <h2>How Dear Passengers Passed 3 Million Wishlists</h2>
                 <p>
                   FLEXUS announced that Dear Passengers reached one million Steam wishlists in two days and entered the
                   Top 25 most-wishlisted games. The studio said this happened without paid advertising, paid creator
@@ -330,10 +331,10 @@ export default function DearPassengersDeveloperPage() {
                   with a live Dear Passengers wishlist counter, and an X view is not a sale, download, or active player.
                 </p>
                 <p>
-                  The safest summary is therefore chronological: Dear Passengers has official milestone posts from
-                  700,000 through two million, plus the attributed 1.2-million interview snapshot between them. Our{' '}
-                  <Link href="/dear-passengers-news">Dear Passengers news timeline</Link> preserves each dated step
-                  instead of replacing the earlier record with only the largest number.
+                  The <a href={officialUrls.kyivWishlists}>Games Gathering Kyiv announcement</a> puts the total
+                  above 3 million. On December 27, 2026, we saw Dear Passengers at No. 2 on{' '}
+                  <a href={officialUrls.steamTopWishlists}>Steam Top Wishlists</a>. The{' '}
+                  <Link href="/dear-passengers-news/#wishlists">Dear Passengers news timeline</Link> tracks changes in rank.
                 </p>
 
               </section>
@@ -376,6 +377,7 @@ export default function DearPassengersDeveloperPage() {
                   <div role="row"><strong role="cell">One million wishlists in two days</strong><span className="status-confirmed" role="cell">Developer-reported</span><span role="cell">FLEXUS announcement</span></div>
                   <div role="row"><strong role="cell">About 1.2 million wishlists</strong><span className="status-confirmed" role="cell">Attributed snapshot</span><span role="cell">July 17 founder interview</span></div>
                   <div role="row"><strong role="cell">Two million wishlists</strong><span className="status-confirmed" role="cell">Developer-reported</span><span role="cell">July 31 FLEXUS announcement</span></div>
+                  <div role="row"><strong role="cell">Over 3 million wishlists</strong><span className="status-confirmed" role="cell">Developer-reported</span><span role="cell"><a href={officialUrls.kyivWishlists}>Games Gathering Kyiv</a></span></div>
                   <div role="row"><strong role="cell">Exact launch date</strong><span className="status-open" role="cell">Unannounced</span><span role="cell">Steam shows Q1 2027</span></div>
                   <div role="row"><strong role="cell">Public demo date</strong><span className="status-open" role="cell">Unannounced</span><span role="cell">Plan confirmed; timing open</span></div>
                 </div>

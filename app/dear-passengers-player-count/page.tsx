@@ -1,3 +1,4 @@
+import { officialUrls } from '@/lib/game-facts';
 import type { Metadata } from 'next';
 import Image from 'next/image';
 import Link from 'next/link';
@@ -180,7 +181,7 @@ export default function PlayerCountPage() {
                 <p className="snippet-answer">
                   The current <strong>Dear Passengers player count</strong> maximum is four. This is a direct
                   developer statement, rather than a count of characters in a trailer. The{' '}
-                  <a href="https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1845383656386526" target="_blank" rel="noopener noreferrer">October 2 FLEXUS Q&amp;A</a>
+                  <a href={officialUrls.steamQA} target="_blank" rel="noopener noreferrer">October 2 FLEXUS Q&amp;A</a>
                   {' '}also says two-player sessions are intended to be as enjoyable as four-player sessions.
                 </p>
                 <p>

@@ -1,14 +1,31 @@
 # Dear Passengers
 
-> Independent guide to Dear Passengers by FLEXUS, Steam app 4534960. This site is not operated by FLEXUS.
+> Free independent guide to Dear Passengers by FLEXUS, Steam app 4534960. No site account is required. This site is not operated by FLEXUS.
 
 Steam lists a planned Windows PC release in Q1 2027, from January through March. As of December 27, 2026, the store has no exact day, price, public demo download or open Playtest signup. FLEXUS described a current limit of four players and plans for closed tests in its October 2 Q&A.
 
 The Roblox experience Dear Passengers Chaos by SurvivalMbGames (place 123652716967642) and FLYFISH's Dear Passengers: Airline Chaos (Steam 5303060) are separate products. Their prices and release dates do not apply to FLEXUS.
 
+## How to use this guide
+
+Choose a language and topic below. Use the official Steam listing for current availability and the developer Q&A for lobby codes and testing plans.
+
+## Price
+
+The guide and browser game are free. FLEXUS has not announced a price for its Steam game.
+
+## Wishlist milestones
+
+FLEXUS reported [over 3 million Steam wishlists](https://ua.linkedin.com/posts/games-gathering_gamesgathering-flexus-dearpassengers-activity-7531267132509122560-gqjf) in the Games Gathering Kyiv announcement. Dear Passengers ranked No. 2 on [Steam Top Wishlists](https://store.steampowered.com/search/?filter=popularwishlist&ignore_preferences=1) on December 27, 2026, with preference filters disabled. Rankings change over time.
+
+## Related games
+
+[Compare co-op games](https://dearpassengers.net/games-like-dear-passengers/) — Compare flight and cabin duties with other multiplayer games.
+
 ## Official sources
 
 - [FLEXUS on Steam](https://store.steampowered.com/app/4534960/Dear_Passengers/)
+- [FLEXUS Q&A on co-op and playtests](https://store.steampowered.com/news/app/4534960/view/675133527946167235)
 - [Developer announcements](https://store.steampowered.com/news/app/4534960/)
 
 ## Independent guides
@@ -45,3 +62,7 @@ The browser game Cabin Crisis is a fan project. Its features and availability ar
 - [Čeština](https://dearpassengers.net/cs/dear-passengers-datum-vydani/)
 - [Italiano](https://dearpassengers.net/it/dear-passengers-data-di-uscita/)
 - [简体中文](https://dearpassengers.net/zh-cn/dear-passengers-release-date/)
+
+## Free tools
+
+- [Cabin Crisis](https://dearpassengers.net/play/cabin-crisis/) — Play an independent browser fan game. It does not grant access to a FLEXUS test.

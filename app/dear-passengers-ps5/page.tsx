@@ -345,6 +345,12 @@ export default function DearPassengersPS5Page() {
                   <Link href="/dear-passengers-release-date/"> release timeline</Link> and the
                   <Link href="/dear-passengers-steam/"> confirmed Steam identity</Link>.
                 </p>
+                <p>
+                  For regional PlayStation Store checks, see our guides for{' '}
+                  <Link href="/es/dear-passengers-ps5/" hrefLang="es" lang="es">España</Link>,{' '}
+                  <Link href="/it/dear-passengers-ps5/" hrefLang="it" lang="it">Italia</Link> and{' '}
+                  <Link href="/pt-br/dear-passengers-ps5/" hrefLang="pt-BR" lang="pt-BR">Brasil</Link>.
+                </p>
               </section>
             </div>
           </div>

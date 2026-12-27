@@ -372,10 +372,9 @@ export default function HomePage() {
                 Our <Link href="/dear-passengers-release-date">complete release-date guide</Link>
                 separates official timing from open launch questions. The dedicated{' '}
                 <Link href="/dear-passengers-platforms">platforms guide</Link> tracks PC, PS5, Xbox,
-                Nintendo, VR, mobile, controllers, and Steam Deck without treating search demand as a port announcement. German
-                readers can use the locally researched{' '}
-                <Link href="/de/dear-passengers-release/" hrefLang="de">Dear Passengers Release guide</Link>, built
-                around the way German gaming audiences ask when a game comes out.
+                Nintendo, VR, mobile, controllers, and Steam Deck. You can also check the release window in{' '}
+                <Link href="/de/dear-passengers-release/" hrefLang="de" lang="de">Deutsch</Link> or{' '}
+                <Link href="/fr/dear-passengers-date-de-sortie/" hrefLang="fr" lang="fr">français</Link>.
               </p>
               <p>
                 In its July interview, FLEXUS described a Gamescom build and a later public demo.
@@ -438,8 +437,9 @@ export default function HomePage() {
             <h2>How to Wishlist the Dear Passengers Game on Steam</h2>
             <p>
               Open the official Steam listing, sign in, and select <em>Add to your wishlist</em>. Steam can then notify
-              you when the release status changes or the game becomes available. Following the official store page is also more
-              reliable than copying an unverified countdown because the developer controls the official listing.
+              you when the release status changes or the game becomes available. FLEXUS reported over{' '}
+              <a href={officialUrls.kyivWishlists}>3 million wishlists</a> in its Games Gathering Kyiv announcement.
+              The game ranked No. 2 on <a href={officialUrls.steamTopWishlists}>Steam Top Wishlists</a> when we checked on December 27, 2026.
             </p>
             <ol className="steps">
               <li><span>01</span><p>Visit the official <a href={STEAM_URL} target="_blank" rel="noopener noreferrer">Steam page</a>.</p></li>

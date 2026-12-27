@@ -1,4 +1,5 @@
 import type { Metadata } from 'next';
+import { officialUrls } from '@/lib/game-facts';
 import Image from 'next/image';
 import Link from 'next/link';
 import EditorialNote from '@/components/EditorialNote';
@@ -366,10 +367,14 @@ export default function ItalianReleaseDatePage() {
                   <div className="future"><time>PROSSIMO<br />AGGIORNAMENTO</time><p><strong>Restano aperti i dettagli di lancio.</strong> Attendiamo data esatta, prezzo, demo, requisiti consigliati e altre piattaforme.</p></div>
                 </div>
                 <p>
-                  Il numero di wishlist è un dato comunicato dallo sviluppatore, non equivale a vendite, giocatori attivi
-                  o utenti italiani. La cronologia resta volutamente breve: aggiungiamo una tappa solo quando una fonte
-                  datata modifica ciò che sappiamo su <strong>Dear Passengers</strong>, evitando di trasformare reazioni
-                  social o previsioni in annunci.
+                  Nell’annuncio di <a href={officialUrls.kyivWishlists} target="_blank" rel="noopener noreferrer">Games Gathering Kyiv</a>,
+                  FLEXUS ha riferito che <strong>Dear Passengers</strong> aveva superato i 3 milioni di aggiunte alle liste
+                  dei desideri su Steam. Il dato riguarda l’interesse per il gioco a livello mondiale e non misura le vendite.
+                </p>
+                <p>
+                  Il 27 dicembre 2026, al momento della nostra verifica, il gioco era al secondo posto nella{' '}
+                  <a href={officialUrls.steamTopWishlists} target="_blank" rel="noopener noreferrer">classifica Steam Top Wishlists</a>,
+                  tra Deadlock e Light No Fire. La posizione può cambiare e non determina la data di uscita.
                 </p>
               </section>
 

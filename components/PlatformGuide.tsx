@@ -90,7 +90,9 @@ export function guideMetadata(g: Guide): Metadata {
 }
 
 function Reference({ item: [label, href], className }: { item: GuideLink; className?: string }) {
-  return <a href={href} className={className}>{label}</a>;
+  const prefix = href.split('/')[1];
+  const hrefLang = href.startsWith('/') ? ({ 'pt-br': 'pt-BR', es: 'es', it: 'it', fr: 'fr' }[prefix] ?? 'en') : undefined;
+  return <a href={href} hrefLang={hrefLang} className={className}>{label}</a>;
 }
 
 function StructuredData({ value }: { value: Record<string, unknown> }) {

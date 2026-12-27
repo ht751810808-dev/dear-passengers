@@ -1,3 +1,5 @@
+import { officialUrls } from '@/lib/game-facts';
+
 export type CzechFaq = { question: string; answer: string };
 export type CzechSection = { id: string; kicker: string; heading: string; paragraphs: string[]; bullets?: string[] };
 export type CzechGuide = {
@@ -318,6 +320,10 @@ export const czechHomeGuide: CzechGuide = {
       'Steam uvádí první čtvrtletí roku 2027. Přesný měsíc a den chybí. Hru si můžete přidat do seznamu přání. Prodej ani předběžný přístup zatím nejsou otevřené.',
       'FLEXUS plánuje uzavřené testy a doporučuje sledovat Discord. [[/cs/dear-passengers-demo/|Veřejné demo]] zatím není ke stažení. [[/cs/dear-passengers-datum-vydani/|Datum vydání]] platí pro plnou verzi.'
     ]},
+    { id: 'wishlists', kicker: 'SEZNAMY PŘÁNÍ', heading: 'Jak si Dear Passengers vede na Steamu?', paragraphs: [
+      `V [[${officialUrls.kyivWishlists}|oznámení konference Games Gathering Kyiv]] studio FLEXUS uvedlo, že Dear Passengers je na více než 3 milionech seznamů přání na Steamu. Z tohoto údaje nelze vyčíst počet prodaných kopií.`,
+      `Při kontrole 27. prosince 2026 byla hra na 2. místě v [[${officialUrls.steamTopWishlists}|žebříčku Steam Top Wishlists]], za Deadlockem a před Light No Fire. Pořadí se průběžně mění.`,
+    ] },
     { id: 'bezpecny-start', kicker: 'PRAKTICKÁ KONTROLA', heading: 'Co udělat před vydáním?', paragraphs: [
       'Přidejte si správnou kartu Steam App ID 4534960 do seznamu přání. Pokud chcete posoudit počítač, porovnejte minimální požadavky: Windows 10 64-bit, Core i5 na 2,5 GHz nebo ekvivalent, 8 GB RAM, GTX 1060 či RX 6600 XT, DirectX 12 a 4 GB místa. Doporučená sestava zveřejněná není.',
       'Nestahujte neznámé instalátory, APK ani cracky. Hra zatím nevyšla a mobilní verze FLEXUS není potvrzená. Pro jazykovou dostupnost kontrolujte [[/cs/dear-passengers-cestina/|stav češtiny]]; pro hardware použijte [[/cs/dear-passengers-systemove-pozadavky/|systémové požadavky]].'

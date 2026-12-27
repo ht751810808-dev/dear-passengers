@@ -63,8 +63,8 @@ const supplements: Record<string, string[]> = {
   ],
   'dear-passengers-news': [
     'Die deutsche News-Suche bevorzugt schnelle Antworten, doch Geschwindigkeit darf keine Statuswörter verschieben. „Studio plant“ bleibt ein Plan, „Steam listet“ ein Storefakt und „Nutzer diskutieren“ eine Communityreaktion. Dear Passengers News werden mit dieser Herkunft bereits im ersten Absatz eingeordnet.',
-    'Platz 4 ist keine klassische Chartplatzierung nach Verkäufen. Er stammt aus einer am 29.08.2026 ohne persönliche Präferenzfilter geprüften Momentaufnahme der öffentlichen Steam-Liste „Top Wishlists“. Der Unterschied gehört in jede Meldung, damit Wunschlistenrang, Verkaufsrang und aktive Spieler nicht verwechselt werden.',
-    'Bei einer neuen Wunschlistenzahl wird geprüft, ob sie kumulativ, zeitlich eingegrenzt oder gerundet ist. Dear Passengers News nennen deshalb „laut FLEXUS“: Das Studio meldete am 31.07.2026 zwei Millionen Wunschlisten. Die Zahl ist weder ein Live-Zähler noch ein Verkaufs- oder Spielerwert.',
+    'Am 29.08.2026 lag Dear Passengers auf Platz 4 der Steam-Wunschlisten. Bei der Prüfung am 27.12.2026 stand es auf Platz 2. Für beide Abfragen waren persönliche Präferenzfilter deaktiviert.',
+    'Die Zahl der Einträge stammt von FLEXUS. Das Studio meldete am 31.07.2026 zwei Millionen Wunschlisten und zur Games Gathering Kyiv mehr als drei Millionen. Die Steam-Rangliste zeigt nur die Reihenfolge der Spiele.',
     'Die Seite dient zugleich als Änderungsprotokoll für die deutschen Guides. Eine bestätigte Plattformmeldung aktualisiert Release und Download; neue Specs aktualisieren den Hardware-Guide; eine Lobbyzahl aktualisiert Koop und Rollen. So verbreitet sich eine neue Tatsache konsistent statt als widersprüchlicher Einzelartikel.'
   ],
   'dear-passengers-bestaetigte-features': [

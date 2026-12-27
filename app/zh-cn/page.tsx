@@ -1,3 +1,4 @@
+import { officialUrls } from '@/lib/game-facts';
 import type { Metadata } from 'next';
 import Image from 'next/image';
 import Link from 'next/link';
@@ -160,7 +161,11 @@ export default function ChineseHomePage() {
                 FLEXUS 官方资料显示，这是一家 2020 年成立于乌克兰基辅的工作室，团队超过 70 人，旗下游戏累计下载量
                 超过 3 亿次并覆盖 150 多个国家。英文
                 <Link href="/dear-passengers-developer-flexus" hrefLang="en"> Dear Passengers 开发商专题</Link>
-                整理了工作室背景、100 万愿望单里程碑与创始人采访。
+                整理了工作室背景与创始人采访。
+              </p>
+              <p>
+                据 <a href={officialUrls.kyivWishlists}>Games Gathering 基辅大会发布的工作室介绍</a>，游戏在 Steam 上的愿望单已超过 300 万。
+                2026 年 12 月 27 日核验时，它在 <a href={officialUrls.steamTopWishlists}>Steam 愿望单榜</a>排名第 2，位于 Deadlock 和 Light No Fire 之间。
               </p>
             </div>
           </div>

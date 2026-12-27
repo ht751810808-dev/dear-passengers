@@ -1,3 +1,5 @@
+import { officialUrls } from '@/lib/game-facts';
+
 export type TurkishFaq = { question: string; answer: string };
 export type TurkishSection = { id: string; kicker: string; heading: string; paragraphs: string[]; bullets?: string[] };
 export type TurkishGuide = {
@@ -315,11 +317,15 @@ export const turkishGuides: TurkishGuide[] = [
     answer: '27 Aralık 2026’daki kontrolümüzde Steam, ocak ile mart 2027 arasını gösteriyordu. Son Steam duyurusu 30 Ekim’deki Cadılar Bayramı paylaşımı. FLEXUS, 2 Ekim’de çevrimiçi ekibin en fazla dört kişiden oluşabileceğini ve kapalı test planladığını açıkladı.',
     note: 'Haberler yayın tarihi ve kaynakla kaydedilir. İstek listesi sayıları FLEXUS’a atfedilir; bağımsız olarak denetlenebilen canlı Steam hesap verisi veya oyuncu sayısı gibi sunulmaz.',
     heroImage: '/images/dear-passengers-1-5-million-wishlists.webp', heroAlt: 'Dear Passengers haberlerinde tarihsel bağlam için kullanılan resmî 1,5 milyon istek listesi kilometre taşı görseli',
-    confirmed: ['31 Temmuz’da FLEXUS’un bildirdiği iki milyon istek listesi', '2 Eylül tarihli Top Wishlists anlık görüntüsünde 4. sıra', 'FLEXUS’un 31 Ağustos tarihli resmî Gamescom değerlendirmesinde B2B katılımcısı olarak yer alması', 'Windows için 2027’nin ilk çeyreği'], unknown: ['Steam tarafından denetlenebilir canlı istek listesi toplamı', 'Dear Passengers derlemesinin Gamescom’da gösterilip gösterilmediği', 'Fuar ziyaretçilerine açık hands-on yapılıp yapılmadığı', 'Halka açık demonun tarihi ve erişim yöntemi', 'Kesin çıkış tarihi ve fiyat'],
+    confirmed: ['FLEXUS’a göre üç milyondan fazla istek listesi', '27 Aralık 2026’da Steam istek listelerinde 2. sıra', 'FLEXUS’un 31 Ağustos tarihli resmî Gamescom değerlendirmesinde B2B katılımcısı olarak yer alması', 'Windows için 2027’nin ilk çeyreği'], unknown: ['Steam tarafından denetlenebilir canlı istek listesi toplamı', 'Dear Passengers derlemesinin Gamescom’da gösterilip gösterilmediği', 'Fuar ziyaretçilerine açık hands-on yapılıp yapılmadığı', 'Halka açık demonun tarihi ve erişim yöntemi', 'Kesin çıkış tarihi ve fiyat'],
     sections: [
       { id: 'cikis-guncellemesi', kicker: '27 ARALIK 2026 · MAĞAZA KONTROLÜ', heading: 'Dear Passengers ne zaman çıkacak?', paragraphs: [
         '[[https://store.steampowered.com/app/4534960/Dear_Passengers/|Steam mağazası]] artık 2027’nin ilk çeyreğini gösteriyor. 27 Aralık, bu bilgiyi kontrol ettiğimiz tarih. Mağazadaki değişikliğin günü henüz doğrulanmadı.',
         '[[https://store.steampowered.com/news/app/4534960/|Steam haber akışındaki]] son yazı 30 Ekim’deki Cadılar Bayramı paylaşımı. 2 Ekim tarihli soru-cevapta iki kişiyle oynanabildiği, üst sınırın dört olduğu ve davet veya oda koduyla katılım sağlandığı belirtildi. Kapalı test için resmî Discord kanalını takip edebilirsiniz. Herkese açık demo ya da başvuru henüz yok.'
+      ]},
+      { id: 'steam-wishlists', kicker: 'STEAM İSTEK LİSTELERİ', heading: 'Dear Passengers üç milyondan fazla istek listesinde', paragraphs: [
+        `FLEXUS, [[${officialUrls.kyivWishlists}|Games Gathering Kyiv duyurusunda]] Dear Passengers’ın Steam’de üç milyondan fazla istek listesine eklendiğini bildirdi.`,
+        `27 Aralık 2026’da kişisel tercih filtreleri kapalıyken [[${officialUrls.steamTopWishlists}|Steam’in en çok istenen oyunları]] arasında Dear Passengers, Deadlock’un ardından ve Light No Fire’ın önünde ikinci sıradaydı. Bu sıralama değişebilir. İstek listesi sayısı satışları veya aktif oyuncuları göstermez.`
       ]},
       { id: 'flexus-top-three', kicker: 'FLEXUS · 2026-09-05 UTC', heading: "FLEXUS: Steam istek listelerinde ilk 3", paragraphs: ["FLEXUS, 5 Eylül 2026 UTC tarihinde (Pekin saatiyle 6 Eylül), Dear Passengers için Steam istek listelerinde ilk 3 duyurusu yaptı. Özgün paylaşımı 18 Eylül tarihinde doğruladık. Bu, geliştiricinin tarihli açıklamasıdır; bugünkü canlı sıralama değildir. Paylaşım yeni bir istek listesi toplamı, fiyat, demo tarihi veya kesin çıkış günü açıklamıyor.", "[[https://x.com/Flexus_Games/status/2096355416355533302|FLEXUS özgün paylaşımı]]"] },
       { id: 'son-guncelleme', kicker: '2 EYLÜL 2026 KONTROLÜ', heading: 'Eylülde istek listesi nasıl değişti?', paragraphs: [
@@ -346,7 +352,7 @@ export const turkishGuides: TurkishGuide[] = [
     ],
     faqs: [
       { question: 'En son Dear Passengers haberi ne?', answer: 'Steam’de çıkış planı 2027’nin ilk çeyreği olarak görünüyor. Son Steam haberi 30 Ekim’de yayımlanan Cadılar Bayramı paylaşımı.' },
-      { question: 'Dear Passengers iki milyon istek listesine ulaştı mı?', answer: 'FLEXUS 31 Temmuz’da bunu bildirdi. Bu geliştirici açıklamasıdır; satış veya oyuncu sayısı değildir.' },
+      { question: 'Dear Passengers kaç istek listesinde?', answer: 'FLEXUS üç milyondan fazla istek listesine eklendiğini açıkladı. Oyun 27 Aralık 2026’da Steam’in en çok istenen oyunları arasında ikinci sıradaydı.' },
       { question: 'Dear Passengers çıkış tarihi açıklandı mı?', answer: 'Steam 2027’nin ilk çeyreğini gösteriyor. Kesin gün açıklanmadı.' },
       { question: 'Dear Passengers fiyatı belli mi?', answer: 'Hayır. Steam’de satın alma fiyatı yok.' },
       { question: 'Dear Passengers demo çıktı mı?', answer: 'Hayır, halka açık demo henüz yayımlanmadı.' },
@@ -457,7 +463,8 @@ export const turkishGuides: TurkishGuide[] = [
         'FLEXUS’un daha önce mobil projeler üzerinde çalışmış olması, Dear Passengers Android sürümünü kanıtlamaz. Her ürünün platform ve iş modeli ayrı incelenmelidir. Steam mevcut oyun için yalnız Windows PC gösteriyor.'
       ]},
       { id: 'basari', kicker: 'İSTEK LİSTESİ AÇIKLAMALARI', heading: 'FLEXUS hangi ilgi rakamlarını paylaştı?', paragraphs: [
-        'Stüdyo farklı tarihlerde yüz binlerce ve daha sonra 1,5 milyon Steam istek listesi gibi kilometre taşları duyurdu. 22 Temmuz videosunun açıklaması Dear Passengers’ın iki milyona yakın olduğunu söyledi. Bu rakamlar geliştirici tarafından bildirilen pazarlama ilgisidir.',
+        `FLEXUS, [[${officialUrls.kyivWishlists}|Games Gathering Kyiv duyurusunda]] Dear Passengers’ın Steam’de üç milyondan fazla istek listesine eklendiğini bildirdi.`,
+        'FLEXUS temmuz ayında 1,5 milyon istek listesi bildirdi. 22 Temmuz videosunda iki milyona yaklaşıldığını, 31 Temmuz’da ise bu sayıya ulaşıldığını açıkladı.',
         'İstek listesi satış, gelir veya aktif kullanıcı değildir. Her hesap daha sonra satın alma yapmayabilir. Dear Passengers geliştiricisi profili sayıları kaynağı ve tarihiyle gösterir, anlık bağımsız denetim yapılmış gibi sunmaz.'
       ]},
       { id: 'bilinmeyen', kicker: 'AÇIK SORULAR', heading: 'Stüdyo ve üretim hakkında ne bilinmiyor?', paragraphs: [
@@ -528,7 +535,7 @@ export const turkishHomeGuide: TurkishGuide = {
   keyword: 'Dear Passengers oyunu', title: 'Dear Passengers Oyunu Türkçe Rehber: Çıkış, Oynanış ve Demo',
   description: 'Dear Passengers oyunu için araştırılmış Türkçe rehber: oynanış, çıkış tarihi, kaç kişilik olduğu, demo, indirme, sistem gereksinimleri ve resmî haberler.',
   eyebrow: 'TÜRKÇE DEAR PASSENGERS REHBERİ · 27 ARALIK 2026', h1: 'Dear Passengers oyunu: doğrulanmış Türkçe bilgi merkezi',
-  intro: 'Dear Passengers oyunu, dünyanın en kötü havayolunun ekibi olarak uçağı ve kabini birlikte yönetmeye dayanan birinci şahıs co-op yapımıdır. Türkçe bölüm İngilizce sayfaların düz çevirisi değildir; Türkiye’de görülen “indir”, “sistem gereksinimleri”, “ne zaman çıkacak” ve “kaç kişilik” aramalarına göre ayrı bilgi mimarisi kullanır.',
+  intro: 'Dear Passengers oyunu, dünyanın en kötü havayolunun ekibi olarak uçağı ve kabini birlikte yönetmeye dayanan birinci şahıs co-op yapımıdır. İster iki kişilik bir uçuş planlayın ister dört kişilik bir ekip kurun, kalkıştan önce kimin uçağı kullanacağına ve kimin kabinle ilgileneceğine karar verebilirsiniz.',
   answer: 'Dear Passengers oyununun Windows PC sürümünün 2027’nin ilk çeyreğinde Steam’de çıkması planlanıyor. Oyun tek başına veya en fazla dört kişiyle çevrimiçi oynanabilecek. Türkçe arayüz onaylandı. Kesin tarih, fiyat ve herkese açık demo tarihi henüz açıklanmadı.',
   note: 'Bu Türkçe merkez Steam, FLEXUS’un resmî videoları ve doğrudan geliştirici açıklamalarını önceliklendirir. Arama sonucundaki tekrar veya fan sayfasındaki tablo birincil kaynak yerine geçmez.',
   heroImage: '/images/hero-bg.webp', heroAlt: 'Dear Passengers oyunu Türkçe rehberi için resmî uçak kabini görseli',
@@ -538,11 +545,12 @@ export const turkishHomeGuide: TurkishGuide = {
       'Dear Passengers oyunu, FLEXUS tarafından geliştirilip yayımlanan aksiyon, macera ve indie bir co-op havayolu oyunudur. Ekip yolcu ve kargoyu hedefe ulaştırmaya çalışır; bir kişi pilotluk yaparken diğerleri kabin servisi ve çıkan sorunlarla ilgilenir. Daha yüksek ödeme getiren seçimler daha fazla risk oluşturabilir.',
       'Steam tek oyunculu ve çevrimiçi eşli özelliklerini listeliyor. Yolcular, bagaj ve gevşek nesneler fizik tabanlı hareket ediyor; dinamik hava, türbülans ve hava boşlukları kabini etkiliyor. FLEXUS ilerlemenin uçuşlar arasında korunduğunu ve çevrimiçi üst sınırın dört kişi olduğunu açıkladı.'
     ]},
-    { id: 'turkiye-niyetleri', kicker: 'TÜRKİYE ARAMALARI', heading: 'Türk oyuncular Dear Passengers hakkında ne arıyor?', paragraphs: [
-      'Son 30 günlük GSC verisinde Türkiye’den ana sayfaya yaklaşık 904 gösterim geldi. Yerel sorgularda “Dear Passengers indir” 92, “Dear Passengers sistem gereksinimleri” 38 ve “Dear Passengers ne zaman çıkacak” 16 gösterim üretti. “Kaç kişilik”, “kaç TL”, “oyna” ve “paralı mı” gibi sorular da görüldü.',
-      'Bu nedenle Dear Passengers oyunu Türkçe merkezi tek bir uzun çeviri sayfası değildir. Her bağımsız arama niyeti kendi kanıtlı rehberine bağlanır; fiyat ve konsol gibi yeterli verisi olmayan sorular çıkış sayfasında kalır. Böylece aynı anahtar kelime için birbirini yiyen ince sayfalar oluşturulmaz.'
+    { id: 'turkiye-niyetleri', kicker: 'FİYAT VE CO-OP', heading: 'Arkadaşlarınızla uçuşa nasıl hazırlanabilirsiniz?', paragraphs: [
+      'Oyunu satın almadan önce [[/tr/dear-passengers-parali-mi/|Türkiye fiyatını]] ve [[/tr/dear-passengers-sistem-gereksinimleri/|bilgisayarınızın gereksinimleri karşılayıp karşılamadığını]] kontrol edin. Steam’de şu anda fiyat veya ön sipariş seçeneği görünmüyor.',
+      '[[/tr/dear-passengers-kac-kisilik/|Çevrimiçi oyun]] için oda sahibi dahil en fazla dört kişi bir araya gelebilecek. İki kişi de uçuşa başlayabilecek. Arkadaşlarınız davetle ya da oda koduyla katılabilecek.'
     ]},
     { id: 'durum', kicker: 'GÜNCEL DURUM', heading: 'Dear Passengers çıkış, demo ve indirme durumu', paragraphs: [
+      `[[${officialUrls.kyivWishlists}|Games Gathering Kyiv duyurusuna]] göre Dear Passengers üç milyondan fazla istek listesine eklendi. 27 Aralık 2026’da [[${officialUrls.steamTopWishlists}|Steam’in en çok istenen oyunları]] arasında ikinci sıradaydı. Sıralama zamanla değişebilir.`,
       'Steam’deki hedef 2026’dan 2027’nin ilk çeyreğine alındı. Windows dışında bir platform henüz doğrulanmadı. FLEXUS kapalı test için resmî Discord kanalının takip edilmesini öneriyor. Herkese açık demo veya Steam Playtest başvurusu yok.',
       'Dear Passengers oyunu şu anda indirilemez. APK, crack, torrent veya ücretsiz tam sürüm iddiaları FLEXUS tarafından doğrulanmadı. [[/tr/dear-passengers-indir/|Türkçe güvenli indirme rehberi]], “indir” aramasını sahte dosya tuzağına dönüştürmeden doğru mağaza durumunu açıklar.'
     ]},

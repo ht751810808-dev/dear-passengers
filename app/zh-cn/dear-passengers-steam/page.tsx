@@ -1,3 +1,4 @@
+import { officialUrls } from '@/lib/game-facts';
 import type { Metadata } from 'next';
 import Image from 'next/image';
 import Link from 'next/link';
@@ -266,8 +267,9 @@ export default function ChineseDearPassengersSteamPage() {
                   愿望单是一项可随时移除的收藏操作，不会扣款、锁定版本、分配密钥或下载游戏。想追踪更新，也可以关注产品并查看官方公告。
                 </p>
                 <p>
-                  判断 <strong>Dear Passengers Steam</strong> 是否真正开放新操作，应以商店出现可点击的新控件或 FLEXUS 的
-                  可追溯公告为准。社区留言、搜索摘要和用户标签可以反映兴趣，却不能改变购买状态或把年份窗口变成精确日期。
+                  FLEXUS 在 <a href={officialUrls.kyivWishlists}>Games Gathering 基辅大会介绍</a>中披露，愿望单已超过 300 万。
+                  2026 年 12 月 27 日关闭偏好筛选后，Dear Passengers 在 <a href={officialUrls.steamTopWishlists}>Steam 愿望单榜</a>排名第 2。
+                  排名会变化，愿望单数量也不能用来推算销量或在线人数。
                 </p>
                 <ol className="steps article-steps">
                   <li><span>01</span><p><strong>打开 App 4534960。</strong>先匹配 Valve 域名、编号和 Dear Passengers Steam 产品名。</p></li>

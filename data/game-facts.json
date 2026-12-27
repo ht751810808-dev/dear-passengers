@@ -39,11 +39,17 @@
       "url": "https://www.youtube.com/watch?v=XRvd_HZesys",
       "lastCheckedAt": "2026-08-10"
     },
+    "games-gathering-kyiv": {
+      "label": "FLEXUS at Games Gathering Kyiv 2026, published by the conference organizer",
+      "kind": "platform-documentation",
+      "url": "https://ua.linkedin.com/posts/games-gathering_gamesgathering-flexus-dearpassengers-activity-7531267132509122560-gqjf",
+      "lastCheckedAt": "2026-12-27"
+    },
     "steam-top-wishlists": {
       "label": "Steam Top Wishlists with preference filtering disabled",
       "kind": "official-store",
       "url": "https://store.steampowered.com/search/?filter=popularwishlist&ignore_preferences=1",
-      "lastCheckedAt": "2026-09-02"
+      "lastCheckedAt": "2026-12-27"
     },
     "steam-july-31-announcement": {
       "label": "Official July 31 Dear Passengers Steam announcement",
@@ -84,7 +90,7 @@
     "steam-october-2-qa": {
       "label": "FLEXUS official October 2 Q&A",
       "kind": "official-developer-channel",
-      "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1845383656386526",
+      "url": "https://store.steampowered.com/news/app/4534960/view/675133527946167235",
       "lastCheckedAt": "2026-12-27"
     }
   },
@@ -330,24 +336,24 @@
     "interest.wishlists": {
       "label": "Developer-reported wishlists",
       "status": "confirmed",
-      "value": 2000000,
-      "shortValue": "2 MILLION REPORTED",
-      "summary": "FLEXUS reported two million wishlists on July 31; this is not a sales or active-player count.",
-      "sourceIds": ["steam-july-31-announcement"],
-      "verifiedAt": "2026-08-29",
+      "value": "Over 3 million",
+      "shortValue": "3 MILLION+ REPORTED",
+      "summary": "FLEXUS reported over three million Steam wishlists in the Games Gathering Kyiv announcement. The studio had reported two million on July 31.",
+      "sourceIds": ["games-gathering-kyiv", "steam-july-31-announcement"],
+      "verifiedAt": "2026-12-27",
       "ownerRoutes": ["/dear-passengers-news/"],
-      "affectedRoutes": ["/", "/dear-passengers-steam/", "/dear-passengers-release-date/"]
+      "affectedRoutes": ["/", "/dear-passengers-steam/", "/dear-passengers-developer-flexus/", "/zh-cn/", "/zh-cn/dear-passengers-steam/"]
     },
     "interest.topWishlistsSnapshot": {
       "label": "Steam Top Wishlists dated snapshot",
       "status": "observed",
-      "value": "No. 4 on 2026-09-02 with Steam preference filtering disabled",
-      "shortValue": "NO. 4 · SEP 2 SNAPSHOT",
-      "summary": "Dear Passengers appeared at No. 4 during the September 2 preference-neutral check; this is a dated, changeable snapshot rather than a permanent rank.",
+      "value": "No. 2 on 2026-12-27 with Steam preference filtering disabled",
+      "shortValue": "NO. 2 · DEC 27 SNAPSHOT",
+      "summary": "Steam Top Wishlists listed Dear Passengers between Deadlock and Light No Fire on December 27. Rankings can change.",
       "sourceIds": ["steam-top-wishlists"],
-      "verifiedAt": "2026-09-02",
+      "verifiedAt": "2026-12-27",
       "ownerRoutes": ["/dear-passengers-news/"],
-      "affectedRoutes": ["/", "/dear-passengers-steam/"]
+      "affectedRoutes": ["/", "/dear-passengers-steam/", "/dear-passengers-developer-flexus/", "/zh-cn/", "/zh-cn/dear-passengers-steam/"]
     },
     "events.gamescom2026Participation": {
       "label": "FLEXUS Gamescom 2026 participation",
@@ -428,9 +434,9 @@
     "dateLabel": "DEC 27",
     "yearLabel": "2026",
     "headline": "Steam now lists Q1 2027",
-    "summary": "Our December 27 store check found a new Windows release window. The latest Steam post was a Halloween greeting. No exact day or public test date has been announced.",
-    "sourceIds": ["steam-store", "steam-news"],
-    "factIds": ["release.window", "release.exactDate", "access.publicDemoAvailability"],
+    "summary": "Steam lists January through March for Windows PC. Dear Passengers ranked second on Steam Top Wishlists on December 27, after FLEXUS reported over 3 million wishlists. No launch day or public test date has been announced.",
+    "sourceIds": ["steam-store", "steam-news", "games-gathering-kyiv", "steam-top-wishlists"],
+    "factIds": ["release.window", "release.exactDate", "access.publicDemoAvailability", "interest.wishlists", "interest.topWishlistsSnapshot"],
     "ownerRoute": "/dear-passengers-news"
   }
 }

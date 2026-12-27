@@ -1,3 +1,5 @@
+import { officialUrls } from '@/lib/game-facts';
+
 export type PortugueseFaq = { question: string; answer: string };
 export type PortugueseSection = { id: string; kicker: string; heading: string; paragraphs: string[]; bullets?: string[] };
 export type PortugueseGuide = {
@@ -306,16 +308,20 @@ export const portugueseGuides: PortugueseGuide[] = [
     answer: 'A nova previsão aparece na loja. A publicação mais recente da FLEXUS nas notícias da Steam continua sendo a mensagem de Halloween de 30 de outubro. Em 2 de outubro, o estúdio detalhou o cooperativo e os planos para testes fechados.',
     note: 'Rankings são fotografias datadas; números de wishlist são declarações da desenvolvedora. Ambos são registrados com fonte e não são convertidos em vendas, receita ou usuários ativos.',
     heroImage: '/images/dear-passengers-1-5-million-wishlists.webp', heroAlt: 'Arte oficial do marco de 1,5 milhão usada nas notícias brasileiras de Dear Passengers',
-    confirmed: ['Dois milhões de wishlists informados pela FLEXUS em 31/07', '4º lugar em recorte da Top Wishlists de 02/09', 'FLEXUS incluída como participante B2B no balanço oficial da Gamescom de 31/08', 'Primeiro trimestre de 2027'], unknown: ['Total vivo auditável pela Steam', 'Se uma build de Dear Passengers foi exibida na Gamescom', 'Se houve hands-on público na feira', 'Data e acesso da demo pública', 'Data exata e preço'],
+    confirmed: ['Mais de três milhões de listas de desejos segundo a FLEXUS', '2º lugar no Steam Top Wishlists em 27/12/2026', 'FLEXUS incluída como participante B2B no balanço oficial da Gamescom de 31/08', 'Primeiro trimestre de 2027'], unknown: ['Total vivo auditável pela Steam', 'Se uma build de Dear Passengers foi exibida na Gamescom', 'Se houve hands-on público na feira', 'Data e acesso da demo pública', 'Data exata e preço'],
     sections: [
       { id: 'lancamento-2027', kicker: 'STEAM · 27 DEZ 2026', heading: 'Estreia prevista entre janeiro e março de 2027', paragraphs: [
         'Ao conferir a [[/pt-br/dear-passengers-data-de-lancamento/|data de lançamento]] na Steam, encontramos a nova previsão para o primeiro trimestre de 2027. A loja não especifica em que dia ocorreu a mudança.',
         'Nas respostas de 2 de outubro, a FLEXUS explicou que até quatro pessoas podem jogar juntas por convite ou código de sala. O estúdio orientou os interessados em testes fechados a acompanhar o Discord. A mensagem de Halloween não abriu inscrições.'
       ]},
+      { id: 'steam-wishlists', kicker: 'LISTAS DE DESEJOS', heading: 'Mais de três milhões de listas de desejos na Steam', paragraphs: [
+        `No [[${officialUrls.kyivWishlists}|anúncio da Games Gathering Kyiv]], a FLEXUS informou que Dear Passengers já estava em mais de três milhões de listas de desejos na Steam.`,
+        `Em 27 de dezembro de 2026, consultamos o [[${officialUrls.steamTopWishlists}|ranking de jogos mais desejados da Steam]] sem filtros de preferência. O jogo estava em 2º lugar, entre Deadlock e Light No Fire. A posição pode mudar e a contagem não mede vendas ou jogadores ativos.`
+      ]},
       { id: 'flexus-top-three', kicker: 'FLEXUS · 2026-09-05 UTC', heading: "FLEXUS anuncia Top 3 nas listas de desejos", paragraphs: ["Em 5 de setembro de 2026 UTC, já 6 de setembro em Pequim, a FLEXUS anunciou que Dear Passengers chegou ao Top 3 das listas de desejos do Steam. Conferimos a publicação original em 18 de setembro. É um anúncio datado da desenvolvedora, não a posição ao vivo de hoje. O post não informa novo total de desejos, preço, data da demo ou dia de lançamento.", "[[https://x.com/Flexus_Games/status/2096355416355533302|Publicação original da FLEXUS]]"] },
       { id: 'linha-tempo', kicker: 'LINHA DO TEMPO', heading: 'Quais são as últimas notícias de Dear Passengers?', paragraphs: [
         'Em 2 de setembro, a listagem pública da Steam Top Wishlists, verificada sem filtros de preferências pessoais, colocou Dear Passengers na 4ª posição. É um recorte datado e variável, não ranking de vendas, quantidade absoluta de contas ou previsão de receita.',
-        'A FLEXUS informou dois milhões de wishlists em 31 de julho. O número substitui como marco mais recente as mensagens anteriores de 1,5 milhão e “perto de dois milhões”, mas continua sendo declaração da desenvolvedora. O post de 31 de julho permanecia, em 2 de setembro, a notícia mais recente dedicada ao jogo no feed da Steam.'
+        'A FLEXUS informou dois milhões de wishlists em 31 de julho. A marca de julho veio depois de 1,5 milhão e foi superada quando a equipe anunciou mais de três milhões na Games Gathering Kyiv. O post de 31 de julho permanecia, em 2 de setembro, a notícia mais recente dedicada ao jogo no feed da Steam.'
       ]},
       { id: 'demo-produto', kicker: 'DESENVOLVIMENTO', heading: 'As notícias mudaram data, demo ou plataformas?', paragraphs: [
         'A Steam agora prevê o lançamento entre janeiro e março de 2027 para Windows. A FLEXUS confirmou salas de até quatro jogadores. A loja ainda não informa preço nem oferece demo ou inscrição pública. O português brasileiro continua fora da lista de idiomas.',
@@ -333,7 +339,7 @@ export const portugueseGuides: PortugueseGuide[] = [
     ],
     faqs: [
       { question: 'Qual é a última notícia de Dear Passengers?', answer: 'A loja passou a indicar o primeiro trimestre de 2027. A última notícia da FLEXUS na Steam é a mensagem de Halloween de 30 de outubro.' },
-      { question: 'Dear Passengers chegou a dois milhões de wishlists?', answer: 'A FLEXUS informou essa marca em 31/07. É um dado da desenvolvedora, não venda ou número de jogadores.' },
+      { question: 'Quantas listas de desejos incluem Dear Passengers?', answer: 'A FLEXUS informou que o jogo passou de três milhões de listas de desejos na Steam. Na consulta de 27 de dezembro de 2026, estava em 2º lugar.' },
       { question: 'A data de lançamento mudou?', answer: 'Sim. A Steam alterou a previsão de 2026 para o primeiro trimestre de 2027.' },
       { question: 'A demo foi lançada?', answer: 'Não; existe plano, mas nenhum acesso público.' },
       { question: 'Dear Passengers tem data de 31 de dezembro?', answer: 'Não. A previsão atual da Steam é de janeiro a março de 2027.' },
@@ -433,6 +439,7 @@ export const portugueseGuides: PortugueseGuide[] = [
       ]},
       { id: 'declaracoes', kicker: 'O QUE A FLEXUS DISSE', heading: 'Quais planos a desenvolvedora anunciou para Dear Passengers?', paragraphs: [
         'A descrição do produto apresenta uma tripulação da pior companhia aérea, dividida entre cockpit e cabine. Em entrevista direta, um cofundador falou sobre preparar uma build jogável para a Gamescom e liberar uma demo pública posteriormente. Até agora, a página da Steam não oferece essa demo.',
+        `No [[${officialUrls.kyivWishlists}|anúncio da Games Gathering Kyiv]], a FLEXUS informou que Dear Passengers já estava em mais de três milhões de listas de desejos na Steam.`,
         'Em 31 de julho, a FLEXUS informou que Dear Passengers havia chegado a dois milhões de listas de desejos. O número representa interesse, não vendas ou jogadores ativos.'
       ]},
       { id: 'limites', kicker: 'INFORMAÇÕES AUSENTES', heading: 'O que ainda não sabemos sobre a produção de Dear Passengers?', paragraphs: [
@@ -450,7 +457,7 @@ export const portugueseGuides: PortugueseGuide[] = [
       { question: 'Valve desenvolve Dear Passengers?', answer: 'Não. Valve opera a Steam; a desenvolvedora é a FLEXUS.' },
       { question: 'Qual engine Dear Passengers usa?', answer: 'A FLEXUS confirmou em 2 de outubro que o jogo usa Unity.' },
       { question: 'A FLEXUS confirmou uma demo?', answer: 'Confirmou o plano de uma build de Gamescom e uma demo pública posterior, sem data.' },
-      { question: 'Dear Passengers tem dois milhões de jogadores?', answer: 'Não. A FLEXUS informou em 31 de julho que o jogo atingiu dois milhões de listas de desejos. Essa marca não mede jogadores ativos.' },
+      { question: 'O que significa a marca de três milhões?', answer: 'Segundo a FLEXUS, o jogo entrou em mais de três milhões de listas de desejos da Steam. A contagem não mede jogadores ativos.' },
       { question: 'Dear Passengers terá versão mobile?', answer: 'Não foi anunciada; Windows é a única plataforma confirmada.' },
     ], related: ['dear-passengers-noticias', 'dear-passengers-demo', 'dear-passengers-data-de-lancamento', 'dear-passengers-recursos-confirmados'],
   },
@@ -515,12 +522,13 @@ export const portugueseHomeGuide: PortugueseGuide = {
       'Para jogar com amigos, veja [[/pt-br/dear-passengers-quantos-jogadores/|quantos jogadores cabem em uma sala]]. A FLEXUS confirmou convites e códigos de sala. Você também pode jogar em dupla.'
     ]},
     { id: 'estado', kicker: 'ESTADO DO PRODUTO', heading: 'Qual é a situação de lançamento, demo e idioma?', paragraphs: [
+      `Segundo a [[${officialUrls.kyivWishlists}|Games Gathering Kyiv]], Dear Passengers entrou em mais de três milhões de listas de desejos. Em 27 de dezembro de 2026, o jogo estava em [[${officialUrls.steamTopWishlists}|2º lugar entre os mais desejados da Steam]]. A posição pode mudar.`,
       'A previsão passou para o primeiro trimestre de 2027. A FLEXUS recomenda acompanhar o Discord para saber sobre os testes fechados. A Steam ainda não oferece demo pública nem inscrição aberta.',
       'A loja pode ser navegada em português brasileiro, porém a tabela do jogo marca Português (Brasil) como indisponível. Isso significa que este site explica o produto em pt-BR, não que Dear Passengers tenha menus, voz ou legenda em português. O [[/pt-br/dear-passengers-data-de-lancamento/|guia de lançamento]] mantém essa diferença visível.'
     ]},
     { id: 'fontes', kicker: 'FONTES E CORREÇÕES', heading: 'Como o guia brasileiro verifica Dear Passengers?', paragraphs: [
       'Steam é a fonte principal para plataforma, modos, idioma e hardware. Vídeos oficiais comprovam cenas, não especificações. Entrevistas diretas dão contexto para planos de demo. Informação sensível ao tempo recebe data; quando um fato não foi anunciado, a resposta é “desconhecido”.',
-      'O mercado brasileiro já contém uma página que atribui a Dear Passengers 31 de dezembro, 35 horas de história, mais de 150 horas para completar e porcentagem de conclusão antes do lançamento. Esses campos não aparecem em fonte oficial. Nosso conteúdo registra o erro como razão editorial, sem copiar números falsos para gerar tráfego.'
+      'Para conferir a versão certa na loja, procure o número 4534960 no endereço da Steam e veja se a FLEXUS aparece como desenvolvedora e distribuidora. Outros jogos de aviação têm datas, demos e preços próprios.'
     ]},
   ],
   localContext: [

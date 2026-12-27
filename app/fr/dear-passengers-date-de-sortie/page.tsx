@@ -1,3 +1,4 @@
+import { officialUrls } from '@/lib/game-facts';
 import PlatformGuide, { guideMetadata, type Guide } from '@/components/PlatformGuide';
 
 const guide: Guide = {
@@ -88,7 +89,7 @@ const guide: Guide = {
       id: 'prix',
       title: 'Dear Passengers : date de sortie, prix et précommande',
       paragraphs: [
-        'Vous pouvez ajouter gratuitement le jeu à votre liste de souhaits pour suivre son lancement. Aucun tarif français, prix de précommande ou bonus de réservation n’a été annoncé.',
+        'Deux questions restent ouvertes pour Dear Passengers : date de sortie exacte et prix en euros. FLEXUS a annoncé plus de 3 millions d’ajouts aux listes de souhaits lors de la présentation du studio pour Games Gathering Kyiv. Le 27 décembre 2026, le jeu occupait la deuxième place du classement des jeux les plus souhaités sur Steam. Ce rang peut changer.',
         'Si vous prévoyez un achat à plusieurs, attendez de voir les offres dans votre région avant de répartir les frais. Les quatre places d’un salon ne vous renseignent ni sur le nombre de licences comprises dans une offre ni sur le prix de chaque exemplaire.',
       ],
       link: ['Consulter le point sur le prix (en anglais)', '/dear-passengers-price/'],
@@ -143,6 +144,8 @@ const guide: Guide = {
     },
   ],
   sources: [
+    ['Présentation de FLEXUS par Games Gathering Kyiv', officialUrls.kyivWishlists],
+    ['Classement des listes de souhaits sur Steam', officialUrls.steamTopWishlists],
     ['Fiche officielle de Dear Passengers, date de sortie sur PC', 'https://store.steampowered.com/app/4534960/Dear_Passengers/?l=french'],
     ['Actualités du studio sur Steam', 'https://steamcommunity.com/app/4534960/allnews/?l=french'],
     ['Questions-réponses de FLEXUS du 2 octobre (en anglais)', 'https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1845383656386526'],

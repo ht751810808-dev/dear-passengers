@@ -84,6 +84,9 @@ export type FactSourceId = keyof RegistryJson['sources'];
 export const gameFactRegistry = registryJson as GameFactRegistry;
 
 export const officialUrls = {
+  steamQA: gameFactRegistry.sources['steam-october-2-qa'].url,
+  steamTopWishlists: gameFactRegistry.sources['steam-top-wishlists'].url,
+  kyivWishlists: gameFactRegistry.sources['games-gathering-kyiv'].url,
   steamStore: gameFactRegistry.sources['steam-store'].url,
   steamNews: gameFactRegistry.sources['steam-news'].url,
   flexusInterview: gameFactRegistry.sources['flexus-interview'].url,

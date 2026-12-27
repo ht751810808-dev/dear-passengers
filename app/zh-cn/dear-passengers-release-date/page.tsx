@@ -1,3 +1,4 @@
+import { officialUrls } from '@/lib/game-facts';
 import type { Metadata } from 'next';
 import Image from 'next/image';
 import Link from 'next/link';
@@ -317,7 +318,7 @@ export default function ChineseReleaseDatePage() {
                   <div><time>7 月 15 日<br />2026</time><p><strong>开发者说明试玩计划。</strong> 具名采访提到 Gamescom Demo，并表示之后会推出公开 Demo。</p></div>
                   <div><time>7 月 16 日<br />2026</time><p><strong>FLEXUS 报告愿望单里程碑。</strong> 官方公司渠道称 36 小时达到 70 万愿望单；该数字属于开发者报告，不代表销量。</p></div>
                   <div><time>7 月 17 日<br />2026</time><p><strong>两天达到 100 万愿望单。</strong> FLEXUS 表示游戏进入 Steam 愿望单 Top 25；创始人采访时称约为 120 万，并重申 2026 年目标但不会赶工。</p></div>
-                  <div><time>10 月 2 日<br />2026</time><p><strong><a href="https://store.steampowered.com/news/app/4534960/">开发者答疑</a>。</strong> FLEXUS 确认当前最多 4 人联机，支持双人组队、邀请和房间码，并提到计划开展封闭测试。</p></div>
+                  <div><time>10 月 2 日<br />2026</time><p><strong><a href={officialUrls.steamQA}>开发者答疑</a>。</strong> FLEXUS 确认当前最多 4 人联机，支持双人组队、邀请和房间码，并提到计划开展封闭测试。</p></div>
                   <div><time>10 月 30 日<br />2026</time><p><strong>万圣节消息。</strong> 这是截至核验时最新的 Steam 公告，未给出具体发售日。</p></div>
                   <div><time>12 月 27 日<br />2026</time><p><strong>本站核验。</strong> <a href={STEAM_URL}>Steam 商店</a>现标注 2027 年第一季度。此日期仅记录本站查询时间。</p></div>
                 </div>

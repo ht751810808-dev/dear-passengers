@@ -321,9 +321,10 @@ export default function DearPassengersSteamPage() {
                   install files. A Dear Passengers Steam follow can notify signed-in users about later store updates.
                 </p>
                 <p>
-                  FLEXUS reported a Dear Passengers Steam wishlist milestone of two million on July 31 and described
-                  the game as Steam Top 6 at that dated moment. This is a developer report, not a public live counter;
-                  wishlists are not sales, downloads, owners, active players, or reviews.
+                  FLEXUS reported two million wishlists on July 31 and later announced more than{' '}
+                  <a href={officialUrls.kyivWishlists}>3 million at Games Gathering Kyiv</a>. On December 27, 2026,
+                  Dear Passengers ranked No. 2 on <a href={officialUrls.steamTopWishlists}>Steam Top Wishlists</a>.
+                  Steam shows the order of games. The total comes from the studio.
                 </p>
                 <p>
                   The Dear Passengers Steam status has no purchase, install, preorder, Early Access, Playtest, or

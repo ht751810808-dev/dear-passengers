@@ -2,7 +2,7 @@ import { readdir, readFile } from 'node:fs/promises';
 import { join, relative } from 'node:path';
 
 const SITE_ORIGIN = 'https://dearpassengers.net';
-const LOCALES = new Set(['de', 'ar', 'tr', 'pt-br', 'es', 'my', 'ru', 'cs', 'it', 'zh-cn']);
+const LOCALES = new Set(['de', 'ar', 'tr', 'pt-br', 'es', 'my', 'ru', 'cs', 'it', 'fr', 'zh-cn']);
 const UTILITY_ROUTES = new Set([
   '/about/', '/contact/', '/privacy-policy/', '/editorial-policy/',
   '/de/ueber-uns/', '/de/kontakt/', '/de/datenschutz/', '/de/redaktionsrichtlinien/',
@@ -61,7 +61,7 @@ function routeLocale(route) {
 }
 
 function isLocaleHome(route) {
-  return route === '/' || /^\/(de|ar|tr|pt-br|es|my|ru|cs|it|zh-cn)\/$/.test(route);
+  return route === '/' || /^\/(de|ar|tr|pt-br|es|my|ru|cs|it|fr|zh-cn)\/$/.test(route);
 }
 
 function hasId(html, hash) {

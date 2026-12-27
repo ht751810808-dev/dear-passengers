@@ -1,3 +1,4 @@
+import { officialUrls } from '@/lib/game-facts';
 import Image from 'next/image';
 import Link from 'next/link';
 import type { GamePageContent } from '@/app/game-dear-passengers/game-content';
@@ -10,7 +11,7 @@ const FLEXUS_INTERVIEW = 'https://gamedev.dou.ua/articles/dear-passengers-interv
 
 export default function GameDearPassengersPage({ content }: { content: GamePageContent }) {
   const pageUrl = `https://dearpassengers.net${content.canonicalPath}`;
-  const steamUrl = `https://store.steampowered.com/app/4534960/Dear_Passengers/${content.steamLanguage ? `?l=${content.steamLanguage}` : ''}`;
+  const steamUrl = `${officialUrls.steamStore}${content.steamLanguage ? `?l=${content.steamLanguage}` : ''}`;
   const articleSchema = {
     '@context': 'https://schema.org', '@type': 'Article', headline: content.title, description: content.description,
     mainEntityOfPage: pageUrl, datePublished: '2026-07-30', dateModified: content.dateModified || '2026-07-30', inLanguage: content.locale,
@@ -59,7 +60,7 @@ export default function GameDearPassengersPage({ content }: { content: GamePageC
             <section id="keyword-context"><span className="kicker">{content.keywordToc}</span><h2>{content.keywordHeading}</h2>{content.keywordContext.map((paragraph) => <p key={paragraph}>{paragraph}</p>)}</section>
             <section id="method"><span className="kicker">{content.methodKicker}</span><h2>{content.methodHeading}</h2>{content.methodParagraphs.map((paragraph) => <p key={paragraph}>{paragraph}</p>)}</section>
             <section id="faq"><span className="kicker">{content.faqKicker}</span><h2>{content.faqHeading}</h2><p>{content.faqIntro}</p><FAQ items={content.faqs} /></section>
-            <section id="sources"><span className="kicker">{content.sourcesKicker}</span><h2>{content.sourcesHeading}</h2><p>{content.sourcesIntro}</p><ul><li><a href={steamUrl} target="_blank" rel="noopener noreferrer">{content.steamSourceLabel}</a></li><li><a href={FLEXUS_INTERVIEW} target="_blank" rel="noopener noreferrer">{content.interviewSourceLabel}</a></li></ul></section>
+            <section id="sources"><span className="kicker">{content.sourcesKicker}</span><h2>{content.sourcesHeading}</h2><p>{content.sourcesIntro}</p><ul><li><a href={steamUrl} target="_blank" rel="noopener noreferrer">{content.steamSourceLabel}</a></li><li><a href={officialUrls.steamQA} target="_blank" rel="noopener noreferrer">{content.qaSourceLabel}</a></li><li><a href={FLEXUS_INTERVIEW} target="_blank" rel="noopener noreferrer">{content.interviewSourceLabel}</a></li></ul></section>
             <section className="related-guide"><span className="kicker">{content.relatedKicker}</span><h2>{content.relatedHeading}</h2><p>{content.relatedIntro}</p><div className="related-actions">{content.related.map((item, index) => <Link className={index === 0 ? 'button' : 'button button-ghost'} href={item.href} key={item.href}>{item.label} →</Link>)}</div></section>
           </div>
         </div>

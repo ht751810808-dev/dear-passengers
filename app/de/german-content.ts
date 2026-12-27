@@ -1,3 +1,5 @@
+import { officialUrls } from '@/lib/game-facts';
+
 export type GermanFaq = { question: string; answer: string };
 
 export type GermanSection = {
@@ -494,6 +496,10 @@ export const germanGuides: GermanGuide[] = [
         'Im [[https://store.steampowered.com/news/app/4534960/|Steam-Newsfeed]] ist der Halloween-Beitrag vom 30. Oktober die jüngste Meldung. Am 2. Oktober bestätigte FLEXUS in einer Fragerunde, dass zwei Personen gemeinsam spielen können und die aktuelle Obergrenze bei vier liegt. Der Beitritt ist per Einladung oder Raumcode möglich.',
         'Für Informationen zu geschlossenen Tests verweist FLEXUS auf Discord. Bei der Prüfung gab es auf Steam keine öffentliche Anmeldung und keinen Demo-Download.'
       ]},
+      { id: 'steam-wishlists', kicker: 'WUNSCHLISTEN', heading: 'Über drei Millionen Wunschlisten und Platz 2 auf Steam', paragraphs: [
+        `Im [[${officialUrls.kyivWishlists}|Beitrag zur Games Gathering 2026 in Kyiv]] meldete FLEXUS, dass Dear Passengers auf mehr als drei Millionen Steam-Wunschlisten steht.`,
+        `Am 27. Dezember 2026 belegte Dear Passengers auf der [[${officialUrls.steamTopWishlists}|Steam-Liste „Top Wishlists“]] ohne persönliche Filter Platz 2 hinter Deadlock und vor Light No Fire. Die Platzierung kann sich ändern. Wunschlisten geben keinen Aufschluss über Verkäufe oder aktive Spieler.`
+      ]},
       { id: 'flexus-top-three', kicker: 'FLEXUS · 2026-09-05 UTC', heading: "FLEXUS meldet Steam-Wunschlisten Top 3", paragraphs: ["FLEXUS meldete am 5. September 2026 UTC (6. September in Peking), dass Dear Passengers die Top 3 der Steam-Wunschlisten erreicht habe. Die Originalmeldung wurde hier am 18. September geprüft. Das ist eine datierte Entwicklerangabe, kein heutiger Live-Rang. Der Beitrag nennt weder eine neue Wunschlistenzahl noch einen Preis, Demo-Termin oder Veröffentlichungstag.", "[[https://x.com/Flexus_Games/status/2096355416355533302|Originalmeldung von FLEXUS]]"] },
       { id: 'aktuell', kicker: 'RÜCKBLICK', heading: 'Wunschlisten im Juli und September', paragraphs: [
         'Am 02.09.2026 stand Dear Passengers in einer ohne persönliche Präferenzfilter geprüften Momentaufnahme der öffentlich sichtbaren Steam-Liste „Top Wishlists“ auf Platz 4. Diese Position kann sich ändern und ist weder Verkaufsrang noch Qualitätswertung. Sie wird deshalb immer mit Prüfdatum und Listenart genannt.',
@@ -501,7 +507,7 @@ export const germanGuides: GermanGuide[] = [
         'Die damalige Store-Seite führte noch 2026 als Ziel. Heute gilt das erste Quartal 2027. Der [[/de/dear-passengers-release/|Release-Guide]] erklärt das Zeitfenster für Windows-PC.'
       ]},
       { id: 'timeline', kicker: 'ZEITLEISTE', heading: 'Dear Passengers News seit der Ankündigung', paragraphs: [
-        'Nach der öffentlichen Vorstellung meldete FLEXUS zunächst 700.000 Einträge innerhalb von 36 Stunden, danach eine Million, am 19.07. 1,5 Millionen und am 31.07. zwei Millionen. Jede Zahl ist ein datierter Studiobericht. Der Stand vom 31.07. ist die jüngste dieser Zahlen und kein unabhängiger Live-Zähler.',
+        'Nach der öffentlichen Vorstellung meldete FLEXUS zunächst 700.000 Einträge innerhalb von 36 Stunden, danach eine Million, am 19.07. 1,5 Millionen und am 31.07. zwei Millionen. Jede Zahl ist ein datierter Studiobericht. Die spätere Meldung zur Games Gathering Kyiv nennt bereits über drei Millionen Einträge.',
         'Die öffentliche Rangfolge wurde ebenfalls nur als Momentaufnahme gespeichert: Platz 12 am 22.07., Platz 9 am 24.07., Platz 4 am 29.08. und erneut Platz 4 am 02.09.2026 bei Prüfungen ohne persönliche Präferenzfilter. Diese historischen Punkte zeigen Bewegung, garantieren aber keine dauerhafte Position.',
         'Am 31. Juli sprach FLEXUS über ein geplantes Gameplay-Video. Im Oktober folgten die Fragerunde zum Spiel und die Halloween-Meldung. Der genaue Veröffentlichungstag der Vollversion ist weiterhin offen.'
       ]},
@@ -527,7 +533,7 @@ export const germanGuides: GermanGuide[] = [
       ]},
       { id: 'folgen', kicker: 'VERLÄSSLICH FOLGEN', heading: 'Wo man Dear Passengers News prüfen kann', paragraphs: [
         'Die Steam-Produktseite und ihre Neuigkeiten sind die erste Adresse für Store-Felder und Veröffentlichungen. Offizielle FLEXUS-Kanäle liefern Studioaussagen und Video. Direkte Interviews können Kontext geben, müssen aber zwischen Ziel, Plan und fester Ankündigung unterscheiden. Medien helfen bei Zusammenfassung und lokaler Einordnung.',
-        'Ein guter Bericht verlinkt die Originalquelle, nennt Datum und vermeidet stärkere Sprache als das Original. „Geplant“ wird nicht zu „garantiert“, „2026“ nicht zu „31.12.2026“ und sichtbare Figuren nicht zu einer Lobbygröße. Diese Regeln gelten für alle Dear Passengers News auf dieser Seite.',
+        'Ein guter Bericht verlinkt die Originalquelle, nennt Datum und vermeidet stärkere Sprache als das Original. „Geplant“ wird nicht zu „garantiert“, „erstes Quartal 2027“ nicht zu „31.03.2027“ und sichtbare Figuren nicht zu einer Lobbygröße. Diese Regeln gelten für alle Dear Passengers News auf dieser Seite.',
         'Korrekturhinweise können über [[/de/kontakt/|die Kontaktseite]] eingereicht werden. Die [[/de/redaktionsrichtlinien/|deutschen Redaktionsregeln]] erklären, wie bestätigte, beobachtete und unbekannte Angaben markiert werden. Zeitkritische Werte werden nach einer neuen Prüfung mit Datum aktualisiert.'
       ]}
     ],
@@ -535,7 +541,7 @@ export const germanGuides: GermanGuide[] = [
       { question: 'Was sind die neuesten Dear Passengers News?', answer: 'Steam nennt für Windows jetzt das erste Quartal 2027. Der letzte Steam-Beitrag war die Halloween-Meldung vom 30. Oktober.' },
       { question: 'Gibt es einen neuen Release-Termin?', answer: 'Das Zeitfenster hat sich von 2026 auf das erste Quartal 2027 verschoben. Einen konkreten Tag hat FLEXUS noch nicht genannt.' },
       { question: 'Ist die Dear Passengers Demo erschienen?', answer: 'Nein. Sie ist geplant, aber auf Steam noch nicht öffentlich verfügbar.' },
-      { question: 'Wie viele Wunschlisten hat Dear Passengers?', answer: 'FLEXUS meldete am 31.07.2026 zwei Millionen. Das ist eine Entwicklerangabe und keine öffentlich auditierbare Live-, Verkaufs- oder Spielerzahl.' },
+      { question: 'Wie viele Wunschlisten hat Dear Passengers?', answer: 'Zur Games Gathering Kyiv meldete FLEXUS über drei Millionen Steam-Wunschlisten. Am 27. Dezember 2026 lag das Spiel auf Platz 2 der Wunschlisten-Charts.' },
       { question: 'Kommt Dear Passengers für Konsole?', answer: 'Nicht angekündigt. Windows-PC über Steam ist weiterhin die einzige bestätigte Plattform.' },
       { question: 'Wie werden Dear Passengers News geprüft?', answer: 'Store-Felder kommen von Steam, Studioaussagen werden FLEXUS zugeschrieben, und Medien- oder Communityberichte werden nicht als Produktbestätigung behandelt.' }
     ],
@@ -673,7 +679,7 @@ export const germanGuides: GermanGuide[] = [
     h1: 'Dear Passengers Entwickler:',
     h1Accent: 'Wer hinter FLEXUS Games steht',
     intro: 'Der Dear Passengers Entwickler und Publisher ist FLEXUS. Das Studio wurde 2020 gegründet, arbeitete zuvor vor allem an Mobile-Spielen und entwickelt mit Dear Passengers ein PC-Koop-Spiel für Steam. Dieses deutsche Profil trennt Store-Fakten, direkte Interviewaussagen und nicht unabhängig überprüfbare Erfolgsangaben.',
-    answer: 'Dear Passengers wird von FLEXUS entwickelt und veröffentlicht. Das 2020 gegründete Studio arbeitete zuvor an Mobile-Titeln wie Train Miner, Tower Craft und Dye Hard. FLEXUS nennt Kyiv als Studiokontext und berichtete über 1,5 Millionen Wunschlisten. Demo- und Release-Aussagen werden als Entwicklungspläne gekennzeichnet, nicht als garantierte Termine.',
+    answer: 'Dear Passengers wird von FLEXUS entwickelt und veröffentlicht. Das 2020 gegründete Studio arbeitete zuvor an Mobile-Titeln wie Train Miner, Tower Craft und Dye Hard. Das Team aus Kyiv meldete zur Games Gathering über drei Millionen Steam-Wunschlisten. Demo- und Release-Aussagen werden als Entwicklungspläne gekennzeichnet, nicht als garantierte Termine.',
     note: 'Studiohistorie und Produktfelder werden mit Steam und direkten Interviews geprüft. Wunschlisten-, Team- und Produktionsangaben werden dem Studio zugeschrieben, sofern keine unabhängige öffentliche Datenquelle existiert.',
     heroImage: '/images/hero-bg.webp',
     heroAlt: 'Dear Passengers Flugzeugkabine als Hintergrund für das deutsche FLEXUS-Studioprofil',
@@ -694,8 +700,9 @@ export const germanGuides: GermanGuide[] = [
         'Entwicklungsdauer erlaubt keine sichere Aussage über Umfang oder Qualität. Ein langer Prozess kann viele Gründe haben. Eine Rezension der fertigen Arbeit ist erst nach Veröffentlichung möglich. [[/de/dear-passengers-release/|Der Release-Guide]] hält Zeitfenster und feste Ankündigung auseinander.'
       ]},
       { id: 'erfolg', kicker: 'WUNSCHLISTEN', heading: 'Wie FLEXUS den schnellen Wunschlistenanstieg beschreibt', paragraphs: [
-        'FLEXUS berichtete kurz nach der Vorstellung über 700.000, später eine Million und schließlich 1,5 Millionen Wunschlisten. Die öffentliche Steam-Top-Wishlist-Liste führte das Spiel am 24.07.2026 auf Rang 9. Der Rang ist öffentlich beobachtbar; die absolute Zahl stammt aus Studioangaben.',
-        'Wunschlisten sind weder Verkäufe noch aktive Spieler. Sie zeigen Interesse und können sich bis zur Veröffentlichung verändern. Aus 1,5 Millionen Einträgen darf kein Umsatz berechnet werden. Der Dear Passengers Entwickler hat keinen Preis genannt, und nicht jede Wunschliste führt zu einem Kauf.',
+        `Im [[${officialUrls.kyivWishlists}|Beitrag zur Games Gathering 2026 in Kyiv]] meldete FLEXUS, dass Dear Passengers auf mehr als drei Millionen Steam-Wunschlisten steht.`,
+        'Im Juli stieg die von FLEXUS gemeldete Zahl von 700.000 über eine Million und 1,5 Millionen auf zwei Millionen am 31. Juli. Die öffentliche Steam-Top-Wishlist-Liste führte das Spiel am 24.07.2026 auf Rang 9. Der Rang ist öffentlich beobachtbar; die absolute Zahl stammt aus Studioangaben.',
+        'Wunschlisten sind weder Verkäufe noch aktive Spieler. Sie zeigen Interesse und können sich bis zur Veröffentlichung verändern. Auch aus drei Millionen Einträgen lässt sich kein Umsatz berechnen. Der Dear Passengers Entwickler hat keinen Preis genannt, und nicht jede Wunschliste führt zu einem Kauf.',
         'Der [[/de/dear-passengers-news/|deutsche News-Tracker]] speichert Rangstände mit Datum. So bleibt eine spätere Bewegung nachvollziehbar, ohne ältere Werte als falsch zu löschen. Erfolgsangaben werden nicht mit erfundenen Echtzeit-Zählern dargestellt.'
       ]},
       { id: 'demo-release', kicker: 'AUSSAGEN', heading: 'Was FLEXUS zu Demo und Release sagt', paragraphs: [
@@ -718,7 +725,7 @@ export const germanGuides: GermanGuide[] = [
       { question: 'Wer ist der Dear Passengers Entwickler?', answer: 'FLEXUS entwickelt und veröffentlicht Dear Passengers laut Steam selbst.' },
       { question: 'Woher kommt FLEXUS Games?', answer: 'Das Studio beschreibt einen 2020 gegründeten Kontext in Kyiv. Diese Historie stammt aus direkten Studiointerviews.' },
       { question: 'Welche Spiele hat FLEXUS vorher gemacht?', answer: 'Genannt werden Mobile-Titel wie Train Miner, Tower Craft und Dye Hard.' },
-      { question: 'Wie viele Wunschlisten meldet FLEXUS?', answer: 'Das Studio berichtete über 1,5 Millionen Wunschlisten. Die Zahl ist eine Entwicklerangabe.' },
+      { question: 'Wie viele Wunschlisten meldet FLEXUS?', answer: 'FLEXUS meldete zur Games Gathering Kyiv mehr als drei Millionen Steam-Wunschlisten.' },
       { question: 'Hat FLEXUS eine Demo bestätigt?', answer: 'FLEXUS hatte eine öffentliche Demo nach der Gamescom in Aussicht gestellt. Ein Termin und ein Download stehen noch aus.' },
       { question: 'Ist FLEXUS mit Steam verbunden?', answer: 'FLEXUS ist Entwickler und Publisher des Produkts; Steam ist die Vertriebsplattform von Valve. Es handelt sich nicht um dasselbe Unternehmen.' }
     ],
@@ -829,7 +836,7 @@ export const germanHomeGuide: GermanGuide = {
       '[[/de/dear-passengers-systemanforderungen/|Der deutsche Hardware-Guide]] erklärt GPU, CPU, RAM, Speicher und Laptop-Fragen. Messwerte werden erst nach einer veröffentlichten Demo oder Vollversion mit Build und Einstellungen ergänzt.'
     ]},
     { id: 'news', kicker: 'AKTUELLE MELDUNGEN', heading: 'Wunschlisten und Dear Passengers News', paragraphs: [
-      'FLEXUS meldete 1,5 Millionen Wunschlisten. Am 24.07.2026 stand das Dear Passengers Spiel auf Rang 9 der öffentlichen Steam-Top-Wishlist-Liste. Die absolute Zahl ist eine Entwicklerangabe, während der Rang als datierte öffentliche Momentaufnahme beobachtet wurde.',
+      `Laut [[${officialUrls.kyivWishlists}|Games Gathering Kyiv]] stand Dear Passengers auf mehr als drei Millionen Steam-Wunschlisten. Bei unserer Prüfung am 27. Dezember 2026 belegte das Spiel [[${officialUrls.steamTopWishlists}|Platz 2 auf Steam Top Wishlists]]. Der Rang ist eine Momentaufnahme.`,
       'Wunschlisten sind keine Verkäufe und keine aktive Spielerzahl. Sie zeigen starkes Interesse, erlauben aber keine sichere Umsatzrechnung. Der Rang kann sich täglich ändern. [[/de/dear-passengers-news/|Der deutsche News-Tracker]] speichert alte und neue Messpunkte, statt einen dynamischen Wert ohne Datum zu zeigen.',
       'Neue Medien-Reuploads mit bekanntem Trailerbild gelten nicht automatisch als Produktmeldung. Erst neue offizielle Fakten zu Release, Demo, Plattform, Mechanik oder Material verändern den Stand des Guides.'
     ]},

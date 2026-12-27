@@ -1,3 +1,5 @@
+import { officialUrls } from '@/lib/game-facts';
+
 export type MyanmarFaq = { question: string; answer: string };
 export type MyanmarSection = { id: string; kicker: string; heading: string; paragraphs: string[]; bullets?: string[] };
 export type MyanmarGuide = {
@@ -456,10 +458,10 @@ export const myanmarGuides: MyanmarGuide[] = [
     h1: 'Dear Passengers နောက်ဆုံးသတင်းနှင့် တရားဝင် update များ',
     intro: 'Steam တွင် Dear Passengers ဖြန့်ချိမည့်ကာလကို ယခင် 2026 မှ 2027 ပထမသုံးလပတ်သို့ ရွှေ့ထားသည်။ ဒီဇင်ဘာ 27 ရက်တွင် စစ်ဆေးချိန်အထိ ရက်အတိအကျနှင့် ဈေးနှုန်း မထုတ်ပြန်သေးပါ။',
     answer: 'Windows အတွက် 2027 ဇန်နဝါရီမှ မတ်လအတွင်း ထွက်ရန် စီစဉ်ထားသည်။ လက်ရှိအများဆုံး လေးဦးအထိ ကစားနိုင်မည်ဖြစ်ပြီး အစမ်းကစားခွင့်ကို ရွေးချယ်ဖိတ်ခေါ်ရန် စီစဉ်ထားသည်။ Steam တွင် အများပြည်သူအတွက် demo သို့မဟုတ် Playtest လျှောက်လွှာ မရှိသေးပါ။',
-    note: 'Top Wishlists rank ကို preference filtering မပါသည့် dated snapshot အဖြစ်သာ မှတ်တမ်းတင်သည်။ FLEXUS ၏ နှစ်သန်း figure သည် independent audit မဟုတ်သလို sales၊ downloads သို့မဟုတ် players ကို မဆိုလိုပါ။',
+    note: 'ဆန္ဒစာရင်းထဲသို့ ထည့်သွင်းမှု အရေအတွက်ကို FLEXUS က ထုတ်ပြန်ခဲ့သည်။ Steam အဆင့်ကို 2026 ဒီဇင်ဘာ 27 ရက် စစ်ဆေးချိန်အတိုင်း ဖော်ပြထားပြီး နောက်ပိုင်းတွင် ပြောင်းလဲနိုင်သည်။',
     heroImage: '/images/dear-passengers-1-5-million-wishlists.webp',
     heroAlt: 'Dear Passengers wishlist milestone အဟောင်းအတွက် FLEXUS ၏ တရားဝင်အနုပညာပုံ',
-    confirmed: ['Steam Top Wishlists No. 4 snapshot on September 2', 'FLEXUS က July 31 တွင် wishlist နှစ်သန်းဟု ထုတ်ပြန်ခြင်း', 'Gamescom ပြီးနောက် တရားဝင်မှတ်တမ်းတွင် FLEXUS ကို B2B ပါဝင်သူအဖြစ် ဖော်ပြထားခြင်း', 'Windows အတွက် 2027 ပထမသုံးလပတ်'],
+    confirmed: ['2026 ဒီဇင်ဘာ 27 ရက် စစ်ဆေးချိန်တွင် Steam Top Wishlists အဆင့် 2', 'FLEXUS အဆိုအရ ဆန္ဒစာရင်းထဲသို့ ထည့်သွင်းမှု 3 သန်းကျော်', 'Gamescom ပြီးနောက် တရားဝင်မှတ်တမ်းတွင် FLEXUS ကို B2B ပါဝင်သူအဖြစ် ဖော်ပြထားခြင်း', 'Windows အတွက် 2027 ပထမသုံးလပတ်'],
     unknown: ['လက်ရှိ independently audited wishlist total', 'Sale၊ revenue နှင့် active players', 'Dear Passengers Gamescom build သို့မဟုတ် public hands-on', 'Exact release date၊ price နှင့် public demo date'],
     sections: [
       {
@@ -478,7 +480,8 @@ export const myanmarGuides: MyanmarGuide[] = [
         heading: 'Dear Passengers wishlist ဘယ်လောက်ရှိသလဲ',
         paragraphs: [
           'FLEXUS က ဇူလိုင် 15 ရက်တွင် 700,000၊ ဇူလိုင် 17 ရက်တွင် one million နှင့် ဇူလိုင် 19 ရက်တွင် 1.5 million wishlist ရောက်ကြောင်း Steam announcement များတွင် ပြောခဲ့သည်။ ထို့နောက် ဇူလိုင် 31 ရက် Dear Passengers-specific Steam news တွင် wishlist နှစ်သန်းရောက်ပြီဟု developer က ထုတ်ပြန်ခဲ့သည်။',
-          'နှစ်သန်းကို studio statement အဖြစ် attribution ထည့်ထားပြီး independent audited total ဟု မဆိုပါ။ Wishlist သည် ဝယ်ယူမှုမဟုတ်သဖြင့် two million players၊ sales၊ downloads သို့မဟုတ် concurrent users ဟုလည်း မပြောင်းရေးရပါ။',
+          `[[${officialUrls.kyivWishlists}|Games Gathering Kyiv ကြေညာချက်]] တွင် Steam ဆန္ဒစာရင်းထဲသို့ Dear Passengers ကို ထည့်သွင်းမှု 3 သန်းကျော်သွားပြီဟု FLEXUS က ပြောခဲ့သည်။ ဝယ်ယူသူ သို့မဟုတ် လက်ရှိကစားနေသူ အရေအတွက်ကို ဒီကိန်းဂဏန်းမှ သိနိုင်မည်မဟုတ်ပါ။`,
+          `စက်တင်ဘာ 2 ရက်တွင် အဆင့် 4 ရှိခဲ့ပြီး 2026 ဒီဇင်ဘာ 27 ရက်၌ [[${officialUrls.steamTopWishlists}|Steam Top Wishlists]] ကို စစ်ဆေးချိန်တွင် Deadlock နှင့် Light No Fire ကြား အဆင့် 2 သို့ တက်လာခဲ့သည်။ စစ်ဆေးသည့်နေ့နောက်ပိုင်း အဆင့်ပြောင်းလဲနိုင်သည်။`,
         ],
       },
       {
@@ -498,8 +501,8 @@ export const myanmarGuides: MyanmarGuide[] = [
     ],
     faqs: [
       { question: 'Dear Passengers နောက်ဆုံး update ကဘာလဲ', answer: 'Steam တွင် ထွက်မည့်ကာလကို 2027 ပထမသုံးလပတ်သို့ ရွှေ့ထားပြီး ရက်အတိအကျ မကြေညာသေးပါ။' },
-      { question: 'Wishlist နှစ်သန်းရောက်ပြီလား', answer: 'FLEXUS က ဇူလိုင် 31 ရက်တွင် နှစ်သန်းရောက်ကြောင်း ပြောထားသည်။ ၎င်းသည် developer-reported figure ဖြစ်သည်။' },
-      { question: 'Wishlist နှစ်သန်းဆိုတာ players နှစ်သန်းလား', answer: 'မဟုတ်ပါ။ Wishlist သည် sale၊ download၊ active player သို့မဟုတ် concurrent user မဟုတ်ပါ။' },
+      { question: 'Steam ဆန္ဒစာရင်းထဲ ထည့်ထားတာ ဘယ်လောက်ရှိပြီလဲ', answer: 'Games Gathering Kyiv ကြေညာချက်တွင် ဆန္ဒစာရင်းထဲသို့ ထည့်သွင်းမှု 3 သန်းကျော်ရှိကြောင်း FLEXUS က ပြောခဲ့သည်။' },
+      { question: 'Steam Top Wishlists မှာ အဆင့်ဘယ်လောက်ရှိခဲ့လဲ', answer: '2026 ဒီဇင်ဘာ 27 ရက် စစ်ဆေးချိန်တွင် အဆင့် 2 ရှိခဲ့သည်။ နောက်ပိုင်းတွင် ပြောင်းလဲနိုင်သည်။' },
       { question: 'Release date အသစ်ရှိလား', answer: 'ယခုအချိန်တွင် 2027 ဇန်နဝါရီမှ မတ်လအတွင်း ထွက်ရန် စီစဉ်ထားသည်။' },
       { question: 'Gamescom မှာ game ကို public စမ်းကစားနိုင်လား', answer: 'FLEXUS ပါဝင်မှုကို အတည်ပြုနိုင်သော်လည်း Dear Passengers build နှင့် public hands-on ကို မအတည်ပြုသေးပါ။' },
       { question: 'ဘယ် source ကို ယုံရမလဲ', answer: 'Steam store၊ Steam announcements နှင့် FLEXUS တရားဝင် channel ကို ဦးစားပေးပါ။' },
@@ -666,7 +669,7 @@ export const myanmarGuides: MyanmarGuide[] = [
         kicker: 'MILESTONE နှင့် PLAN',
         heading: 'FLEXUS က wishlist နှင့် demo အကြောင်း ဘာပြောထားသလဲ',
         paragraphs: [
-          'FLEXUS သည် 700,000၊ one million နှင့် 1.5 million wishlist milestone များကို ထုတ်ပြန်ခဲ့ပြီး teaser description တွင် two million နီးပါးဟု ပြောခဲ့သည်။ Wishlist သည် interest signal ဖြစ်ပြီး player၊ sale သို့မဟုတ် revenue မဟုတ်ပါ။ [[/my/dear-passengers-news/|Dear Passengers သတင်းမှတ်တမ်း]] တွင် ရက်နှင့် source ကို ထည့်ထားသည်။',
+          `ဇူလိုင် 31 ရက်တွင် ဆန္ဒစာရင်းထဲသို့ ထည့်သွင်းမှု 2 သန်းရှိခဲ့ပြီး နောက်ပိုင်း [[${officialUrls.kyivWishlists}|Games Gathering Kyiv ကြေညာချက်]] တွင် 3 သန်းကျော်သွားပြီဟု FLEXUS က ပြောခဲ့သည်။ ရက်အလိုက် အဆင့်ပြောင်းလဲမှုများကို [[/my/dear-passengers-news/|Dear Passengers သတင်းမှတ်တမ်း]] တွင် ဖတ်နိုင်သည်။`,
           'Co-founder အင်တာဗျူးတွင် Gamescom build ပြင်ဆင်ပြီး နောက်ပိုင်း public demo ထုတ်ရန် ရည်ရွယ်ကြောင်း ပါသည်။ Plan သည် available product မဟုတ်သဖြင့် demo date၊ distribution နှင့် content ကို unknown အဖြစ်ထားသည်။',
         ],
       },
@@ -772,6 +775,15 @@ export const myanmarHomeGuide: MyanmarGuide = {
       paragraphs: [
         'Dear Passengers သည် FLEXUS က ဖန်တီးပြီး ဖြန့်ချိမည့် Action၊ Adventure နှင့် co-op ဂိမ်းဖြစ်သည်။ Crew သည် အားနည်းသောလေယာဉ်တစ်စီးဖြင့် passenger နှင့် cargo ကို destination ရောက်အောင် ပို့ရသည်။ တစ်ဦးက cockpit မှ pilot လုပ်နိုင်ပြီး အခြားသူများက cabin service၊ passenger control၊ cargo protection နှင့် incident response ကို လုပ်ကြသည်။',
         'Steam က Single-player နှင့် Online Co-op ကို အတည်ပြုထားသည်။ Passenger၊ အိတ်နှင့် လွတ်နေသော object များကို physics က သက်ရောက်စေပြီး weather၊ turbulence နှင့် air pocket များက flight ကို ရှုပ်ထွေးစေသည်။ FLEXUS က လက်ရှိအဖွဲ့တစ်ဖွဲ့လျှင် လေးဦးအထိ ကစားနိုင်ပြီး ဖိတ်ကြားချက် သို့မဟုတ် lobby code ဖြင့် ဝင်နိုင်မည်ဟု အတည်ပြုခဲ့သည်။',
+      ],
+    },
+    {
+      id: 'wishlists',
+      kicker: 'STEAM',
+      heading: 'Steam ဆန္ဒစာရင်းမှာ Dear Passengers က ဘယ်အဆင့်ရောက်ခဲ့လဲ',
+      paragraphs: [
+        `[[${officialUrls.kyivWishlists}|Games Gathering Kyiv ကြေညာချက်]] အရ Steam ဆန္ဒစာရင်းထဲသို့ Dear Passengers ကို ထည့်သွင်းမှု 3 သန်းကျော်ရှိကြောင်း FLEXUS က ထုတ်ပြန်ခဲ့သည်။`,
+        `2026 ဒီဇင်ဘာ 27 ရက်တွင် [[${officialUrls.steamTopWishlists}|Steam Top Wishlists]] ကို စစ်ဆေးချိန်၌ ဂိမ်းသည် အဆင့် 2 ရှိခဲ့သည်။ အဆင့်က အချိန်နှင့်အမျှ ပြောင်းလဲနိုင်သည်။ [[/my/dear-passengers-news/|နောက်ဆုံးသတင်းများ]] တွင် အစောပိုင်းမှတ်တမ်းများကိုလည်း ဖတ်နိုင်သည်။`,
       ],
     },
     {
