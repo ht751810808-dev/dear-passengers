@@ -10,7 +10,7 @@
     "start": "next start",
     "preview:cf": "wrangler pages dev out",
     "verify:release": "python3 -B scripts/verify-release.py",
-    "deploy:cf": "pnpm build && pnpm verify:release && wrangler pages deploy out --project-name dear-passengers --branch main --commit-hash $(git rev-parse HEAD) && python3 -B scripts/verify-release.py --live --notify --deployment-id $(git rev-parse HEAD)",
+    "deploy:cf": "pnpm build && pnpm verify:release && wrangler pages deploy out --project-name dear-passengers --branch main --commit-hash $(git rev-parse HEAD) && python3 -B scripts/verify-release.py --live --notify --deployment-id auto",
     "audit:facts": "node scripts/audit-game-facts.mjs",
     "audit:observations": "node scripts/audit-launch-observations.mjs",
     "audit:seo-page": "node scripts/audit-seo-page.mjs",

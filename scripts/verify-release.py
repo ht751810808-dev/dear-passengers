@@ -335,11 +335,29 @@ def notify(args, dates, pages, cache):
                                fetch=checked_http)
 
 
+def production_id(commit):
+    """Identify the live Pages release, even when GitHub and Pages use different branch names."""
+    output = subprocess.check_output(
+        ['wrangler', 'pages', 'deployment', 'list', '--project-name', 'dear-passengers',
+         '--environment', 'production', '--json'], cwd=ROOT, timeout=60, text=True)
+    deployments = json.loads(output)
+    require(isinstance(deployments, list) and deployments, 'no production deployments returned')
+    latest = deployments[0]
+    source = latest.get('Source', '')
+    require(latest.get('Environment') == 'Production' and latest.get('Branch') == 'main'
+            and re.fullmatch(r'[0-9a-f]{7,40}', source) and commit.startswith(source),
+            'latest production deployment does not match the release commit')
+    deployment_id = latest.get('Id', '')
+    require(re.fullmatch(r'[0-9a-f]{8}(?:-[0-9a-f]{4}){3}-[0-9a-f]{12}', deployment_id),
+            'missing production deployment UUID')
+    return deployment_id
+
+
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument('--live', action='store_true', help='also verify production against this export')
     parser.add_argument('--notify', action='store_true', help='submit verified production changes')
-    parser.add_argument('--deployment-id', help='actual Wrangler production deployment ID')
+    parser.add_argument('--deployment-id', help='Wrangler production ID or auto to match HEAD')
     parser.add_argument('--retry-unconfirmed', action='store_true',
                         help='retry once after reviewing prior receipts and any Retry-After header')
     args = parser.parse_args()
@@ -349,6 +367,9 @@ def main():
         parser.error('--retry-unconfirmed requires --notify')
     dates, pages, cache = verify(args.live)
     if args.notify:
+        if args.deployment_id == 'auto':
+            commit = subprocess.check_output(['git', 'rev-parse', 'HEAD'], cwd=ROOT, text=True).strip()
+            args.deployment_id = production_id(commit)
         return notify(args, dates, pages, cache)
     return 0
 
