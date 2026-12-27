@@ -13,7 +13,7 @@ const PAGE_URL = 'https://dearpassengers.net/zh-cn/dear-passengers-player-count/
 export const metadata: Metadata = {
   title: { absolute: 'Dear Passengers 几人联机？玩家人数与单人模式' },
   description:
-    'Dear Passengers 几人联机？查看官方玩家人数状态、单人模式、在线合作、本地联机、分屏、跨平台、语音和服务器信息。',
+    'Dear Passengers 当前最多 4 人联机，支持双人合作和单人游玩。了解邀请、房间码、距离语音和分屏、跨平台联机状态。',
   alternates: {
     canonical: '/zh-cn/dear-passengers-player-count/',
     languages: {
@@ -32,7 +32,7 @@ export const metadata: Metadata = {
   },
   openGraph: {
     title: 'Dear Passengers 玩家人数与联机模式中文指南',
-    description: '区分已经确认的单人和在线合作，以及尚未公布的房间人数、分屏、跨平台、语音与服务器功能。',
+    description: 'FLEXUS 确认目前最多支持 4 人在线合作，两个人也能组队。了解单人模式、房间码、距离语音和跨平台联机。',
     url: PAGE_URL,
     images: [
       {
@@ -58,17 +58,17 @@ const faqs: FaqItem[] = [
   {
     question: 'Dear Passengers 最多可以几个人玩？',
     answer:
-      'FLEXUS 目前没有公布正式的最大玩家人数。Steam 只确认单人游戏和在线合作。预告片里出现多名机组成员，可以说明多人分工是核心表现，但不能用画面人数代替官方房间上限。',
+      'FLEXUS 在 2026 年 10 月 2 日的开发者答疑中说明，当前最多 4 人在线合作，两人也能组队。Steam 还列出了单人模式。',
   },
   {
     question: 'Dear Passengers 可以一个人玩吗？',
     answer:
-      '可以。Steam 已将单人游戏列为正式功能。不过开发商尚未解释单人玩家如何同时处理驾驶舱与客舱工作，因此 AI 队友、自动驾驶、暂停切换岗位、任务简化和单人难度都仍未确认。',
+      '可以。Steam 列有单人游戏。FLEXUS 透露驾驶员可以短暂离开驾驶台，尚未详细介绍单人模式下的驾驶辅助或客舱分工。',
   },
   {
     question: 'Dear Passengers 支持在线联机吗？',
     answer:
-      '支持。Steam 已明确列出在线合作。公开匹配、好友邀请、快速加入、中途加入、专用服务器、服务器浏览器和私人房间设置尚未公布。',
+      '支持。可以通过好友邀请或房间码组队。FLEXUS 尚未完整说明公开匹配、快速加入、中途加入和服务器浏览器等功能。',
   },
   {
     question: 'Dear Passengers 支持本地联机或分屏吗？',
@@ -83,7 +83,7 @@ const faqs: FaqItem[] = [
   {
     question: 'Dear Passengers 有距离语音吗？',
     answer:
-      '距离语音尚未获得 FLEXUS 的正式确认。Steam 显示游戏内聊天和在线互动，但这些通用提示不能证明语音距离衰减、无线电频道、按键说话或语音审核机制。',
+      'FLEXUS 在 10 月 2 日的开发者答疑里提到了距离语音，尚未具体说明声音衰减范围、遮挡效果或无线电频道。',
   },
   {
     question: 'Dear Passengers 支持简体中文吗？',
@@ -99,7 +99,7 @@ const articleSchema = {
   description: '整理 Dear Passengers 玩家人数、单人游戏、在线合作、本地联机、跨平台和语音状态。',
   mainEntityOfPage: PAGE_URL,
   datePublished: '2026-07-20',
-  dateModified: '2026-07-20',
+  dateModified: '2026-12-27',
   inLanguage: 'zh-CN',
   author: {
     '@type': 'Organization',
@@ -161,17 +161,17 @@ export default function ChinesePlayerCountPage() {
               <div className="eyebrow"><span>●</span> 联机状态 · 已确认与未公布</div>
               <h1>Dear Passengers 几人联机？<br /><em>玩家人数与单人模式</em></h1>
               <p>
-                <strong>Dear Passengers</strong> 已确认支持单人游戏和在线合作，但 FLEXUS 尚未公布最大房间人数。
+                <strong>Dear Passengers</strong> 目前最多 4 人在线合作，支持双人组队，也可以单人游玩。
                 本页集中整理 Dear Passengers 玩家人数、单人玩法、本地联机、分屏、跨平台、语音、匹配和服务器状态。
               </p>
               <div className="hero-actions">
-                <a className="button" href={STEAM_URL} target="_blank" rel="noopener noreferrer">查看 Steam 官方功能 ↗</a>
+                <a className="button" href={STEAM_URL} target="_blank" rel="noopener noreferrer">查看 Steam 官方功能</a>
                 <Link className="button button-ghost" href="/zh-cn/dear-passengers-release-date">查看发售时间 →</Link>
               </div>
               <div className="status-strip" aria-label="Dear Passengers 联机状态摘要">
                 <div><small>单人游戏</small><strong>已确认</strong></div>
                 <div><small>在线合作</small><strong>已确认</strong></div>
-                <div><small>最大人数</small><strong>未公布</strong></div>
+                <div><small>联机人数上限</small><strong>4 人</strong></div>
                 <div><small>本地合作</small><strong>未公布</strong></div>
               </div>
             </div>
@@ -189,33 +189,29 @@ export default function ChinesePlayerCountPage() {
               <a href="#roles">机组分工</a>
               <a href="#status">完整状态表</a>
               <a href="#player-faq">常见问题</a>
-              <a className="toc-cta" href={STEAM_URL} target="_blank" rel="noopener noreferrer">Steam 官方页 ↗</a>
+              <a className="toc-cta" href={STEAM_URL} target="_blank" rel="noopener noreferrer">Steam 官方页</a>
             </aside>
 
             <div className="article-prose prose">
-              <EditorialNote note="本页优先采用 Steam 商店功能栏与 FLEXUS 第一方信息。预告片可用于观察多人分工，但画面中的角色数量、第三方报道或论坛猜测，都不能替代正式的房间人数与联机功能说明。" />
+              <EditorialNote locale="zh-CN" checked="2026 年 12 月 27 日" note="游玩模式以 Steam 商店为准，房间人数、邀请方式和距离语音依据 FLEXUS 在 10 月 2 日的开发者答疑。游戏仍在开发中。" />
 
               <section id="answer">
                 <span className="kicker">先说结论</span>
                 <h2>Dear Passengers 可以几个人玩？</h2>
                 <p className="snippet-answer">
-                  截至 2026 年 7 月 20 日，<strong>Dear Passengers</strong> 官方最大玩家人数仍未公布。Steam 已确认
-                  Dear Passengers 支持<strong>单人游戏</strong>和<strong>在线合作</strong>，但没有写明 2 人、4 人、
-                  6 人或其他房间上限。本地合作、分屏、跨平台、公开匹配和服务器浏览器也都没有正式说明。
+                  按 FLEXUS 在 <a href="https://store.steampowered.com/news/app/4534960/">2026 年 10 月 2 日的开发者答疑</a>中给出的信息，<strong>Dear Passengers</strong> 目前最多支持 <strong>4 人在线合作</strong>。两个人就能组队，一个人则可以选择 Steam 列出的<strong>单人模式</strong>。
                 </p>
                 <p>
                   Dear Passengers 的公开设定非常适合多人分工：一名机组成员负责驾驶飞机，其他玩家在客舱服务乘客、
-                  保护货物并处理事故。预告片确实出现多名角色共同工作，但 Dear Passengers 画面人数可能包含演示安排、
-                  剪辑或非最终版本，不能直接换算成产品承诺。
+                  保护货物并处理事故。两人组队时，可以让一位玩家留意飞行，另一位优先处理客舱内最紧急的需求。
                 </p>
                 <p>
-                  因此，当前最准确的写法不是“Dear Passengers 是四人游戏”，而是“Dear Passengers 已确认单人和在线合作，
-                  最大合作人数等待 FLEXUS 公布”。这种表达可以避免玩家根据错误人数提前组织固定队或购买多份游戏。
+                  有四名玩家时，大家可以把驾驶、服务、货物和事故处理分开。以上分工是组队建议，开发者目前没有设置固定职业的计划。
                 </p>
                 <div className="fact-callout">
-                  <span>当前安全结论</span>
-                  <strong>能单人，也能在线合作；最大人数未知</strong>
-                  <p>任何具体房间上限，都应等待 Steam 功能栏、官方 FAQ、Demo 或 FLEXUS 公告确认。</p>
+                  <span>组队方式</span>
+                  <strong>目前最多 4 人，无需凑齐 4 人</strong>
+                  <p>约好朋友后，可以发出邀请，也可以分享房间码。</p>
                 </div>
               </section>
 
@@ -240,25 +236,21 @@ export default function ChinesePlayerCountPage() {
 
               <section id="maximum">
                 <span className="kicker">最常见问题</span>
-                <h2>为什么 Dear Passengers 最大玩家人数仍不能确定？</h2>
+                <h2>Dear Passengers 可以两个人玩吗？</h2>
                 <p>
-                  FLEXUS 尚未在 Steam 简介、功能栏或公开公告中写出 Dear Passengers 最大合作人数。第三方页面可能根据预告片
-                  猜测四人，也可能把同类合作游戏的人数套用到 Dear Passengers；这些推断都缺少直接产品字段。
+                  可以。开发者明确提到了双人游玩。4 人是当前在线房间的上限，两名玩家不需要等其他人加入才能组队。
                 </p>
                 <p>
-                  预告片中的角色数量只能回答“Dear Passengers 是否表现多人合作”，不能回答“一个正式房间能容纳多少人”。
-                  宣传片可以跨场景剪辑，多名角色也可能来自开发环境。只有官方房间界面、Demo 实测、Steam 功能更新或
-                  FLEXUS 明确文字，才能把 Dear Passengers 玩家人数从未知改成确定数字。
+                  例如，飞行平稳时可以让一人负责客舱服务，驾驶员留意航线。遇到颠簸或货物松动时，先沟通紧急任务，再重新安排分工。
                 </p>
-                <h3>什么时候可以更新具体人数？</h3>
+                <h3>怎样和朋友进入同一个房间？</h3>
                 <p>
-                  最值得观察的是 Dear Passengers 公开 Demo、Steam Playtest、联机 FAQ、商店页面更新和开发者公告。
-                  如果 Gamescom 试玩只开放固定机位，也不能自动证明最终网络房间上限。本站会把展会试玩人数和正式版本人数分开记录。
+                  FLEXUS 提到了邀请和房间码两种方式。如果准备参加封闭测试，可以关注官方 Discord 的消息。Steam 尚未开放公开测试申请，房间码仅用于组队，不能代替测试资格。
                 </p>
                 <p>
                   英文资料需要更完整的来源说明时，可以查看
                   <Link href="/dear-passengers-player-count" hrefLang="en"> Dear Passengers player count guide</Link>。
-                  中文页面与英文页面互相链接，但分别服务不同搜索需求，不会把机器翻译当作新增信息。
+                  游戏仍在开发中，正式版和后续测试的具体限制应以各自的官方说明为准。
                 </p>
               </section>
 
@@ -266,13 +258,10 @@ export default function ChinesePlayerCountPage() {
                 <span className="kicker">一个人值班</span>
                 <h2>Dear Passengers 可以单人玩吗？</h2>
                 <p>
-                  可以。Steam 已正式列出 Dear Passengers 单人游戏。这个结论比最大人数更明确，但 Dear Passengers 的单人工作方式
-                  仍然没有解释。游戏设定同时包含驾驶、客舱服务、乘客管理、货物保护、天气和突发事故，一个人如何覆盖这些岗位
-                  是目前最大的单人玩法问题。
+                  可以。Steam 将单人游戏列为正式功能。FLEXUS 在开发者答疑中表示，驾驶员可以短暂离开驾驶台。驾驶舱以外还有客舱服务、乘客管理、货物保护和事故处置等工作。
                 </p>
                 <p>
-                  FLEXUS 尚未确认 Dear Passengers 是否提供 AI 机组、自动驾驶、岗位快速切换、暂停后下达指令、任务简化、
-                  较少乘客、较低风险货物或单独的难度平衡。因此，不能因为 Steam 标记单人，就进一步声称单人体验与在线合作完全相同。
+                  开发者尚未说明飞机在无人操作时如何保持航线，也未详细介绍 AI 机组或简化任务。能短暂离开驾驶台并不意味着整趟航班都可以自动驾驶。
                 </p>
                 <p>
                   如果玩家主要打算单人游玩，最稳妥的做法是等待 Dear Passengers Demo 或连续实机演示。届时可以检查驾驶时客舱如何运作、
@@ -305,17 +294,13 @@ export default function ChinesePlayerCountPage() {
                 <span className="kicker">沟通与大厅</span>
                 <h2>Dear Passengers 有距离语音或服务器浏览器吗？</h2>
                 <p>
-                  Dear Passengers 的合作结构显然需要沟通，但“需要沟通”并不等于“已经确认距离语音”。Steam 当前显示游戏内聊天和
-                  在线互动，这类商店提示没有说明语音距离、墙体遮挡、无线电频道、按键说话、静音、举报或审核功能。
+                  FLEXUS 在 10 月 2 日的答疑中提到了距离语音（proximity chat）。这类语音通常随游戏内角色的距离而变化，机组分散在驾驶舱和客舱时尤其值得留意。
                 </p>
                 <p>
-                  一些媒体和玩家会把 Dear Passengers 与带距离语音的热门合作游戏放在一起，因此搜索结果里经常出现“proximity chat”。
-                  在 FLEXUS 发布功能列表前，Dear Passengers 距离语音应保持“未确认”。玩家可以暂时计划使用 Steam 语音、Discord
-                  或其他外部工具，但这不是对最终体验的要求。
+                  开发者尚未公布具体的可听范围、墙体遮挡影响、无线电频道和按键说话设置。打算和朋友长时间保持沟通的玩家，也可以提前约定外部语音工具。
                 </p>
                 <p>
-                  Dear Passengers 服务器浏览器、专用服务器、地区选择、延迟显示、私人大厅、公开匹配和房主迁移同样未公布。
-                  这些信息更可能在 Demo、联机测试或接近发售时出现，过早为每一项建立单独页面只会产生内容很浅的重复答案。
+                  目前已知可以用邀请或房间码组队。服务器浏览器、专用服务器、地区选择、延迟显示、公开匹配和房主迁移等细节仍待说明。
                 </p>
               </section>
 
@@ -328,8 +313,7 @@ export default function ChinesePlayerCountPage() {
                   不是已经确认的职业名称。
                 </p>
                 <p>
-                  如果 Dear Passengers 最终支持较少人数，一名客舱玩家可能需要同时处理服务与货物。如果房间人数更多，团队可以把
-                  常规服务、货物监控和紧急响应分开。由于最大玩家人数未知，现在不适合发布固定的“最佳队伍配置”。
+                  两人组队时，一名客舱玩家可能需要同时处理服务与货物。四人组队时，可以分开安排常规服务、货物监控和紧急响应。
                 </p>
                 <p>
                   现阶段可以采用简单原则：先确定驾驶员，再指定一名客舱优先响应者，最后让其余玩家根据乘客、货物与天气变化灵活补位。
@@ -346,16 +330,15 @@ export default function ChinesePlayerCountPage() {
                   <div className="platform-head" role="row"><span role="columnheader">功能</span><span role="columnheader">状态</span><span role="columnheader">依据</span></div>
                   <div role="row"><strong role="cell">单人游戏</strong><span className="status-confirmed" role="cell">已确认</span><span role="cell">Steam 功能栏</span></div>
                   <div role="row"><strong role="cell">在线合作</strong><span className="status-confirmed" role="cell">已确认</span><span role="cell">Steam 功能栏</span></div>
-                  <div role="row"><strong role="cell">最大玩家人数</strong><span className="status-open" role="cell">未公布</span><span role="cell">等待 FLEXUS 说明</span></div>
+                  <div role="row"><strong role="cell">联机人数上限</strong><span className="status-confirmed" role="cell">当前 4 人</span><span role="cell">可双人游玩，支持邀请或房间码</span></div>
                   <div role="row"><strong role="cell">本地合作与分屏</strong><span className="status-open" role="cell">未公布</span><span role="cell">Steam 未列出</span></div>
                   <div role="row"><strong role="cell">跨平台联机</strong><span className="status-open" role="cell">未公布</span><span role="cell">只有 PC 平台确认</span></div>
-                  <div role="row"><strong role="cell">距离语音</strong><span className="status-open" role="cell">未确认</span><span role="cell">通用聊天提示不等于距离语音</span></div>
+                  <div role="row"><strong role="cell">距离语音</strong><span className="status-confirmed" role="cell">开发者已提及</span><span role="cell">具体范围与设置待说明</span></div>
                   <div role="row"><strong role="cell">公开匹配与服务器浏览器</strong><span className="status-open" role="cell">未公布</span><span role="cell">等待联机功能说明</span></div>
                   <div role="row"><strong role="cell">简体中文界面</strong><span className="status-confirmed" role="cell">已确认</span><span role="cell">Steam 语言表</span></div>
                 </div>
                 <p>
-                  表格核验日期为 2026 年 7 月 20 日。Dear Passengers 仍在发售前阶段，功能可能继续变化；任何更新都应同时修改正文、
-                  结构化数据、站点地图时间和相关页面内链。
+                  表格核验于 2026 年 12 月 27 日。Steam 商店目前列出的发售时间为 2027 年第一季度，具体日期尚未公布。
                 </p>
               </section>
 
@@ -363,7 +346,7 @@ export default function ChinesePlayerCountPage() {
                 <span className="kicker">常见问题</span>
                 <h2>Dear Passengers 玩家人数 FAQ</h2>
                 <p>
-                  以下答案区分 Steam 已确认功能与玩家仍在等待的 Dear Passengers 联机细节。具体房间上限公布后，本页会优先更新。
+                  以下答案结合 Steam 商店记录和 FLEXUS 的开发者答疑，分别说明单人游玩、组队方式和仍待公布的联机细节。
                 </p>
                 <FAQ items={faqs} />
               </section>

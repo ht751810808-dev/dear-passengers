@@ -27,8 +27,8 @@ export const metadata: Metadata = {
 };
 
 const faqs: FaqItem[] = [
-  { question: 'Dear Passengers PS5’te var mı?', answer: 'Hayır. Dear Passengers PS5 sürümü duyurulmadı. Resmî kayıtta FLEXUS, Windows PC, Steam ve 2026 bulunuyor; eşleşen PlayStation Store ürünü yok.' },
-  { question: 'Dear Passengers PS5’e ne zaman çıkacak?', answer: 'Dear Passengers PS5 için çıkış tarihi yok. Steam’deki 2026 bilgisi Windows ürününe aittir ve duyurulmayan konsol sürümüne aktarılamaz.' },
+  { question: 'Dear Passengers PS5’te var mı?', answer: 'Hayır. Dear Passengers PS5 sürümü duyurulmadı. Resmî kayıtta FLEXUS, Windows PC, Steam ve 2027’nin ilk çeyreği yer alıyor; eşleşen PlayStation Store ürünü yok.' },
+  { question: 'Dear Passengers PS5’e ne zaman çıkacak?', answer: 'Dear Passengers PS5 için çıkış tarihi yok. Steam’deki 2027’nin ilk çeyreği bilgisi Windows ürününe aittir ve duyurulmayan konsol sürümüne aktarılamaz.' },
   { question: 'Dear Passengers PS5 fiyatı ne kadar?', answer: 'Konsol fiyatı bilinmiyor; ürün ve ön sipariş bulunmuyor. Steam de henüz Windows fiyatı göstermiyor.' },
   { question: 'Dear Passengers DualSense ve crossplay destekleyecek mi?', answer: 'Dear Passengers PS5 için DualSense, kupalar, yerel eşli oyun ve çapraz platform desteği açıklanmadı. PC videosu bu özellikleri doğrulamaz.' },
 ];
@@ -36,7 +36,7 @@ const faqs: FaqItem[] = [
 const articleSchema = {
   '@context': 'https://schema.org', '@type': 'Article', headline: 'Dear Passengers PS5: Çıkış ve Mağaza Durumu',
   description: 'PS5 sürümü, PlayStation Store, tarih ve platform özellikleri için Türkçe kaynak kontrolü.',
-  mainEntityOfPage: PAGE_URL, datePublished: '2026-08-26', dateModified: '2026-08-26', inLanguage: 'tr-TR',
+  mainEntityOfPage: PAGE_URL, datePublished: '2026-08-26', dateModified: '2026-12-27', inLanguage: 'tr-TR',
   author: { '@type': 'Organization', name: 'DearPassengers.net Editör Ekibi', url: 'https://dearpassengers.net/tr/hakkimizda/' },
   publisher: { '@type': 'Organization', name: 'DearPassengers.net', url: 'https://dearpassengers.net/', logo: { '@type': 'ImageObject', url: 'https://dearpassengers.net/images/logo.png' } },
   image: 'https://dearpassengers.net/images/og-image.png', citation: [STEAM_URL, PLAYSTATION_URL, OFFICIAL_URL],
@@ -59,7 +59,7 @@ export default function TurkishPS5Page() {
       <main id="main-content" className="steam-guide-page" lang="tr">
         <article>
           <header className="article-hero steam-article-hero">
-            <Image src="/images/release-date.webp" alt="Dear Passengers PS5 durum rehberi için uçak görseli" fill sizes="100vw" priority />
+            <Image src="/images/hero-bg.webp" alt="An airliner in flight with the Dear Passengers crew and luggage tumbling from the cabin" fill sizes="100vw" priority />
             <div className="hero-shade" />
             <div className="container article-hero-content steam-hero-content">
               <nav className="breadcrumbs" aria-label="İçerik yolu"><Link href="/tr/">Türkçe</Link><span>/</span><Link href="/dear-passengers-playstation/" hrefLang="en">PlayStation</Link><span>/</span><span>PS5</span></nav>
@@ -67,13 +67,13 @@ export default function TurkishPS5Page() {
                 <div className="steam-hero-copy">
                   <div className="eyebrow"><span>●</span> PS5 KONTROLÜ · DUYURULMADI</div>
                   <h1>Dear Passengers PS5:<br /><em>Çıkış ve Mağaza Durumu</em></h1>
-                  <p><strong>Dear Passengers PS5 doğrulanmadı.</strong> FLEXUS Windows PC ve 2026 bilgisini yayımladı. PlayStation 5 için ürün sayfası, tarih, fiyat veya oynanabilir sürüm yok.</p>
-                  <a className="button" href={PLAYSTATION_URL} target="_blank" rel="noopener noreferrer">PlayStation Store’u kontrol et ↗</a>
-                  <div className="article-meta"><span>26 Ağustos 2026</span><span>PC doğrulandı</span><span>PS5 açık</span></div>
+                  <p><strong>Dear Passengers PS5 doğrulanmadı.</strong> FLEXUS, Windows PC sürümünü 2027’nin ilk çeyreği için planlıyor. PlayStation 5 için ürün sayfası, tarih, fiyat veya oynanabilir sürüm yok.</p>
+                  <a className="button" href={PLAYSTATION_URL} target="_blank" rel="noopener noreferrer">PlayStation Store’u kontrol et</a>
+                  <div className="article-meta"><span>27 Aralık 2026</span><span>PC doğrulandı</span><span>PS5 açık</span></div>
                 </div>
                 <dl className="steam-identity-board" aria-label="Dear Passengers PS5 kısa durum">
                   <div><dt>Steam</dt><dd>Windows</dd><small>App 4534960</small></div><div><dt>PS5</dt><dd>Açık</dd><small>Ürün sayfası yok</small></div>
-                  <div><dt>Tarih</dt><dd>Bilinmiyor</dd><small>2026 PC’ye ait</small></div><div><dt>Erişim</dt><dd>Yok</dd><small>Ön sipariş yok</small></div>
+                  <div><dt>Tarih</dt><dd>Bilinmiyor</dd><small>2027 ilk çeyrek · PC</small></div><div><dt>Erişim</dt><dd>Yok</dd><small>Ön sipariş yok</small></div>
                 </dl>
               </div>
             </div>
@@ -82,10 +82,10 @@ export default function TurkishPS5Page() {
           <div className="container article-layout">
             <aside className="article-toc" aria-label="İçerik"><p>PS5 DURUMU</p><a href="#yanit">Kısa yanıt</a><a href="#magaza">Mağaza kontrolü</a><a href="#ozellikler">PS5 özellikleri</a><a href="#sss">SSS</a><a href="#kaynaklar">Kaynaklar</a></aside>
             <div className="article-prose prose">
-              <EditorialNote checked="26 Ağustos 2026" locale="tr" note="Duyurulmadı ifadesi iptal veya vaat anlamına gelmez. FLEXUS ve resmî PlayStation kaydı belirleyicidir." />
+              <EditorialNote checked="27 Aralık 2026" locale="tr" note="Duyurulmadı ifadesi iptal veya vaat anlamına gelmez. FLEXUS ve resmî PlayStation kaydı belirleyicidir." />
               <section id="yanit">
                 <span className="kicker">KISA YANIT</span><h2>Dear Passengers PS5’te var mı?</h2>
-                <p className="snippet-answer">Dear Passengers PS5 sürümü duyurulmadı. Steam; FLEXUS, Windows PC, tek oyunculu, çevrimiçi eşli oyun ve 2026 bilgisini doğruluyor. Resmî üründe PlayStation 5 yok; satın alma, indirme ve çıkış tarihi bulunmuyor.</p>
+                <p className="snippet-answer">FLEXUS, Dear Passengers PS5 sürümünü duyurmadı. Steam’de 2027’nin ilk çeyreği için planlanan Windows PC sürümünde tek oyunculu ve çevrimiçi eşli oyun seçenekleri listeleniyor.</p>
                 <p>Bu aramalar oyuncu ilgisini gösterir, portu değil. Stüdyo, aktarılan resmî SSS’ye göre platformları hâlâ değerlendiriyor; bu bir garanti değildir. Bu Türkçe rehber güncel nesil sorularını genel <Link href="/dear-passengers-playstation/" hrefLang="en">PlayStation durumundan</Link> ayrı ele alır.</p>
               </section>
 
@@ -94,17 +94,17 @@ export default function TurkishPS5Page() {
                 <p>Gerçek ürün sayfası Sony alan adında yer almalı; FLEXUS, donanım, bölge ve erişimi göstermelidir. Yer tutucular ve PC videoları kanıt değildir. Dear Passengers PS5 kontrolünde böyle bir kayıt yok.</p>
                 <div className="platform-table" role="table" aria-label="Dear Passengers PS5 ürün durumu">
                   <div className="platform-head" role="row"><span role="columnheader">Alan</span><span role="columnheader">Durum</span><span role="columnheader">Kanıt</span></div>
-                  <div role="row"><strong role="cell">Windows PC</strong><span className="status-confirmed" role="cell">2026 planı</span><span role="cell">Steam 4534960</span></div>
+                  <div role="row"><strong role="cell">Windows PC</strong><span className="status-confirmed" role="cell">2027’nin ilk çeyreği</span><span role="cell">Steam 4534960</span></div>
                   <div role="row"><strong role="cell">PlayStation 5</strong><span className="status-open" role="cell">Duyurulmadı</span><span role="cell">Dear Passengers PS5 sayfası yok</span></div>
                   <div role="row"><strong role="cell">Fiyat / ön sipariş</strong><span className="status-open" role="cell">Bilinmiyor</span><span role="cell">Konsol ürünü yok</span></div>
                 </div>
-                <p>PC için verilen 2026, Dear Passengers PS5 tarihi değildir. Ay, fiyat, PS Plus, sürümler ve Türkiye açılış saati açıklanmadı.</p>
+                <p>PC için belirtilen 2027’nin ilk çeyreği, Dear Passengers PS5 tarihi değildir. Ay, fiyat, PS Plus, sürümler ve Türkiye açılış saati açıklanmadı.</p>
               </section>
 
               <section id="ozellikler">
                 <span className="kicker">PS5 ÖZELLİKLERİ</span><h2>Dear Passengers PS5: DualSense, kupalar ve eşli oyun</h2>
                 <p>Dear Passengers PS5 için DualSense özelliği doğrulanmadı. Uyarlanabilir tetikler, dokunsal geri bildirim, hareket, kupalar, 4K, 60 fps ve PS5 Pro modu PC fragmanından çıkarılamaz.</p>
-                <p>Steam çevrimiçi eşli oyunu listeliyor ancak oyuncu sınırını açıklamıyor. Dear Passengers PS5 crossplay, yerel eşli oyun, bölünmüş ekran ve PS Plus ayrı bir platform kaydı ister. Bir PS5 duyurusu bunları otomatik doğrulamaz.</p>
+                <p>FLEXUS, PC’de en fazla dört kişinin çevrimiçi oynayabileceğini açıkladı. Dear Passengers PS5 crossplay, yerel eşli oyun, bölünmüş ekran ve PS Plus ayrı bir platform kaydı ister. Bir PS5 duyurusu bunları otomatik doğrulamaz.</p>
                 <p>Doğrulama için Dear Passengers PS5 mağaza adresi, FLEXUS kimliği, cihaz ve erişim alanları eşleşmelidir. O zamana kadar resmî işlem Steam istek listesidir.</p>
                 <ul>
                   <li>Mağaza adresi, yayıncı ve cihaz aynı Sony kaydında eşleşmelidir.</li>
@@ -114,7 +114,7 @@ export default function TurkishPS5Page() {
 
               <section id="sss"><span className="kicker">SORULAR</span><h2>Dear Passengers PS5 SSS</h2><FAQ items={faqs} /></section>
               <section id="kaynaklar" className="related-guide related-links-panel"><span className="kicker">KAYNAKLAR</span><h2>Dear Passengers PS5 bilgisini kaynağından kontrol edin</h2>
-                <p><a href={STEAM_URL} target="_blank" rel="noopener noreferrer">Steam ↗</a> Windows ürününü doğrular. <a href={OFFICIAL_URL} target="_blank" rel="noopener noreferrer">Resmî oyun sitesi ↗</a> Steam’e yönlendirir; <a href={PLAYSTATION_URL} target="_blank" rel="noopener noreferrer">PlayStation araması ↗</a> Sony mağazasını kontrol eder.</p>
+                <p><a href={STEAM_URL} target="_blank" rel="noopener noreferrer">Steam</a> Windows ürününü doğrular. <a href={OFFICIAL_URL} target="_blank" rel="noopener noreferrer">Resmî oyun sitesi</a> Steam’e yönlendirir; <a href={PLAYSTATION_URL} target="_blank" rel="noopener noreferrer">PlayStation araması</a> Sony mağazasını kontrol eder.</p>
                 <div>Sonraki adımlar: <Link href="/tr/dear-passengers-cikis-tarihi/">çıkış durumu</Link>, <Link href="/tr/dear-passengers-steam/">Steam kimliği</Link> ve <Link href="/dear-passengers-console/" hrefLang="en">konsol karşılaştırması</Link>.</div>
               </section>
             </div>

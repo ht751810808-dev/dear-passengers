@@ -38,8 +38,8 @@ function RichText({ text }: { text: string }) {
 export default function PortugueseGuidePage({
   guide,
   canonicalPath,
-  modifiedDate = '2026-07-28',
-  verifiedDate = '28 de julho de 2026',
+  modifiedDate = '2026-12-27',
+  verifiedDate = '27 de dezembro de 2026',
 }: {
   guide: PortugueseGuide;
   canonicalPath: string;
@@ -49,7 +49,7 @@ export default function PortugueseGuidePage({
   const pageUrl = `https://dearpassengers.net${canonicalPath}`;
   const isDemo = guide.slug === 'dear-passengers-demo';
   const isNewsOrDemo = guide.slug === 'dear-passengers-noticias' || guide.slug === 'dear-passengers-demo';
-  const resolvedModifiedDate = isDemo ? '2026-09-18' : guide.modifiedDate ?? modifiedDate;
+  const resolvedModifiedDate = guide.modifiedDate ?? modifiedDate;
   const resolvedVerifiedDate = guide.verifiedDate ?? verifiedDate;
   const articleSchema = {
     '@context': 'https://schema.org', '@type': guide.slug ? 'Article' : 'WebPage',
@@ -97,7 +97,7 @@ export default function PortugueseGuidePage({
             {guide.sections.map((section) => <a href={`#${section.id}`} key={section.id}>{section.heading}</a>)}
             <a href="#busca-brasileira">Contexto de busca no Brasil</a>
             <a href="#perguntas">Perguntas frequentes</a>
-            <a className="toc-cta" href={STEAM_URL} target="_blank" rel="noopener noreferrer">Adicionar à lista de desejos ↗</a>
+            <a className="toc-cta" href={STEAM_URL} target="_blank" rel="noopener noreferrer">Adicionar à lista de desejos</a>
           </aside>
           <div className="article-prose prose">
             <EditorialNote checked={resolvedVerifiedDate} locale="pt-BR" note={guide.note} />
@@ -133,7 +133,19 @@ export default function PortugueseGuidePage({
               <p><RichText text="DearPassengers.net é um guia independente e não tem vínculo com FLEXUS, Valve ou Steam. Imagens oficiais são usadas em contexto editorial e pertencem a seus titulares. Uma correção com fonte pode ser enviada pela [[/pt-br/contato/|página de contato em português]]; quando um fato compartilhado muda, revisamos também as versões em outros idiomas." /></p>
             </section>
             <section id="perguntas"><span className="kicker">PERGUNTAS FREQUENTES</span><h2>Dúvidas sobre {guide.keyword}</h2><p>As respostas usam vocabulário brasileiro natural. Uma lacuna oficial não é preenchida com palpite para parecer completa.</p><FAQ items={guide.faqs} /></section>
-            <section id="fontes"><span className="kicker">FONTES PRIMÁRIAS</span><h2>Confira a informação na origem</h2><p>A <a href={STEAM_URL} target="_blank" rel="noopener noreferrer">página brasileira de Dear Passengers na Steam ↗</a> mostra plataforma, modos, situação do português brasileiro e requisitos mínimos. A <a href={FLEXUS_INTERVIEW} target="_blank" rel="noopener noreferrer">entrevista direta com a FLEXUS ↗</a> contextualiza a demo e o plano de desenvolvimento. Não apontamos para arquivos de download de terceiros.</p>{isNewsOrDemo && <p>Para o status atual, também conferimos o <a href={STEAM_NEWS_URL} target="_blank" rel="noopener noreferrer">feed oficial de notícias na Steam ↗</a> e a <a href={GAMESCOM_PARTICIPATION_URL} target="_blank" rel="noopener noreferrer">informação de participantes da Games From Ukraine ↗</a>. A fonte do evento confirma a participação da FLEXUS, não uma demonstração pública de uma build de Dear Passengers.</p>}</section>
+            <section id="fontes">
+              <span className="kicker">FONTES PRIMÁRIAS</span>
+              <h2>Confira a informação na origem</h2>
+              <p>
+                A <a href={STEAM_URL} target="_blank" rel="noopener noreferrer">página brasileira de Dear Passengers na Steam</a> mostra a plataforma, os modos, os idiomas e os requisitos mínimos.
+                {guide.englishPath !== '/dear-passengers-release-date/' && <> A loja prevê o <Link href="/pt-br/dear-passengers-data-de-lancamento/">lançamento para o primeiro trimestre de 2027</Link>.</>}
+              </p>
+              <p>
+                A FLEXUS explicou o limite de jogadores e os planos para testes fechados nas <a href={STEAM_NEWS_URL} target="_blank" rel="noopener noreferrer">respostas de 2 de outubro</a>.
+                A <a href={FLEXUS_INTERVIEW} target="_blank" rel="noopener noreferrer">entrevista de julho com a FLEXUS</a> detalha os planos iniciais para a demo.
+              </p>
+              {isNewsOrDemo && <p>A lista de <a href={GAMESCOM_PARTICIPATION_URL} target="_blank" rel="noopener noreferrer">participantes da Games From Ukraine</a> confirma a presença da equipe na Gamescom. A lista não informa se o público pôde jogar.</p>}
+            </section>
             <section className="related-guide"><span className="kicker">GUIA EM PORTUGUÊS</span><h2>Outros temas sobre Dear Passengers</h2><p>Cada página responde a uma intenção própria; links contextuais conectam as dúvidas sem fazer várias URLs competirem pela mesma consulta.</p><div className="related-actions"><Link className="button" href="/pt-br/">Página inicial em português →</Link>{guide.related.map((slug) => <Link className="button button-ghost" href={`/pt-br/${slug}/`} key={slug}>{labels[slug] || slug} →</Link>)}</div></section>
           </div>
         </div>

@@ -82,7 +82,7 @@ const faqs: FaqItem[] = [
   {
     question: 'What has the developer said about the Dear Passengers release?',
     answer:
-      'Kozyura said FLEXUS still planned to release Dear Passengers in 2026 but would not rush a poor or insufficiently polished build. Steam continues to show only the year 2026, so no exact date is confirmed.',
+      'Kozyura said FLEXUS still planned to release Dear Passengers in 2026 but would not rush a poor or insufficiently polished build. Steam now shows Q1 2027, with no exact date.',
   },
   {
     question: 'Is a Dear Passengers demo planned?',
@@ -104,7 +104,7 @@ const articleSchema = {
     'A sourced studio profile covering the Dear Passengers developer, previous FLEXUS games, development comments, demo plans, and release status.',
   mainEntityOfPage: PAGE_URL,
   datePublished: '2026-07-19',
-  dateModified: '2026-09-12',
+  dateModified: '2026-12-27',
   author: {
     '@type': 'Organization',
     name: 'DearPassengers.net Editorial Team',
@@ -167,17 +167,17 @@ export default function DearPassengersDeveloperPage() {
               <nav className="breadcrumbs" aria-label="Breadcrumb">
                 <Link href="/">Dear Passengers Game</Link><span>/</span><span>Developer</span>
               </nav>
-              <div className="eyebrow"><span>●</span> STUDIO MANIFEST · VERIFIED SEPTEMBER 12, 2026</div>
+              <div className="eyebrow"><span>●</span> STUDIO MANIFEST · VERIFIED DECEMBER 27, 2026</div>
               <h1>Dear Passengers Developer:<br /><em>Who Is FLEXUS Games?</em></h1>
               <p>
                 The <strong>Dear Passengers developer</strong> is FLEXUS Games, a Kyiv-based studio that Steam lists as
                 both developer and publisher. This independent Dear Passengers profile explains the studio&apos;s
-                background, previous mobile games, production comments, viral reveal, demo plan, and 2026 release goal
+                background, previous mobile games, production comments, viral reveal, demo plan, and updated Q1 2027 release window
                 using official studio material and named founder interviews.
               </p>
               <div className="hero-actions">
-                <a className="button" href={FLEXUS_URL} target="_blank" rel="noopener noreferrer">Visit FLEXUS ↗</a>
-                <a className="button button-ghost" href={STEAM_URL} target="_blank" rel="noopener noreferrer">Wishlist on Steam ↗</a>
+                <a className="button" href={FLEXUS_URL} target="_blank" rel="noopener noreferrer">Visit FLEXUS</a>
+                <a className="button button-ghost" href={STEAM_URL} target="_blank" rel="noopener noreferrer">Wishlist on Steam</a>
               </div>
               <div className="article-meta">
                 <span>Studio: FLEXUS</span><span>Kyiv · Founded 2020</span><span>70+ people · 300M+ downloads</span>
@@ -197,11 +197,11 @@ export default function DearPassengersDeveloperPage() {
               <a href="#confirmed">Confirmed vs open</a>
               <a href="#official-channels">Official channels</a>
               <a href="#developer-faq">FAQ</a>
-              <a className="toc-cta" href={FLEXUS_URL} target="_blank" rel="noopener noreferrer">Official studio ↗</a>
+              <a className="toc-cta" href={FLEXUS_URL} target="_blank" rel="noopener noreferrer">Official studio</a>
             </aside>
 
             <div className="article-prose prose">
-              <EditorialNote checked="September 12, 2026" note="Studio facts come from FLEXUS and Steam. Production, wishlist, trailer-view, demo, and release comments are attributed to dated developer posts or named interviews rather than presented as independently audited statistics." />
+              <EditorialNote checked="December 27, 2026" note="Studio facts come from FLEXUS and Steam. Production, wishlist, trailer-view, demo, and release comments are attributed to dated developer posts or named interviews rather than presented as independently audited statistics." />
 
               <section id="answer">
                 <span className="kicker">QUICK ANSWER</span>
@@ -285,7 +285,7 @@ export default function DearPassengersDeveloperPage() {
                       <tr>
                         <th scope="row">Dear Passengers</th>
                         <td>Physics-based airline crew action-adventure</td>
-                        <td>Unreleased · 2026 window</td>
+                        <td>Unreleased · Q1 2027 window</td>
                         <td>Current PC and online co-op project</td>
                       </tr>
                     </tbody>
@@ -321,7 +321,7 @@ export default function DearPassengersDeveloperPage() {
                   Top 25 most-wishlisted games. The studio said this happened without paid advertising, paid creator
                   promotion, or an established PC audience. GameDev DOU&apos;s July 17 interview records a later
                   snapshot of about 1.2 million wishlists. FLEXUS then reported 1.5 million on July 19 and{' '}
-                  <a href={STEAM_NEWS_URL} target="_blank" rel="noopener noreferrer">two million on July 31 ↗</a>.
+                  <a href={STEAM_NEWS_URL} target="_blank" rel="noopener noreferrer">two million on July 31</a>.
                 </p>
                 <p>
                   Kozyura said he published the Dear Passengers Steam page and went to sleep, then woke to messages about
@@ -355,16 +355,13 @@ export default function DearPassengersDeveloperPage() {
                   demo release.
                 </p>
                 <p>
-                  For the full game, Steam lists Dear Passengers for 2026. Kozyura said FLEXUS still planned to release
-                  the game this year but did not want to rush. He explained that releasing a bad, low-quality, or
-                  insufficiently polished version would hurt the studio more than taking additional time. The correct
-                  <Link href="/dear-passengers-release-date"> Dear Passengers release-date</Link> answer remains “2026,
-                  exact date unannounced.”
+                  Steam now lists the full Windows game for Q1 2027. In July, Kozyura had described a 2026
+                  target while stressing the importance of a polished build. The{' '}
+                  <Link href="/dear-passengers-release-date">Dear Passengers release-date guide</Link> tracks the current listing.
                 </p>
                 <p>
-                  This distinction protects readers from false precision. The Dear Passengers developer has expressed a
-                  target and a quality principle, not promised a particular month. If Steam changes from “2026” to a
-                  calendar date, the release guide and Dear Passengers news log will update together.
+                  The new window covers January through March. FLEXUS has yet to name a launch day or
+                  explain the schedule change in its Steam announcements.
                 </p>
               </section>
 
@@ -379,7 +376,7 @@ export default function DearPassengersDeveloperPage() {
                   <div role="row"><strong role="cell">One million wishlists in two days</strong><span className="status-confirmed" role="cell">Developer-reported</span><span role="cell">FLEXUS announcement</span></div>
                   <div role="row"><strong role="cell">About 1.2 million wishlists</strong><span className="status-confirmed" role="cell">Attributed snapshot</span><span role="cell">July 17 founder interview</span></div>
                   <div role="row"><strong role="cell">Two million wishlists</strong><span className="status-confirmed" role="cell">Developer-reported</span><span role="cell">July 31 FLEXUS announcement</span></div>
-                  <div role="row"><strong role="cell">Exact launch date</strong><span className="status-open" role="cell">Unannounced</span><span role="cell">Steam shows only 2026</span></div>
+                  <div role="row"><strong role="cell">Exact launch date</strong><span className="status-open" role="cell">Unannounced</span><span role="cell">Steam shows Q1 2027</span></div>
                   <div role="row"><strong role="cell">Public demo date</strong><span className="status-open" role="cell">Unannounced</span><span role="cell">Plan confirmed; timing open</span></div>
                 </div>
                 <p>
@@ -402,12 +399,12 @@ export default function DearPassengersDeveloperPage() {
                 </p>
                 <div className="platform-table" role="table" aria-label="Official Dear Passengers and FLEXUS channels">
                   <div className="platform-head" role="row"><span role="columnheader">Channel</span><span role="columnheader">Use it for</span><span role="columnheader">Verification</span></div>
-                  <div role="row"><strong role="cell"><a href={FLEXUS_URL} target="_blank" rel="noopener noreferrer">FLEXUS company site ↗</a></strong><span role="cell">Studio identity and portfolio</span><span role="cell">Names Dear Passengers and links to Steam</span></div>
-                  <div role="row"><strong role="cell"><a href={GAME_SITE_URL} target="_blank" rel="noopener noreferrer">Official game site ↗</a></strong><span role="cell">Product summary and official exits</span><span role="cell">© 2026 FLEXUS Games LTD</span></div>
-                  <div role="row"><strong role="cell"><a href={STEAM_URL} target="_blank" rel="noopener noreferrer">Steam app 4534960 ↗</a></strong><span role="cell">Live product fields and wishlist</span><span role="cell">FLEXUS is developer and publisher</span></div>
-                  <div role="row"><strong role="cell"><a href={STEAM_NEWS_URL} target="_blank" rel="noopener noreferrer">FLEXUS Steam news ↗</a></strong><span role="cell">Dated developer updates</span><span role="cell">Published through the official app</span></div>
-                  <div role="row"><strong role="cell"><a href={DISCORD_URL} target="_blank" rel="noopener noreferrer">Official Discord invite ↗</a></strong><span role="cell">Community conversation</span><span role="cell">Linked from the official game site</span></div>
-                  <div role="row"><strong role="cell"><a href={STEAM_COMMUNITY_URL} target="_blank" rel="noopener noreferrer">Steam Community Hub ↗</a></strong><span role="cell">Questions and discussion</span><span role="cell">User content unless FLEXUS-authored</span></div>
+                  <div role="row"><strong role="cell"><a href={FLEXUS_URL} target="_blank" rel="noopener noreferrer">FLEXUS company site</a></strong><span role="cell">Studio identity and portfolio</span><span role="cell">Names Dear Passengers and links to Steam</span></div>
+                  <div role="row"><strong role="cell"><a href={GAME_SITE_URL} target="_blank" rel="noopener noreferrer">Official game site</a></strong><span role="cell">Product summary and official exits</span><span role="cell">© 2026 FLEXUS Games LTD</span></div>
+                  <div role="row"><strong role="cell"><a href={STEAM_URL} target="_blank" rel="noopener noreferrer">Steam app 4534960</a></strong><span role="cell">Live product fields and wishlist</span><span role="cell">FLEXUS is developer and publisher</span></div>
+                  <div role="row"><strong role="cell"><a href={STEAM_NEWS_URL} target="_blank" rel="noopener noreferrer">FLEXUS Steam news</a></strong><span role="cell">Dated developer updates</span><span role="cell">Published through the official app</span></div>
+                  <div role="row"><strong role="cell"><a href={DISCORD_URL} target="_blank" rel="noopener noreferrer">Official Discord invite</a></strong><span role="cell">Community conversation</span><span role="cell">Linked from the official game site</span></div>
+                  <div role="row"><strong role="cell"><a href={STEAM_COMMUNITY_URL} target="_blank" rel="noopener noreferrer">Steam Community Hub</a></strong><span role="cell">Questions and discussion</span><span role="cell">User content unless FLEXUS-authored</span></div>
                 </div>
                 <p>
                   A profile using the FLEXUS name is not automatically an official source. For release dates, demos,
@@ -420,7 +417,7 @@ export default function DearPassengersDeveloperPage() {
                 <span className="kicker">STUDIO QUESTIONS</span>
                 <h2>Dear Passengers Developer FAQ</h2>
                 <p>
-                  These answers summarize the most reliable Dear Passengers developer information available on September 12,
+                  These answers summarize the most reliable Dear Passengers developer information available on December 27,
                   2026. Studio totals remain labeled as FLEXUS figures, interview numbers remain attributed, and missing
                   product details are not filled with assumptions.
                 </p>
@@ -434,13 +431,13 @@ export default function DearPassengersDeveloperPage() {
                   Return to the <Link href="/">complete Dear Passengers game guide</Link>, follow dated{' '}
                   <Link href="/dear-passengers-news">Dear Passengers news</Link>, check the{' '}
                   <Link href="/dear-passengers-demo">Dear Passengers demo status</Link>, or review the{' '}
-                  <Link href="/dear-passengers-release-date">Dear Passengers 2026 release window</Link>. Each page links
+                  <Link href="/dear-passengers-release-date">Dear Passengers Q1 2027 release window</Link>. Each page links
                   back here when a claim depends on the Dear Passengers developer rather than a Steam product field.
                 </p>
                 <div className="related-actions">
-                  <a className="button" href={FLEXUS_URL} target="_blank" rel="noopener noreferrer">Official FLEXUS site ↗</a>
-                  <a className="button button-ghost" href={DOU_INTERVIEW_URL} target="_blank" rel="noopener noreferrer">Founder interview ↗</a>
-                  <a className="button button-ghost" href={DEV_UA_URL} target="_blank" rel="noopener noreferrer">Wishlist report ↗</a>
+                  <a className="button" href={FLEXUS_URL} target="_blank" rel="noopener noreferrer">Official FLEXUS site</a>
+                  <a className="button button-ghost" href={DOU_INTERVIEW_URL} target="_blank" rel="noopener noreferrer">Founder interview</a>
+                  <a className="button button-ghost" href={DEV_UA_URL} target="_blank" rel="noopener noreferrer">Wishlist report</a>
                   <Link className="button button-ghost" href="/dear-passengers-news">Latest news →</Link>
                 </div>
               </section>

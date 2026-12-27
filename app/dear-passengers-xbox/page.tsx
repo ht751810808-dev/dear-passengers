@@ -40,7 +40,7 @@ export const metadata: Metadata = {
 const faqs: FaqItem[] = [
   {
     question: 'Is Dear Passengers on Xbox?',
-    answer: 'No Dear Passengers Xbox edition is announced. The current official product record identifies Windows PC through Steam, FLEXUS and a 2026 window, while no matching Xbox console product page is available.',
+    answer: 'No Dear Passengers Xbox edition is announced. The current official product record identifies Windows PC through Steam, FLEXUS and a Q1 2027 window, while no matching Xbox console product page is available.',
   },
   {
     question: 'Will Dear Passengers come to Xbox Series X|S?',
@@ -48,7 +48,7 @@ const faqs: FaqItem[] = [
   },
   {
     question: 'What is the Dear Passengers Xbox release date?',
-    answer: 'There is no Dear Passengers Xbox release date. Steam lists the Windows PC edition for 2026, and that PC window cannot be assigned to an unannounced console edition.',
+    answer: 'There is no Dear Passengers Xbox release date. Steam lists the Windows PC edition for Q1 2027, and that PC window cannot be assigned to an unannounced console edition.',
   },
   {
     question: 'Does Dear Passengers have an Xbox or Microsoft Store page?',
@@ -79,7 +79,7 @@ const articleSchema = {
   description: 'An Xbox-specific source check covering the Microsoft Store, release, Game Pass, price, controls and online features.',
   mainEntityOfPage: PAGE_URL,
   datePublished: '2026-09-03',
-  dateModified: '2026-09-03',
+  dateModified: '2026-12-27',
   author: { '@type': 'Organization', name: 'DearPassengers.net Editorial Team', url: 'https://dearpassengers.net/about/' },
   publisher: { '@type': 'Organization', name: 'DearPassengers.net', url: 'https://dearpassengers.net/', logo: { '@type': 'ImageObject', url: 'https://dearpassengers.net/images/logo.png' } },
   image: 'https://dearpassengers.net/images/og-image.png',
@@ -113,7 +113,7 @@ export default function DearPassengersXboxPage() {
       <main id="main-content" className="console-guide-page">
         <article>
           <header className="article-hero">
-            <Image src="/images/release-date.webp" alt="Airliner approaching an Xbox status board" fill sizes="100vw" priority />
+            <Image src="/images/hero-bg.webp" alt="An airliner in flight with the Dear Passengers crew and luggage tumbling from the cabin" fill sizes="100vw" priority />
             <div className="hero-shade" />
             <div className="container article-hero-content">
               <nav className="breadcrumbs" aria-label="Breadcrumb">
@@ -125,12 +125,12 @@ export default function DearPassengersXboxPage() {
               <h1>Dear Passengers Xbox:<br /><em>Release & Game Pass Status</em></h1>
               <p>
                 <strong>No Dear Passengers Xbox edition is announced.</strong> FLEXUS currently identifies a Windows PC
-                game on Steam with a 2026 release window. Dear Passengers Xbox interest is measurable, but there is no
+                game on Steam with a Q1 2027 release window. Dear Passengers Xbox interest is measurable, but there is no
                 verified Xbox product, console date, price, preorder, Game Pass plan, cloud version, controller profile,
                 performance target, local co-op promise or crossplay announcement.
               </p>
               <div className="hero-actions">
-                <a className="button" href={XBOX_SEARCH_URL} target="_blank" rel="noopener noreferrer">Check Xbox Store ↗</a>
+                <a className="button" href={XBOX_SEARCH_URL} target="_blank" rel="noopener noreferrer">Check Xbox Store</a>
                 <Link className="button button-ghost" href="/dear-passengers-console/">Console parent →</Link>
               </div>
               <div className="article-meta"><span>Published September 3, 2026</span><span>PC: confirmed</span><span>Xbox: not announced</span></div>
@@ -144,18 +144,18 @@ export default function DearPassengersXboxPage() {
               <a href="#date">Date, price & access</a><a href="#game-pass">Game Pass & cloud</a>
               <a href="#hardware">Console features</a><a href="#online">Co-op & crossplay</a>
               <a href="#verify">Confirmation test</a><a href="#xbox-faq">FAQ</a>
-              <a className="toc-cta" href={STEAM_URL} target="_blank" rel="noopener noreferrer">Official Steam page ↗</a>
+              <a className="toc-cta" href={STEAM_URL} target="_blank" rel="noopener noreferrer">Official Steam page</a>
             </aside>
 
             <div className="article-prose prose">
-              <EditorialNote checked="September 3, 2026" note="Confirmed means a matching FLEXUS or platform-holder record. Not announced means neither cancelled nor secretly scheduled." />
+              <EditorialNote checked="December 27, 2026" note="Confirmed means a matching FLEXUS or platform-holder record. Not announced means neither cancelled nor secretly scheduled." />
 
               <section id="answer">
                 <span className="kicker">DIRECT ANSWER</span>
                 <h2>Is Dear Passengers on Xbox?</h2>
                 <p className="snippet-answer">
                   <strong>Dear Passengers Xbox support is not confirmed.</strong> Steam app 4534960 names FLEXUS,
-                  Windows PC and 2026. The official Dear Passengers Xbox record does not name Xbox Series X|S or Xbox
+                  Windows PC and Q1 2027. The official Dear Passengers Xbox record does not name Xbox Series X|S or Xbox
                   One, and there is no product page, purchase, download, release date or playable console build.
                 </p>
                 <p>
@@ -178,18 +178,18 @@ export default function DearPassengersXboxPage() {
                 <h2>Dear Passengers Xbox Status by Product Field</h2>
                 <p>
                   Dear Passengers Xbox has no platform-holder product fields today. Steam confirms the real game identity,
-                  current Windows scope, 2026 window, single-player and online co-op. Those facts identify the PC edition;
+                  current Windows scope, Q1 2027 window, single-player and online co-op. Those facts identify the PC edition;
                   they do not establish console code, certification, store approval or a Dear Passengers Xbox release.
                 </p>
-                <div className="platform-table" role="table" aria-label="Dear Passengers Xbox status on September 3, 2026">
+                <div className="platform-table" role="table" aria-label="Dear Passengers Xbox status on December 27, 2026">
                   <div className="platform-head" role="row"><span role="columnheader">Product field</span><span role="columnheader">Status</span><span role="columnheader">Evidence</span></div>
-                  <div role="row"><strong role="cell">Windows PC / Steam</strong><span className="status-confirmed" role="cell">2026 planned</span><span role="cell">Official app 4534960</span></div>
+                  <div role="row"><strong role="cell">Windows PC / Steam</strong><span className="status-confirmed" role="cell">Q1 2027 planned</span><span role="cell">Official app 4534960</span></div>
                   <div role="row"><strong role="cell">Xbox Series X|S / One</strong><span className="status-open" role="cell">Not announced</span><span role="cell">No Xbox product record</span></div>
                   <div role="row"><strong role="cell">Microsoft Store access</strong><span className="status-open" role="cell">Unavailable</span><span role="cell">No verified listing</span></div>
                   <div role="row"><strong role="cell">Game Pass / cloud</strong><span className="status-open" role="cell">Unknown</span><span role="cell">No subscription fields</span></div>
                 </div>
                 <div className="status-grid">
-                  <div className="fact-callout"><span>CONFIRMED PRODUCT</span><strong>Windows through Steam</strong><ul><li>FLEXUS developer and publisher</li><li>Broad 2026 release field</li><li>Single-player and online co-op</li><li>Published Windows minimums</li></ul></div>
+                  <div className="fact-callout"><span>CONFIRMED PRODUCT</span><strong>Windows through Steam</strong><ul><li>FLEXUS developer and publisher</li><li>Q1 2027 release field</li><li>Single-player and online co-op</li><li>Published Windows minimums</li></ul></div>
                   <div className="fact-callout unknown-callout"><span>XBOX UNKNOWNS</span><strong>No Microsoft product record</strong><ul><li>Console port, certification and regions</li><li>Date, price, preorder and editions</li><li>Performance, controls and achievements</li><li>Game Pass, local play and crossplay</li></ul></div>
                 </div>
                 <p>
@@ -227,7 +227,7 @@ export default function DearPassengersXboxPage() {
                 <span className="kicker">RELEASE & ACCESS</span>
                 <h2>Dear Passengers Xbox Release Date, Price and Preorder</h2>
                 <p>
-                  There is no Dear Passengers Xbox release date. Steam displays 2026 for Windows, and that field belongs
+                  There is no Dear Passengers Xbox release date. Steam displays Q1 2027 for Windows, and that field belongs
                   to the listed PC product. Copying it to Dear Passengers Xbox would imply a simultaneous console launch
                   that neither FLEXUS nor Microsoft has announced. Month, day, preload time and regional unlock remain unknown.
                 </p>
@@ -289,7 +289,7 @@ export default function DearPassengersXboxPage() {
                 <span className="kicker">CREW CONNECTIONS</span>
                 <h2>Dear Passengers Xbox Co-op, Crossplay and Local Play</h2>
                 <p>
-                  Steam confirms single-player and online co-op for Windows. It does not publish the maximum crew size.
+                  Steam confirms single-player and online co-op for Windows. FLEXUS currently sets a four-player limit for the PC game.
                   Dear Passengers Xbox online co-op would need its own network specification, subscription requirement,
                   lobby rules, invitations, voice features, moderation and region behavior. None is available today.
                 </p>
@@ -351,15 +351,15 @@ export default function DearPassengersXboxPage() {
               <section className="related-guide related-links-panel">
                 <span className="kicker">PRIMARY SOURCES</span><h2>Verify Dear Passengers Xbox at the Source</h2>
                 <p>
-                  The <a href={STEAM_URL} target="_blank" rel="noopener noreferrer">official Steam listing ↗</a>{' '}
-                  identifies the current Windows product. The <a href={OFFICIAL_SITE_URL} target="_blank" rel="noopener noreferrer">official game site ↗</a>{' '}
-                  and <a href={FLEXUS_URL} target="_blank" rel="noopener noreferrer">FLEXUS site ↗</a> route players to Steam.
-                  The <a href={XBOX_SEARCH_URL} target="_blank" rel="noopener noreferrer">Xbox Store search ↗</a> is the
+                  The <a href={STEAM_URL} target="_blank" rel="noopener noreferrer">official Steam listing</a>{' '}
+                  identifies the current Windows product. The <a href={OFFICIAL_SITE_URL} target="_blank" rel="noopener noreferrer">official game site</a>{' '}
+                  and <a href={FLEXUS_URL} target="_blank" rel="noopener noreferrer">FLEXUS site</a> route players to Steam.
+                  The <a href={XBOX_SEARCH_URL} target="_blank" rel="noopener noreferrer">Xbox Store search</a> is the
                   platform-holder check; no Dear Passengers Xbox product is verified there.
                 </p>
                 <p>
-                  Secondary reports from <a href={INSIDER_URL} target="_blank" rel="noopener noreferrer">Insider Gaming ↗</a>{' '}
-                  and <a href={DAYONE_URL} target="_blank" rel="noopener noreferrer">DayOne ↗</a> document the public
+                  Secondary reports from <a href={INSIDER_URL} target="_blank" rel="noopener noreferrer">Insider Gaming</a>{' '}
+                  and <a href={DAYONE_URL} target="_blank" rel="noopener noreferrer">DayOne</a> document the public
                   Xbox question but do not replace a first-party announcement. Next, compare the{' '}
                   <Link href="/dear-passengers-console/">console ecosystem board</Link>, the{' '}
                   <Link href="/dear-passengers-platforms/">complete platform map</Link>, the{' '}

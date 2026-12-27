@@ -40,7 +40,7 @@ export default function SourceLedger({ locale = 'en' }: { locale?: 'en' | 'zh-CN
           <div className="source-grid">
             {sources.map((source) => (
               <a href={source.href} target="_blank" rel="noopener noreferrer" key={source.href}>
-                <span>{source.label}</span><strong>{source.title}</strong><p>{source.description}</p><b>打开资料 ↗</b>
+                <span>{source.label}</span><strong>{source.title}</strong><p>{source.description}</p><b>打开资料</b>
               </a>
             ))}
           </div>
@@ -51,6 +51,7 @@ export default function SourceLedger({ locale = 'en' }: { locale?: 'en' | 'zh-CN
             <div><time dateTime="2026-07-19">2026 · 07 · 19</time><p><strong>开发商与里程碑更新。</strong> 补充 FLEXUS 资料、100 万官方里程碑与开发者采访。</p></div>
             <div><time dateTime="2026-07-20">2026 · 07 · 20</time><p><strong>内容集群扩展。</strong> 新增玩法、中文联机人数和同类游戏对比页面。</p></div>
             <div><time dateTime="2026-07-29">2026 · 07 · 29</time><p><strong>每日资料复核。</strong> 重新检查 Steam 商店、开发商资料入口与平台状态；没有加入未经宣布的发售或平台信息。</p></div>
+            <div><time dateTime="2026-12-27">2026 · 12 · 27</time><p><strong>发售时间核验。</strong>Steam 现列为 2027 年第一季度，官方问答确认当前最多 4 人联机。</p></div>
             <div><span>下次核验</span><p><strong>资料发生变化时。</strong> 包括日期、试玩、玩家上限、输入方式或平台。</p></div>
           </div>
         </div>
@@ -76,7 +77,7 @@ export default function SourceLedger({ locale = 'en' }: { locale?: 'en' | 'zh-CN
               <span>{source.label}</span>
               <strong>{source.title}</strong>
               <p>{source.description}</p>
-              <b>Open source ↗</b>
+              <b>Open source</b>
             </a>
           ))}
         </div>
@@ -89,6 +90,7 @@ export default function SourceLedger({ locale = 'en' }: { locale?: 'en' | 'zh-CN
           <div><time dateTime="2026-07-20">JUL 20 · 2026</time><p><strong>Content cluster expansion.</strong> Gameplay, Chinese multiplayer, and similar-games guides added.</p></div>
           <div><time dateTime="2026-07-21">JUL 21 · 2026</time><p><strong>Access and visual update.</strong> The 1.5-million milestone artwork and official download-versus-APK safety guide added.</p></div>
           <div><time dateTime="2026-07-29">JUL 29 · 2026</time><p><strong>Daily source verification.</strong> The Steam listing, developer source links, and platform status were rechecked; no unannounced release or platform claims were added.</p></div>
+          <div><time dateTime="2026-12-27">DEC 27 · 2026</time><p><strong>Steam launch window revised.</strong> The store now lists Q1 2027. The October Q&amp;A confirms the current four-player maximum.</p></div>
           <div><span>NEXT CHECK</span><p><strong>Material change.</strong> Date, demo, player limit, input, or platform.</p></div>
         </div>
         <p className="source-policy-link">

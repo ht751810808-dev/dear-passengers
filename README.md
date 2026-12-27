@@ -75,7 +75,16 @@ pnpm preview:cf
 pnpm deploy:cf
 ```
 
-Cloudflare configuration lives in `wrangler.jsonc`; production output is uploaded from `out/`.
+Cloudflare Pages uses Direct Upload. Merge reviewed changes into the GitHub release line
+`codex/github-publish` before running the production command. The Pages production branch
+label is `main`. Deploy the clean merged commit with Wrangler using the configuration in
+`wrangler.jsonc` and the static files in `out/`.
+
+Run `pnpm verify:release` to check an existing export. The deploy command also compares the
+live canonical pages with that export before submitting changed content to IndexNow.
+Use `python3 -B scripts/verify-release.py --live` for a read-only production check.
+Keep the existing `.indexnow/state.json` in this workspace to preserve receipts and avoid
+duplicate submissions. A submission receipt confirms delivery only.
 
 ## Routes
 

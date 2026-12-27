@@ -13,7 +13,7 @@ const STEAM_NEWS_URL = 'https://steamcommunity.com/app/4534960/allnews/';
 export const metadata: Metadata = {
   title: { absolute: 'Dear Passengers Steam：正版页面、App ID 与愿望单状态' },
   description:
-    '核对 Dear Passengers Steam 正版页面、App ID 4534960、FLEXUS、愿望单、2026 发售窗口、Windows 平台和简体中文支持状态。',
+    '核对 Dear Passengers Steam 正版页面、App ID 4534960、FLEXUS、愿望单、2027 年第一季度发售计划、Windows 平台和简体中文支持状态。',
   alternates: {
     canonical: '/zh-cn/dear-passengers-steam/',
     languages: {
@@ -42,7 +42,7 @@ export const metadata: Metadata = {
   twitter: {
     card: 'summary_large_image',
     title: 'Dear Passengers Steam：App ID 与商店状态',
-    description: '确认正版 Steam 页面、愿望单、Windows 平台、2026 窗口与简体中文界面。',
+    description: '确认正版 Steam 页面、愿望单、Windows 平台、2027 年第一季度发售计划与简体中文界面。',
     images: ['/images/og-image.png'],
   },
 };
@@ -56,7 +56,7 @@ const faqs: FaqItem[] = [
   {
     question: 'Dear Passengers Steam 什么时候发售？',
     answer:
-      '官方 Dear Passengers Steam 商店只给出 2026 年窗口，没有公布月、日或具体开售时刻。更精确的日期需要由 App 4534960 或 FLEXUS 公告确认。',
+      'Dear Passengers Steam 商店已将原定的 2026 年改为 2027 年第一季度（1 至 3 月），没有公布月、日或具体开售时刻。更精确的日期需要由 App 4534960 或 FLEXUS 公告确认。',
   },
   {
     question: 'Dear Passengers Steam 支持简体中文吗？',
@@ -82,7 +82,7 @@ const articleSchema = {
   description: 'Dear Passengers Steam 官方记录、访问状态、简体中文界面和信息边界核验指南。',
   mainEntityOfPage: PAGE_URL,
   datePublished: '2026-08-20',
-  dateModified: '2026-08-20',
+  dateModified: '2026-12-27',
   inLanguage: 'zh-CN',
   author: {
     '@type': 'Organization',
@@ -150,15 +150,15 @@ export default function ChineseDearPassengersSteamPage() {
                   <h1>Dear Passengers Steam：<br /><em>正版页面、愿望单与中文支持</em></h1>
                   <p>
                     <strong>Dear Passengers Steam</strong> 的官方产品页是 App 4534960，开发商与发行商均为 FLEXUS。
-                    玩家现在可以加入愿望单或关注更新，但游戏仍未发售。商店确认 Windows、2026 年窗口和
+                    玩家现在可以加入愿望单或关注更新，但游戏仍未发售。商店确认 Windows、2027 年第一季度和
                     简体中文界面，没有给出更精确的上市时间。本页只核对商店身份、当前按钮与语言栏状态。
                   </p>
                   <div className="hero-actions">
-                    <a className="button" href={STEAM_URL} target="_blank" rel="noopener noreferrer">打开 Dear Passengers Steam 简体中文页面 ↗</a>
+                    <a className="button" href={STEAM_URL} target="_blank" rel="noopener noreferrer">打开 Dear Passengers Steam 简体中文页面</a>
                   </div>
                   <p className="storefront-disclosure">Valve 官方商店直达链接 · 无联盟跟踪或佣金</p>
                   <div className="article-meta">
-                    <span>核验：2026 年 8 月 20 日</span><span>一手来源：Steam</span><span>当前操作：加入愿望单</span>
+                    <span>核验：2026 年 12 月 27 日</span><span>一手来源：Steam</span><span>当前操作：加入愿望单</span>
                   </div>
                 </div>
 
@@ -183,13 +183,13 @@ export default function ChineseDearPassengersSteamPage() {
               <a href="#boundaries">信息边界</a>
               <a href="#steam-faq">常见问题</a>
               <a href="#sources">官方来源</a>
-              <a className="toc-cta" href={STEAM_URL} target="_blank" rel="noopener noreferrer">去 Dear Passengers Steam 核对 ↗</a>
+              <a className="toc-cta" href={STEAM_URL} target="_blank" rel="noopener noreferrer">去 Dear Passengers Steam 核对</a>
             </aside>
 
             <div className="article-prose prose">
               <EditorialNote
                 locale="zh-CN"
-                checked="2026 年 8 月 20 日"
+                checked="2026 年 12 月 27 日"
                 note="本页将 Dear Passengers Steam 视为商店核验问题，不复制发售、下载和电脑配置页面。确认项来自 App 4534960 与 FLEXUS 的 Steam 公告；推测和未公布字段不会写成游戏功能。"
               />
 
@@ -205,7 +205,7 @@ export default function ChineseDearPassengersSteamPage() {
                   <div><dt>Dear Passengers Steam App ID</dt><dd>开发商与发行商两个字段均为 FLEXUS</dd></div>
                   <div><dt>Dear Passengers Steam 中文</dt><dd>当前明确勾选的是简体中文界面</dd></div>
                   <div><dt>Dear Passengers Steam 愿望单</dt><dd>现在可以收藏，也可以关注官方更新</dd></div>
-                  <div><dt>Dear Passengers Steam 发售时间</dt><dd>当前只确认 2026 年窗口</dd></div>
+                  <div><dt>Dear Passengers Steam 发售时间</dt><dd>当前只确认 2027 年第一季度</dd></div>
                   <div><dt>Dear Passengers Steam 下载</dt><dd>游戏未发售，尚无正式安装入口</dd></div>
                   <div><dt>Dear Passengers Steam Demo</dt><dd>当前没有公开试玩按钮</dd></div>
                   <div><dt>Dear Passengers Steam 配置要求</dt><dd>Windows 已确认，完整规格另页核验</dd></div>
@@ -224,7 +224,7 @@ export default function ChineseDearPassengersSteamPage() {
                 <p className="snippet-answer">
                   <strong>是官方 Steam 商店记录。</strong>正版 <strong>Dear Passengers Steam</strong> 页面位于 Valve 域名，
                   App ID 为 4534960，并把 FLEXUS 同时列为开发商与发行商。页面目前开放愿望单，正式游戏仍未发售；
-                  已确认的时间只有 2026 年窗口，而不是某个月或某一天。
+                  目前的计划是 2027 年第一季度发售，具体月份和日期仍未公布。
                 </p>
                 <p>
                   “已经有商店页”和“已经能玩”是两件事。<strong>Dear Passengers Steam</strong> 产品页可以展示介绍、语言、
@@ -233,7 +233,7 @@ export default function ChineseDearPassengersSteamPage() {
                 <div className="status-grid" aria-label="商店已确认与尚未公布信息">
                   <div className="fact-callout">
                     <span>已确认</span><strong>官方产品记录可核验</strong>
-                    <p>Dear Passengers Steam · App 4534960 · FLEXUS · Windows · 2026 · 愿望单。</p>
+                    <p>Dear Passengers Steam · App 4534960 · FLEXUS · Windows · 2027 年第一季度 · 愿望单。</p>
                   </div>
                   <div className="fact-callout unknown-callout">
                     <span>尚未公布</span><strong>精确发售与购买字段</strong>
@@ -247,13 +247,13 @@ export default function ChineseDearPassengersSteamPage() {
                 <h2>怎样核对 Dear Passengers Steam App ID？</h2>
                 <p>
                   先看网址是否包含 <code>/app/4534960/</code>，再检查开发商与发行商是否都写着 FLEXUS。
-                  最后对照 Windows、2026 与尚未发售状态。<strong>Dear Passengers Steam</strong> 的这组实时字段比转载标题、
+                  最后对照 Windows、2027 年第一季度与尚未发售状态。<strong>Dear Passengers Steam</strong> 的这组实时字段比转载标题、
                   截图、水印或相似域名更可靠；其中任意关键身份不匹配，都不应当直接登录或下载文件。
                 </p>
                 <dl className="steam-store-grid" aria-label="官方 Steam 字段">
                   <div><dt>Dear Passengers Steam 地址</dt><dd>store.steampowered.com/app/4534960</dd><small>Valve 域名与产品编号</small></div>
                   <div><dt>开发 / 发行</dt><dd>FLEXUS</dd><small>官方字段一致</small></div>
-                  <div><dt>Dear Passengers Steam 发售状态</dt><dd>尚未发售</dd><small>只有 2026 年窗口</small></div>
+                  <div><dt>Dear Passengers Steam 发售状态</dt><dd>尚未发售</dd><small>计划于 2027 年第一季度发售</small></div>
                   <div><dt>当前平台</dt><dd>Windows</dd><small>不外推其他平台</small></div>
                 </dl>
               </section>
@@ -305,14 +305,14 @@ export default function ChineseDearPassengersSteamPage() {
                 </p>
                 <p>
                   对 <strong>Dear Passengers Steam</strong> 这张商店记录而言，“已确认”是当前能直接看到的字段，“合理推断”是依据字段作出的有限判断，
-                  “未知”则是没有第一方答案的事项。年份、平台与语言可以确认；具体上市日等未公开字段必须继续标为未知。
+                  “未知”则是没有第一方答案的事项。发售季度、平台与语言可以确认；具体上市日等未公开字段必须继续标为未知。
                 </p>
               </section>
 
               <section id="steam-faq">
                 <span className="kicker">玩家常见问题</span>
                 <h2>Dear Passengers Steam 常见问题</h2>
-                <p>以下答案只对应 FLEXUS 的 Windows 游戏，并以 2026 年 8 月 20 日检查到的 Dear Passengers Steam 记录为准。</p>
+                <p>以下答案只对应 FLEXUS 的 Windows 游戏，并以 2026 年 12 月 27 日检查到的 Dear Passengers Steam 记录为准。</p>
                 <FAQ items={faqs} />
               </section>
 
@@ -329,8 +329,8 @@ export default function ChineseDearPassengersSteamPage() {
                   商店状态。如果语言或访问按钮发生变化，页面会同步修正，同时保留尚未确认项目的边界。
                 </p>
                 <ul>
-                  <li><a href={STEAM_URL} target="_blank" rel="noopener noreferrer">Dear Passengers Steam 简体中文商店页（App 4534960）↗</a></li>
-                  <li><a href={STEAM_NEWS_URL} target="_blank" rel="noopener noreferrer">FLEXUS 的 Steam 官方公告 ↗</a></li>
+                  <li><a href={STEAM_URL} target="_blank" rel="noopener noreferrer">Dear Passengers Steam 简体中文商店页（App 4534960）</a></li>
+                  <li><a href={STEAM_NEWS_URL} target="_blank" rel="noopener noreferrer">FLEXUS 的 Steam 官方公告</a></li>
                 </ul>
                 <figure className="article-source-figure">
                   <Image
@@ -342,7 +342,7 @@ export default function ChineseDearPassengersSteamPage() {
                   />
                   <figcaption>
                     FLEXUS 在 Steam 公告中分享的 Unity 开发画面。图片用于说明来源，不代表游戏已发布或商店字段发生变化。
-                    <a href={STEAM_NEWS_URL} target="_blank" rel="noopener noreferrer">查看来源 ↗</a>
+                    <a href={STEAM_NEWS_URL} target="_blank" rel="noopener noreferrer">查看来源</a>
                   </figcaption>
                 </figure>
               </section>

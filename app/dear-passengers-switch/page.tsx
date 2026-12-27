@@ -50,7 +50,7 @@ const faqs: FaqItem[] = [
   {
     question: 'Is Dear Passengers on Nintendo Switch?',
     answer:
-      'No Dear Passengers Switch edition is announced. The official Steam record currently lists Windows PC, FLEXUS and a 2026 window, while no matching Nintendo eShop product page is available.',
+      'No Dear Passengers Switch edition is announced. The official Steam record currently lists Windows PC, FLEXUS and a Q1 2027 window, while no matching Nintendo eShop product page is available.',
   },
   {
     question: 'Is Dear Passengers coming to Switch 2?',
@@ -63,9 +63,9 @@ const faqs: FaqItem[] = [
       'No verified Dear Passengers Switch eShop page was found in the official-source checks. A future listing should name the game, FLEXUS, supported hardware, region and release state consistently.',
   },
   {
-    question: 'Will Dear Passengers Switch launch in 2026?',
+    question: 'Will Dear Passengers Switch launch in Q1 2027?',
     answer:
-      'There is no Nintendo release window. The 2026 field belongs to the Windows Steam edition and cannot be copied to a Dear Passengers Switch port that has not been announced.',
+      'There is no Nintendo release window. The Q1 2027 field belongs to the Windows Steam edition and cannot be copied to a Dear Passengers Switch port that has not been announced.',
   },
   {
     question: 'Would Dear Passengers support handheld play?',
@@ -96,7 +96,7 @@ const articleSchema = {
   description: 'A source-led check of Nintendo Switch, Switch 2, eShop and platform-feature evidence.',
   mainEntityOfPage: PAGE_URL,
   datePublished: '2026-08-24',
-  dateModified: '2026-08-24',
+  dateModified: '2026-12-27',
   author: { '@type': 'Organization', name: 'DearPassengers.net Editorial Team', url: 'https://dearpassengers.net/about/' },
   publisher: {
     '@type': 'Organization',
@@ -140,8 +140,8 @@ export default function SwitchPage() {
         <article>
           <header className="article-hero">
             <Image
-              src="/images/release-date.webp"
-              alt="Airliner approaching a destination board for the Nintendo platform status guide"
+              src="/images/hero-bg.webp"
+              alt="An airliner in flight with the Dear Passengers crew and luggage tumbling from the cabin"
               fill
               sizes="100vw"
               priority
@@ -157,12 +157,12 @@ export default function SwitchPage() {
               <h1>Dear Passengers Switch:<br /><em>Nintendo & Switch 2 Status</em></h1>
               <p>
                 <strong>No Dear Passengers Switch edition is announced.</strong> FLEXUS currently identifies a Windows
-                PC game on Steam with a broad 2026 release window. Dear Passengers Switch searches show that players
+                PC game on Steam with a Q1 2027 release window. Dear Passengers Switch searches show that players
                 want a Nintendo version, but there is no verified eShop page, platform date, handheld specification,
                 local co-op promise or Switch 2 announcement.
               </p>
               <div className="hero-actions">
-                <a className="button" href={STEAM_URL} target="_blank" rel="noopener noreferrer">Verify the PC record ↗</a>
+                <a className="button" href={STEAM_URL} target="_blank" rel="noopener noreferrer">Verify the PC record</a>
                 <Link className="button button-ghost" href="/dear-passengers-console/">Console parent →</Link>
               </div>
               <div className="article-meta">
@@ -182,18 +182,18 @@ export default function SwitchPage() {
               <a href="#coop">Co-op & controls</a>
               <a href="#confirmation">Confirmation test</a>
               <a href="#switch-faq">FAQ</a>
-              <a className="toc-cta" href={STEAM_URL} target="_blank" rel="noopener noreferrer">Official Steam page ↗</a>
+              <a className="toc-cta" href={STEAM_URL} target="_blank" rel="noopener noreferrer">Official Steam page</a>
             </aside>
 
             <div className="article-prose prose">
-              <EditorialNote note="Confirmed means a matching FLEXUS or Nintendo record. Not announced does not mean cancelled, impossible or secretly scheduled." />
+              <EditorialNote checked="December 27, 2026" note="Confirmed means a matching FLEXUS or Nintendo record. Not announced does not mean cancelled, impossible or secretly scheduled." />
 
               <section id="answer">
                 <span className="kicker">DIRECT ANSWER</span>
                 <h2>Is Dear Passengers on Nintendo Switch?</h2>
                 <p className="snippet-answer">
                   <strong>Dear Passengers Switch support is not confirmed.</strong> Steam app 4534960 names FLEXUS,
-                  Windows PC and 2026, but the reviewed first-party Dear Passengers Switch material does not name Nintendo Switch or Switch 2.
+                  Windows PC and Q1 2027, but the reviewed first-party Dear Passengers Switch material does not name Nintendo Switch or Switch 2.
                   There is no official Dear Passengers Switch store page, date, price, preorder or playable download.
                 </p>
                 <p>
@@ -221,9 +221,9 @@ export default function SwitchPage() {
                   Nintendo compatibility test. The board records what can be checked now and what requires a separate
                   announcement.
                 </p>
-                <div className="platform-table" role="table" aria-label="Dear Passengers Nintendo platform status on August 24, 2026">
+                <div className="platform-table" role="table" aria-label="Dear Passengers Nintendo platform status on December 27, 2026">
                   <div className="platform-head" role="row"><span role="columnheader">Product</span><span role="columnheader">Status</span><span role="columnheader">Evidence</span></div>
-                  <div role="row"><strong role="cell">Windows PC / Steam</strong><span className="status-confirmed" role="cell">Planned for 2026</span><span role="cell">Official app 4534960</span></div>
+                  <div role="row"><strong role="cell">Windows PC / Steam</strong><span className="status-confirmed" role="cell">Planned for Q1 2027</span><span role="cell">Official app 4534960</span></div>
                   <div role="row"><strong role="cell">Nintendo Switch</strong><span className="status-open" role="cell">Not announced</span><span role="cell">No Dear Passengers Switch listing</span></div>
                   <div role="row"><strong role="cell">Nintendo Switch 2</strong><span className="status-open" role="cell">Not announced</span><span role="cell">No hardware-specific record</span></div>
                   <div role="row"><strong role="cell">Nintendo eShop access</strong><span className="status-open" role="cell">Unavailable</span><span role="cell">No verified product page</span></div>
@@ -231,7 +231,7 @@ export default function SwitchPage() {
                 <div className="status-grid" aria-label="Confirmed and unknown Nintendo facts">
                   <div className="fact-callout">
                     <span>CONFIRMED PRODUCT</span><strong>Windows through Steam</strong>
-                    <ul><li>FLEXUS developer and publisher</li><li>Broad 2026 release field</li><li>Single-player and online co-op labels</li><li>Published Windows minimums</li></ul>
+                    <ul><li>FLEXUS developer and publisher</li><li>Q1 2027 release field</li><li>Single-player and online co-op labels</li><li>Published Windows minimums</li></ul>
                   </div>
                   <div className="fact-callout unknown-callout">
                     <span>NINTENDO UNKNOWNS</span><strong>No port record yet</strong>
@@ -377,12 +377,12 @@ export default function SwitchPage() {
                 <span className="kicker">SOURCE LEDGER</span>
                 <h2>Verify Dear Passengers Switch News at the Source</h2>
                 <p>
-                  The <a href={STEAM_URL} target="_blank" rel="noopener noreferrer">official Steam record ↗</a>{' '}
-                  confirms FLEXUS, Windows and 2026. The <a href={OFFICIAL_SITE_URL} target="_blank" rel="noopener noreferrer">official
-                  product site ↗</a> and <a href={FLEXUS_URL} target="_blank" rel="noopener noreferrer">FLEXUS site ↗</a>{' '}
+                  The <a href={STEAM_URL} target="_blank" rel="noopener noreferrer">official Steam record</a>{' '}
+                  confirms FLEXUS, Windows and Q1 2027. The <a href={OFFICIAL_SITE_URL} target="_blank" rel="noopener noreferrer">official
+                  product site</a> and <a href={FLEXUS_URL} target="_blank" rel="noopener noreferrer">FLEXUS site</a>{' '}
                   currently lead players to Steam. The <a href={NINTENDO_URL} target="_blank" rel="noopener noreferrer">Nintendo
-                  search ↗</a> provides the holder check. A <a href={COMMUNITY_URL} target="_blank" rel="noopener noreferrer">Steam
-                  community answer ↗</a> is attributed discussion evidence, not a Dear Passengers Switch announcement.
+                  search</a> provides the holder check. A <a href={COMMUNITY_URL} target="_blank" rel="noopener noreferrer">Steam
+                  community answer</a> is attributed discussion evidence, not a Dear Passengers Switch announcement.
                 </p>
                 <p>
                   Next, compare the <Link href="/dear-passengers-console/">console families</Link>, review the{' '}

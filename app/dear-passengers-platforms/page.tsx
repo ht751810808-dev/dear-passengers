@@ -45,7 +45,7 @@ const faqs: FaqItem[] = [
   {
     question: 'Where can I play Dear Passengers?',
     answer:
-      'Dear Passengers is not playable yet. Windows PC through Steam is the only confirmed Dear Passengers platform, and the store lists a 2026 release window. FLEXUS has not announced a PS5, Xbox, Nintendo, Mac, Linux, mobile, or VR edition.',
+      'Dear Passengers is not playable yet. Windows PC through Steam is the only confirmed Dear Passengers platform, and the store lists a Q1 2027 release window. FLEXUS has not announced a PS5, Xbox, Nintendo, Mac, Linux, mobile, or VR edition.',
   },
   {
     question: 'Is Dear Passengers coming to PS5?',
@@ -75,7 +75,7 @@ const faqs: FaqItem[] = [
   {
     question: 'Does Dear Passengers support controllers or Steam Deck?',
     answer:
-      'The Dear Passengers Steam listing does not currently publish controller-support fields or a Valve Steam Deck compatibility result. Keyboard and mouse support should not be assumed to exclude controllers, but controller support remains unknown until a first-party field appears.',
+      'FLEXUS plans controller support and confirms key remapping. Full HOTAS support is outside current plans. Valve has not published a Steam Deck compatibility rating.',
   },
   {
     question: 'Will Dear Passengers have crossplay?',
@@ -97,7 +97,7 @@ const articleSchema = {
     'A source-led guide to confirmed and unannounced Dear Passengers platforms, storefronts, input support, and crossplay.',
   mainEntityOfPage: PAGE_URL,
   datePublished: '2026-07-29',
-  dateModified: '2026-08-25',
+  dateModified: '2026-12-27',
   author: { '@type': 'Organization', name: 'DearPassengers.net Editorial Team', url: 'https://dearpassengers.net/about/' },
   publisher: {
     '@type': 'Organization',
@@ -139,8 +139,8 @@ export default function PlatformsPage() {
         <article>
           <header className="article-hero">
             <Image
-              src="/images/release-date.webp"
-              alt="Airliner approaching a destination board for the Dear Passengers platforms guide"
+              src="/images/hero-bg.webp"
+              alt="An airliner in flight with the Dear Passengers crew and luggage tumbling from the cabin"
               fill
               sizes="100vw"
               priority
@@ -154,17 +154,16 @@ export default function PlatformsPage() {
               <h1>Where Can You Play Dear Passengers?<br /><em>PC, PS5, Xbox, VR & Mobile Status</em></h1>
               <p>
                 <strong>Dear Passengers is not playable yet.</strong> The only confirmed Dear Passengers platform is
-                Windows PC through Steam, where the unreleased game can be wishlisted for its planned 2026 launch. No
+                Windows PC through Steam, where the unreleased game can be wishlisted for its planned Q1 2027 launch. No
                 Dear Passengers PS5, Xbox, Nintendo, Mac, Linux, mobile, or VR release has been announced. This guide
-                gives each platform a clear status and separates online co-op from unconfirmed crossplay, controller,
-                and Steam Deck support.
+                covers planned controller support and the open questions about crossplay and Steam Deck compatibility.
               </p>
               <div className="hero-actions">
-                <a className="button" href={STEAM_URL} target="_blank" rel="noopener noreferrer">Official Steam page ↗</a>
+                <a className="button" href={STEAM_URL} target="_blank" rel="noopener noreferrer">Official Steam page</a>
                 <Link className="button button-ghost" href="/dear-passengers-release-date">Release-date briefing →</Link>
               </div>
               <div className="article-meta">
-                <span>Published July 29, 2026</span><span>Fact-checked August 23, 2026</span><span>Confirmed: Windows PC</span>
+                <span>Published July 29, 2026</span><span>Fact-checked December 27, 2026</span><span>Confirmed: Windows PC</span>
               </div>
             </div>
           </header>
@@ -179,20 +178,20 @@ export default function PlatformsPage() {
               <a href="#input">Controllers & Steam Deck</a>
               <a href="#crossplay">Co-op & crossplay</a>
               <a href="#platform-faq">FAQ</a>
-              <a className="toc-cta" href={STEAM_URL} target="_blank" rel="noopener noreferrer">Verify on Steam ↗</a>
+              <a className="toc-cta" href={STEAM_URL} target="_blank" rel="noopener noreferrer">Verify on Steam</a>
             </aside>
 
             <div className="article-prose prose">
-              <EditorialNote note="Confirmed means a current first-party Steam field or direct FLEXUS statement. Search demand, similar titles, screenshots, and community requests do not confirm a platform." />
+              <EditorialNote checked="December 27, 2026" note="Confirmed means a current first-party Steam field or direct FLEXUS statement. Search demand, similar titles, screenshots, and community requests do not confirm a platform." />
 
               <section id="answer">
                 <span className="kicker">DIRECT ANSWER</span>
                 <h2>Where Can You Play Dear Passengers?</h2>
                 <p className="snippet-answer">
                   <strong>You cannot play Dear Passengers yet.</strong> You can wishlist the game on Steam for Windows
-                  PC, its only confirmed platform, ahead of the planned 2026 release. FLEXUS has not announced versions
+                  PC, its only confirmed platform, ahead of the planned Q1 2027 release. FLEXUS has not announced versions
                   for PlayStation 5, Xbox Series X|S, Nintendo Switch or Switch 2, Mac, Linux, Android, iPhone, or VR.
-                  The exact release date, price, public demo date, controller support, Steam Deck status, and crossplay
+                  The exact release date, price, public demo date, Steam Deck status, and crossplay
                   also remain unannounced.
                 </p>
                 <p>
@@ -200,7 +199,7 @@ export default function PlatformsPage() {
                   can attract PS5, Xbox, mobile, and VR questions long before its developer chooses additional
                   platforms. It has a first-person cockpit, broad co-op appeal, and a highly shared
                   trailer, but those qualities are not port announcements. The current Steam page is
-                  the product record: it names Windows requirements, a 2026 window, single-player, and online co-op.
+                  the product record: it names Windows requirements, a Q1 2027 window, single-player, and online co-op.
                 </p>
                 <p>
                   The board below separates an actual Dear Passengers listing from a requested or technically possible
@@ -210,9 +209,9 @@ export default function PlatformsPage() {
                   can move from unknown to confirmed.
                 </p>
 
-                <div className="platform-table" role="table" aria-label="Dear Passengers platform status on August 17, 2026">
+                <div className="platform-table" role="table" aria-label="Dear Passengers platform status on December 27, 2026">
                   <div className="platform-head" role="row"><span role="columnheader">Platform</span><span role="columnheader">Status</span><span role="columnheader">Evidence</span></div>
-                  <div role="row"><strong role="cell">Windows PC / Steam</strong><span className="status-confirmed" role="cell">Confirmed · 2026</span><span role="cell">Steam listing and requirements</span></div>
+                  <div role="row"><strong role="cell">Windows PC / Steam</strong><span className="status-confirmed" role="cell">Confirmed · Q1 2027</span><span role="cell">Steam listing and requirements</span></div>
                   <div role="row"><strong role="cell">PlayStation 5</strong><span className="status-open" role="cell">Not announced</span><span role="cell">No first-party statement</span></div>
                   <div role="row"><strong role="cell">Xbox Series X|S</strong><span className="status-open" role="cell">Not announced</span><span role="cell">No first-party statement</span></div>
                   <div role="row"><strong role="cell">Switch / Switch 2</strong><span className="status-open" role="cell">Not announced</span><span role="cell">No first-party statement</span></div>
@@ -228,7 +227,7 @@ export default function PlatformsPage() {
                 <p>
                   Windows PC is the only confirmed Dear Passengers destination. The official Steam page identifies
                   FLEXUS as both developer and publisher, offers wishlisting, and says the game is not
-                  yet available. Steam currently shows 2026 rather than an exact day. There is no Dear Passengers
+                  yet available. Steam currently shows Q1 2027 rather than an exact day. There is no Dear Passengers
                   purchase button, preorder, preload, Early Access label, or public Playtest panel.
                   The <Link href="/dear-passengers-steam">Dear Passengers Steam storefront status</Link> verifies the
                   official App ID, wishlist action, languages, and live access controls without duplicating this
@@ -271,7 +270,7 @@ export default function PlatformsPage() {
                 </p>
                 <p>
                   Launch timing and platform timing are related but separate. The{' '}
-                  <Link href="/dear-passengers-release-date">Dear Passengers release date tracker</Link> owns the 2026
+                  <Link href="/dear-passengers-release-date">Dear Passengers release date tracker</Link> owns the Q1 2027
                   window, price, demo, and launch schedule. The console guide does not copy that PC window into an
                   unannounced port. The narrower{' '}
                   <Link href="/dear-passengers-switch/">Dear Passengers Switch status guide</Link> separately checks
@@ -332,10 +331,10 @@ export default function PlatformsPage() {
                 <span className="kicker">INPUT & HARDWARE</span>
                 <h2>Dear Passengers Controller and Steam Deck Support</h2>
                 <p>
-                  Dear Passengers controller support remains unknown. Steam does not currently display full or partial
-                  controller support for the game. The official footage shows interaction with cockpit and cabin
-                  objects, but a visible interface cannot confirm gamepad mapping, vibration, remapping, flight-stick
-                  support, accessibility options, or controller-only navigation.
+                  In its <a href="https://store.steampowered.com/news/app/4534960/">October 2 Q&amp;A</a>,
+                  FLEXUS said it plans controller support and key remapping. Full HOTAS support is outside
+                  the current plan. The studio has yet to show how to navigate menus with a controller
+                  or map the cockpit controls to a gamepad.
                 </p>
                 <p>
                   Dear Passengers also has no published Valve Steam Deck compatibility result. A Windows game can later
@@ -356,8 +355,8 @@ export default function PlatformsPage() {
                 <span className="kicker">NETWORK STATUS</span>
                 <h2>Dear Passengers Online Co-op and Crossplay</h2>
                 <p>
-                  Steam confirms Dear Passengers single-player and online co-op. It does not publish the maximum
-                  lobby size, local split screen, Remote Play Together, cross-progression, or crossplay. Those
+                  Steam confirms single-player and online co-op. FLEXUS gives a current maximum of four players.
+                  Local split screen, Remote Play Together, cross-progression and crossplay are unconfirmed. Those
                   features are distinct: online co-op says the game can connect players online, while crossplay
                   would say players on different platforms can share a session.
                 </p>
@@ -399,13 +398,13 @@ export default function PlatformsPage() {
                 <h2>Verify the Dear Passengers Platform Status</h2>
                 <p>
                   The <a href={STEAM_URL} target="_blank" rel="noopener noreferrer">official Dear Passengers Steam
-                  listing ↗</a> confirms Windows, 2026, single-player, online co-op, six interface languages, and the
+                  listing</a> confirms Windows, Q1 2027, single-player, online co-op, six interface languages, and the
                   minimum PC requirements. The <a href={FLEXUS_URL} target="_blank" rel="noopener noreferrer">official
-                  FLEXUS website ↗</a> identifies Dear Passengers as a studio project and links back to Steam. Neither
+                  FLEXUS website</a> identifies Dear Passengers as a studio project and links back to Steam. Neither
                   source currently announces the other platforms covered above. The separate{' '}
-                  <a href={QUEST_STORE_DB_URL} target="_blank" rel="noopener noreferrer">Dear Passengers VR archive ↗</a>
+                  <a href={QUEST_STORE_DB_URL} target="_blank" rel="noopener noreferrer">Dear Passengers VR archive</a>
                   names Fun Land Games and records a delisting, while its{' '}
-                  <a href={META_QUEST_URL} target="_blank" rel="noopener noreferrer">Meta app URL ↗</a> is currently
+                  <a href={META_QUEST_URL} target="_blank" rel="noopener noreferrer">Meta app URL</a> is currently
                   unavailable. This status was rechecked on August 21, including the Steam operating-system, category,
                   release, input-support, and publisher fields.
                 </p>
@@ -422,7 +421,7 @@ export default function PlatformsPage() {
                   <Link className="button button-ghost" href="/dear-passengers-download">Download status →</Link>
                   <Link className="button button-ghost" href="/dear-passengers-player-count">Multiplayer status →</Link>
                   <Link className="button button-ghost" href="/co-op-flight-games">Co-op flight games →</Link>
-                  <a className="button button-ghost" href={STEAM_URL} target="_blank" rel="noopener noreferrer">Official Steam ↗</a>
+                  <a className="button button-ghost" href={STEAM_URL} target="_blank" rel="noopener noreferrer">Official Steam</a>
                 </div>
               </section>
             </div>

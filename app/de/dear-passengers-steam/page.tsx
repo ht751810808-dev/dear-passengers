@@ -13,7 +13,7 @@ const STEAM_NEWS_URL = 'https://store.steampowered.com/news/app/4534960/';
 export const metadata: Metadata = {
   title: { absolute: 'Dear Passengers Steam: Offizielle Seite & App-ID 4534960' },
   description:
-    'Dear Passengers Steam auf Deutsch prüfen: offizielle App-ID 4534960, Wunschliste, Release-Fenster 2026, Demo-Status und deutscher Sprachsupport.',
+    'Dear Passengers Steam auf Deutsch prüfen: offizielle App-ID 4534960, Wunschliste, Release-Fenster Q1 2027, Demo-Status und deutscher Sprachsupport.',
   alternates: {
     canonical: '/de/dear-passengers-steam/',
     languages: {
@@ -56,7 +56,7 @@ const faqs: FaqItem[] = [
   {
     question: 'Wann kommt Dear Passengers auf Steam raus?',
     answer:
-      'Für Dear Passengers Steam ist bislang nur das Veröffentlichungsjahr 2026 angegeben. Monat, Tag, Preis, Vorverkauf und Preload sind nicht genannt.',
+      'Der geplante Start von Dear Passengers auf Steam wurde von 2026 auf das erste Quartal 2027 verschoben. Monat, Tag, Preis, Vorverkauf und Preload sind nicht genannt.',
   },
   {
     question: 'Gibt es eine Dear Passengers Steam Demo?',
@@ -77,7 +77,7 @@ const articleSchema = {
   description: 'Deutschsprachiger Faktencheck zum offiziellen Steam-Eintrag, Wunschlistenstatus und Release-Fenster.',
   mainEntityOfPage: PAGE_URL,
   datePublished: '2026-08-20',
-  dateModified: '2026-08-20',
+  dateModified: '2026-12-27',
   inLanguage: 'de',
   author: {
     '@type': 'Organization',
@@ -148,16 +148,16 @@ export default function GermanSteamPage() {
                       Der offizielle Treffer für <strong>„Dear Passengers Steam“</strong> ist App 4534960 von FLEXUS. Der Titel ist
                       unveröffentlicht. Auf der Store-Seite kann man ihn auf die Wunschliste setzen, ihm folgen oder
                       ihn ignorieren; kaufen oder installieren lässt er sich noch nicht. Bestätigt ist bislang nur
-                      das Jahr 2026. Preis, genauer Termin und Demo sind nicht angegeben.
+                      das erste Quartal 2027. Preis, genauer Termin und Demo sind nicht angegeben.
                     </p>
                     <div className="hero-actions">
                       <a className="button" href={STEAM_URL} target="_blank" rel="noopener noreferrer">
-                        Offizielle Steam-Seite öffnen ↗
+                        Offizielle Steam-Seite öffnen
                       </a>
                     </div>
                     <p className="storefront-disclosure">Direkter offizieller Link · kein Affiliate-Tracking</p>
                     <div className="article-meta">
-                      <span>Geprüft am 20.08.2026</span><span>Quelle: Steam</span><span>Aktion: Wunschliste</span>
+                      <span>Geprüft am 27.12.2026</span><span>Quelle: Steam</span><span>Aktion: Wunschliste</span>
                     </div>
                   </div>
 
@@ -178,13 +178,13 @@ export default function GermanSteamPage() {
                 <a href="#pruefen">App-ID prüfen</a>
                 <a href="#sprache">Release und Sprachsupport</a>
                 <a href="#faq">FAQ</a>
-                <a className="toc-cta" href={STEAM_URL} target="_blank" rel="noopener noreferrer">Auf Steam prüfen ↗</a>
+                <a className="toc-cta" href={STEAM_URL} target="_blank" rel="noopener noreferrer">Auf Steam prüfen</a>
               </aside>
 
               <div className="article-prose prose">
                 <EditorialNote
                   locale="de"
-                  checked="20.08.2026"
+                  checked="27.12.2026"
                   note="Diese Seite beantwortet nur die deutsche Store-Suche. Termin, Demo, Download und PC-Anforderungen bleiben eigenständige Prüfthemen."
                 />
 
@@ -192,16 +192,14 @@ export default function GermanSteamPage() {
                   <span className="kicker">DIREKTE ANTWORT</span>
                   <h2>Ist Dear Passengers Steam offiziell?</h2>
                   <p className="snippet-answer">
-                    <strong>Ja. Der offizielle Treffer für „Dear Passengers Steam“ ist App 4534960.</strong> Im Eintrag nennt Steam
-                    FLEXUS als Entwickler und Publisher. Für <strong>Dear Passengers Steam</strong> sind zurzeit die
-                    Aktionen „Auf die Wunschliste“, „Folgen“ und „Ignorieren“ verfügbar. Einen Kauf- oder
-                    Installationsbutton gibt es noch nicht. Als Release-Fenster nennt der Store 2026, aber weder
-                    Monat noch Tag.
+                    <strong>Ja. „Dear Passengers Steam“ führt zur offiziellen App 4534960.</strong> Entwickler und Publisher ist FLEXUS.
+                    Für <strong>Dear Passengers Steam</strong> stehen Wunschliste, Folgen und Ignorieren zur Auswahl.
+                    Kauf und Installation sind noch nicht möglich. Steam nennt das erste Quartal 2027 ohne genauen Termin.
                   </p>
                   <div className="status-grid">
                     <div className="fact-callout">
                       <span>BESTÄTIGT</span><strong>Dear Passengers Steam</strong>
-                      <ul><li>App-ID 4534960</li><li>Windows-PC · Wunschliste · 2026</li></ul>
+                      <ul><li>App-ID 4534960</li><li>Windows-PC · Wunschliste · Q1 2027</li></ul>
                     </div>
                     <div className="fact-callout unknown-callout">
                       <span>NOCH NICHT ANGEGEBEN</span><strong>Dear Passengers Steam</strong>
@@ -245,8 +243,8 @@ export default function GermanSteamPage() {
                   <span className="kicker">PRIMÄRQUELLEN</span>
                   <h2>Quellen zu Dear Passengers Steam direkt prüfen</h2>
                   <ul>
-                    <li><a href={STEAM_URL} target="_blank" rel="noopener noreferrer">Offizieller Store-Eintrag 4534960 ↗</a></li>
-                    <li><a href={STEAM_NEWS_URL} target="_blank" rel="noopener noreferrer">Offizielle FLEXUS-Meldungen auf Steam ↗</a></li>
+                    <li><a href={STEAM_URL} target="_blank" rel="noopener noreferrer">Offizieller Store-Eintrag 4534960</a></li>
+                    <li><a href={STEAM_NEWS_URL} target="_blank" rel="noopener noreferrer">Offizielle FLEXUS-Meldungen auf Steam</a></li>
                   </ul>
                 </section>
 
@@ -256,7 +254,7 @@ export default function GermanSteamPage() {
                   <div className="related-actions">
                     <Link className="button" href="/de/">Deutscher Überblick →</Link>
                     <Link className="button button-ghost" href="/de/dear-passengers-spiel/">Dear Passengers Steam Spielprofil mit allen wichtigen Grundlagen im Überblick →</Link>
-                    <Link className="button button-ghost" href="/de/dear-passengers-release/">Release 2026 →</Link>
+                    <Link className="button button-ghost" href="/de/dear-passengers-release/">Release Q1 2027 →</Link>
                     <Link className="button button-ghost" href="/de/dear-passengers-switch/">Nintendo Switch →</Link>
                     <Link className="button button-ghost" href="/de/dear-passengers-ps5/">PS5-Status →</Link>
                     <Link className="button button-ghost" href="/de/dear-passengers-demo/">Demo →</Link>

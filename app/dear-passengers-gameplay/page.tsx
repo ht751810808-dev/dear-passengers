@@ -44,7 +44,7 @@ const faqs: FaqItem[] = [
   {
     question: 'What is the Dear Passengers gameplay loop?',
     answer:
-      'Official material establishes a broad loop: choose passengers and cargo before takeoff, divide cockpit and cabin work, deliver passenger service, protect the load, react to weather and physics problems, and try to reach the destination. FLEXUS has not yet published scoring, progression, route length, or failure rules.',
+      'Official material establishes a broad loop: choose passengers and cargo before takeoff, divide cockpit and cabin work, deliver passenger service, protect the load, react to weather and physics problems, and try to reach the destination. FLEXUS confirms progression between flights; its detailed economy and scoring remain unexplained.',
   },
   {
     question: 'Can you fly the plane in Dear Passengers?',
@@ -80,7 +80,7 @@ const articleSchema = {
   description: 'A source-backed explanation of the confirmed Dear Passengers gameplay loop.',
   mainEntityOfPage: PAGE_URL,
   datePublished: '2026-07-20',
-  dateModified: '2026-08-04',
+  dateModified: '2026-12-27',
   author: {
     '@type': 'Organization',
     name: 'DearPassengers.net Editorial Team',
@@ -145,7 +145,7 @@ export default function GameplayPage() {
                 cargo, weather, physics, solo mode, and online co-op without inventing inputs or progression systems.
               </p>
               <div className="hero-actions">
-                <a className="button" href={STEAM_URL} target="_blank" rel="noopener noreferrer">Check official gameplay ↗</a>
+                <a className="button" href={STEAM_URL} target="_blank" rel="noopener noreferrer">Check official gameplay</a>
                 <Link className="button button-ghost" href="/dear-passengers-trailer">Inspect the trailer →</Link>
               </div>
               <div className="status-strip" aria-label="Dear Passengers gameplay status">
@@ -169,11 +169,11 @@ export default function GameplayPage() {
               <a href="#modes">Solo and co-op</a>
               <a href="#unknown">Confirmed vs unknown</a>
               <a href="#gameplay-faq">FAQ</a>
-              <a className="toc-cta" href={STEAM_URL} target="_blank" rel="noopener noreferrer">Steam page ↗</a>
+              <a className="toc-cta" href={STEAM_URL} target="_blank" rel="noopener noreferrer">Steam page</a>
             </aside>
 
             <div className="article-prose prose">
-              <EditorialNote note="This guide treats Steam and direct FLEXUS publications as confirmation. FLEXUS now confirms full plane control, while trailer scenes and a raw Unity editor image remain visual evidence rather than proof of a finished input map, user interface, progression system, mission count, or launch feature." />
+              <EditorialNote checked="December 27, 2026" note="This guide treats Steam and direct FLEXUS publications as confirmation. FLEXUS now confirms full plane control, while trailer scenes and a raw Unity editor image remain visual evidence rather than proof of a finished input map, user interface, progression system, mission count, or launch feature." />
 
               <section id="answer">
                 <span className="kicker">THE SHORT VERSION</span>
@@ -196,8 +196,9 @@ export default function GameplayPage() {
                   turbulence, air pockets, physics-based passengers and cargo, passenger service, and risk-versus-reward
                   manifest choices. In a July 31 official update, FLEXUS added that players fully control the plane and
                   said a video showing an actual flight is being assembled. Dear Passengers has not launched, so exact
-                  inputs, route structure, aircraft selection, scoring, upgrades, matchmaking, and maximum crew size
-                  remain outside the confirmed record.
+                  inputs, route structure, aircraft selection, scoring, upgrades, and public matchmaking
+                  remain outside the confirmed record. The October 2 Q&amp;A confirms a current maximum of four players;
+                  support for larger groups is a goal, not a launch promise.
                 </p>
                 <div className="fact-callout">
                   <span>FLIGHT PLAN</span>
@@ -261,7 +262,7 @@ export default function GameplayPage() {
                   />
                   <figcaption>
                     Raw Unity editor image published by FLEXUS in its{' '}
-                    <a href={GAMEPLAY_UPDATE_URL} target="_blank" rel="noopener noreferrer">July 31 Steam update ↗</a>.
+                    <a href={GAMEPLAY_UPDATE_URL} target="_blank" rel="noopener noreferrer">July 31 Steam update</a>.
                     Development markers indicate work in progress, not a finished HUD or proof that every labeled
                     interaction ships. © FLEXUS, used editorially.
                   </figcaption>
@@ -378,9 +379,10 @@ export default function GameplayPage() {
                 </p>
                 <p>
                   Online Dear Passengers gameplay is the clearer public fantasy. One person can focus on flying while
-                  others cover cabin work. The maximum lobby size, matchmaking, invite system, join-in-progress,
-                  dedicated servers, server browser, local co-op, split screen, crossplay, and proximity voice chat
-                  remain unconfirmed. Steam&apos;s general chat notice does not define a spatial voice system.
+                  others cover cabin work. FLEXUS confirms friend invitations and lobby codes, and describes two-player
+                  sessions as viable. The October 2 Q&amp;A also mentions proximity chat. Public matchmaking,
+                  join-in-progress, dedicated servers, a server browser, local co-op, split screen, and crossplay
+                  remain unconfirmed.
                 </p>
                 <p>
                   Readers looking for mode-by-mode evidence should use the{' '}
@@ -399,26 +401,31 @@ export default function GameplayPage() {
                   <div role="row"><strong role="cell">Dear Passengers weather and turbulence</strong><span className="status-confirmed" role="cell">Confirmed</span><span role="cell">Steam features</span></div>
                   <div role="row"><strong role="cell">Dear Passengers solo and online co-op</strong><span className="status-confirmed" role="cell">Confirmed</span><span role="cell">Steam feature panel</span></div>
                   <div role="row"><strong role="cell">Dear Passengers full plane control</strong><span className="status-confirmed" role="cell">Confirmed</span><span role="cell">July 31 FLEXUS update</span></div>
-                  <div role="row"><strong role="cell">Dear Passengers inputs and flight depth</strong><span className="status-open" role="cell">Not published</span><span role="cell">Needs video, demo, or manual</span></div>
+                  <div role="row"><strong role="cell">Dear Passengers flight controls</strong><span className="status-confirmed" role="cell">Simplified flying</span><span role="cell">Remappable keys. Controller support planned.</span></div>
                   <div role="row"><strong role="cell">Dear Passengers routes, aircraft and economy</strong><span className="status-open" role="cell">Not published</span><span role="cell">Needs product details</span></div>
-                  <div role="row"><strong role="cell">Dear Passengers lobby, voice and crossplay</strong><span className="status-open" role="cell">Not announced</span><span role="cell">Needs FLEXUS confirmation</span></div>
+                  <div role="row"><strong role="cell">Dear Passengers lobby and voice</strong><span className="status-confirmed" role="cell">Up to four</span><span role="cell">Invites and lobby codes. Proximity chat mentioned.</span></div>
                 </div>
-                <h3>Dear Passengers Gameplay Questions Still Waiting for Evidence</h3>
-                <div className="platform-table" role="table" aria-label="Open Dear Passengers gameplay questions">
-                  <div className="platform-head" role="row"><span role="columnheader">Open topic</span><span role="columnheader">Status</span><span role="columnheader">Required update</span></div>
+                <p>
+                  The <a href={GAMEPLAY_UPDATE_URL} target="_blank" rel="noopener noreferrer">October 2 FLEXUS Q&amp;A</a>{' '}
+                  updates progression, achievements and mod plans below. Planned features are not shipped features;
+                  detailed unlock requirements remain unknown.
+                </p>
+                <h3>Dear Passengers Gameplay: Plans and Remaining Questions</h3>
+                <div className="platform-table" role="table" aria-label="Dear Passengers gameplay plans and open questions">
+                  <div className="platform-head" role="row"><span role="columnheader">Topic</span><span role="columnheader">Status</span><span role="columnheader">Evidence or missing detail</span></div>
                   <div role="row"><strong role="cell">Dear Passengers campaign</strong><span className="status-open" role="cell">Unknown</span><span role="cell">Campaign description</span></div>
                   <div role="row"><strong role="cell">Dear Passengers mission length</strong><span className="status-open" role="cell">Unknown</span><span role="cell">Playable route details</span></div>
                   <div role="row"><strong role="cell">Dear Passengers aircraft roster</strong><span className="status-open" role="cell">Unknown</span><span role="cell">Vehicle list</span></div>
                   <div role="row"><strong role="cell">Dear Passengers route map</strong><span className="status-open" role="cell">Unknown</span><span role="cell">Destination list</span></div>
-                  <div role="row"><strong role="cell">Dear Passengers progression</strong><span className="status-open" role="cell">Unknown</span><span role="cell">Unlock explanation</span></div>
+                  <div role="row"><strong role="cell">Dear Passengers progression</strong><span className="status-confirmed" role="cell">Confirmed in principle</span><span role="cell">October 2 Q&amp;A; unlock details unknown</span></div>
                   <div role="row"><strong role="cell">Dear Passengers payout economy</strong><span className="status-open" role="cell">Unknown</span><span role="cell">Reward breakdown</span></div>
                   <div role="row"><strong role="cell">Dear Passengers difficulty modes</strong><span className="status-open" role="cell">Unknown</span><span role="cell">Settings screen</span></div>
                   <div role="row"><strong role="cell">Dear Passengers accessibility</strong><span className="status-open" role="cell">Unknown</span><span role="cell">Accessibility menu</span></div>
-                  <div role="row"><strong role="cell">Dear Passengers mod support</strong><span className="status-open" role="cell">Unknown</span><span role="cell">Developer statement</span></div>
-                  <div role="row"><strong role="cell">Dear Passengers Steam Workshop</strong><span className="status-open" role="cell">Unknown</span><span role="cell">Store feature</span></div>
-                  <div role="row"><strong role="cell">Dear Passengers achievements</strong><span className="status-open" role="cell">Unknown</span><span role="cell">Steam feature update</span></div>
+                  <div role="row"><strong role="cell">Dear Passengers mod support</strong><span className="status-open" role="cell">Not planned at launch</span><span role="cell">October 2 Q&amp;A</span></div>
+                  <div role="row"><strong role="cell">Dear Passengers Steam Workshop</strong><span className="status-open" role="cell">Not planned at launch</span><span role="cell">October 2 Q&amp;A</span></div>
+                  <div role="row"><strong role="cell">Dear Passengers achievements</strong><span className="status-open" role="cell">Planned</span><span role="cell">October 2 Q&amp;A; list unknown</span></div>
                   <div role="row"><strong role="cell">Dear Passengers cloud saves</strong><span className="status-open" role="cell">Unknown</span><span role="cell">Steam feature update</span></div>
-                  <div role="row"><strong role="cell">Dear Passengers matchmaking</strong><span className="status-open" role="cell">Unknown</span><span role="cell">Lobby demonstration</span></div>
+                  <div role="row"><strong role="cell">Public matchmaking</strong><span className="status-open" role="cell">Under consideration</span><span role="cell">No launch commitment</span></div>
                   <div role="row"><strong role="cell">Dear Passengers join-in-progress</strong><span className="status-open" role="cell">Unknown</span><span role="cell">Multiplayer FAQ</span></div>
                   <div role="row"><strong role="cell">Dear Passengers post-launch roadmap</strong><span className="status-open" role="cell">Unknown</span><span role="cell">FLEXUS roadmap</span></div>
                 </div>
@@ -433,7 +440,7 @@ export default function GameplayPage() {
                 <span className="kicker">PASSENGER QUESTIONS</span>
                 <h2>Dear Passengers Gameplay FAQ</h2>
                 <p>
-                  These answers reflect official material checked on August 4, 2026. Dear Passengers gameplay may
+                  These answers reflect official material checked on December 27, 2026. Dear Passengers gameplay may
                   become more specific when FLEXUS publishes the promised actual-flight video, a public demo, longer
                   uncut footage, or a launch manual.
                 </p>

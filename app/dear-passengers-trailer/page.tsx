@@ -62,12 +62,12 @@ const faqs: FaqItem[] = [
   {
     question: 'Does the Dear Passengers trailer confirm the player count?',
     answer:
-      'No. Multiple crew members are visible, and Steam confirms single-player plus online co-op, but neither the Dear Passengers trailer nor the current store feature list publishes a maximum lobby size.',
+      'The trailer shows several crew members. FLEXUS confirmed the current maximum of four players separately in its October 2 Q&A.',
   },
   {
     question: 'Does the Dear Passengers trailer confirm proximity voice chat?',
     answer:
-      'No. Communication would fit the co-op premise, but the current official material does not define a proximity voice system. Steam community requests and third-party descriptions are not a substitute for a FLEXUS feature announcement.',
+      'The trailer does not explain the voice system. FLEXUS mentions proximity chat in its October 2 Q&A. The studio has not detailed range or settings.',
   },
   {
     question: 'Are every passenger, cargo item, and emergency in the Dear Passengers trailer guaranteed at launch?',
@@ -89,7 +89,7 @@ const articleSchema = {
     'A source-labeled analysis of the official Dear Passengers videos, visible gameplay situations, confirmed features, and open questions.',
   mainEntityOfPage: PAGE_URL,
   datePublished: '2026-07-18',
-  dateModified: '2026-07-27',
+  dateModified: '2026-12-27',
   author: {
     '@type': 'Organization',
     name: 'DearPassengers.net Editorial Team',
@@ -183,7 +183,7 @@ export default function DearPassengersTrailerPage() {
                 demonstrate, what the Steam listing separately confirms, and which popular conclusions remain unannounced.
               </p>
               <div className="hero-actions">
-                <a className="button" href={TEASER_URL} target="_blank" rel="noopener noreferrer">Watch latest official teaser ↗</a>
+                <a className="button" href={TEASER_URL} target="_blank" rel="noopener noreferrer">Watch latest official teaser</a>
                 <Link className="button button-ghost" href="/dear-passengers-confirmed-features">Check confirmed features →</Link>
               </div>
               <div className="status-strip" aria-label="Dear Passengers trailer evidence summary">
@@ -207,12 +207,12 @@ export default function DearPassengersTrailerPage() {
               <a href="#hazards">Weather & hazards</a>
               <a href="#not-confirmed">Not confirmed</a>
               <a href="#trailer-faq">FAQ</a>
-              <a className="toc-cta" href={STEAM_URL} target="_blank" rel="noopener noreferrer">Steam page ↗</a>
+              <a className="toc-cta" href={STEAM_URL} target="_blank" rel="noopener noreferrer">Steam page</a>
             </aside>
 
             <div className="article-prose prose">
               <EditorialNote
-                checked="July 27, 2026"
+                checked="December 27, 2026"
                 note="This page treats both official videos as evidence of visible situations, not a guarantee of final controls, balance, progression, player limits, or every object shown. Steam fields establish the current confirmed product facts."
               />
 
@@ -251,7 +251,7 @@ export default function DearPassengersTrailerPage() {
                       million” wishlist statement, not confirmation that Dear Passengers reached two million.
                     </p>
                     <a href={TEASER_URL} target="_blank" rel="noopener noreferrer">
-                      Watch on the official FLEXUS channel ↗
+                      Watch on the official FLEXUS channel
                     </a>
                   </div>
                 </div>
@@ -261,7 +261,7 @@ export default function DearPassengersTrailerPage() {
                   <div role="row"><strong role="cell">Official upload</strong><span role="cell">Second 37-second FLEXUS teaser</span><span className="status-confirmed" role="cell">Confirmed</span></div>
                   <div role="row"><strong role="cell">Wishlist wording</strong><span role="cell">“Close to 2,000,000” in the description</span><span className="status-confirmed" role="cell">Confirmed dated claim</span></div>
                   <div role="row"><strong role="cell">Genre comparison</strong><span role="cell">Signals the team&apos;s co-op inspirations</span><span className="status-open" role="cell">Context, not mechanic proof</span></div>
-                  <div role="row"><strong role="cell">Launch details</strong><span role="cell">Date, price, player cap, console plans</span><span className="status-open" role="cell">Still unknown</span></div>
+                  <div role="row"><strong role="cell">Launch details</strong><span role="cell">Date, price, console plans</span><span className="status-open" role="cell">Still unknown</span></div>
                 </div>
               </section>
 
@@ -272,7 +272,7 @@ export default function DearPassengersTrailerPage() {
                   The official <strong>Dear Passengers trailer</strong> presents a first-person co-op airline game in
                   which one crew member pilots while others work inside the cabin. The Dear Passengers trailer shows passenger service,
                   cargo decisions, turbulence, loose objects, damaged aircraft situations, and improvised responses.
-                  Steam separately confirms a 2026 Windows release, single-player, and online co-op.
+                  Steam separately confirms a Q1 2027 Windows release, single-player, and online co-op.
                 </p>
                 <p>
                   FLEXUS published the original reveal to establish the Dear Passengers premise rather than document every rule. The
@@ -285,7 +285,7 @@ export default function DearPassengersTrailerPage() {
                   Founder Semen Kozyura told GameDev DOU that the team made every small trailer detail by hand and that
                   the video had reached roughly 45 million views on X by the July 17 interview. That is a
                   developer-reported social-view figure, not the YouTube view count. Read the{' '}
-                  <a href={DOU_INTERVIEW_URL} target="_blank" rel="noopener noreferrer">founder interview ↗</a> or our{' '}
+                  <a href={DOU_INTERVIEW_URL} target="_blank" rel="noopener noreferrer">founder interview</a> or our{' '}
                   <Link href="/dear-passengers-developer-flexus">Dear Passengers developer profile</Link> for context.
                 </p>
                 <OfficialTrailer />
@@ -444,9 +444,9 @@ export default function DearPassengersTrailerPage() {
                 </p>
                 <div className="platform-table" role="table" aria-label="Claims not confirmed by the Dear Passengers trailer">
                   <div className="platform-head" role="row"><span role="columnheader">Question</span><span role="columnheader">Current status</span><span role="columnheader">Evidence needed</span></div>
-                  <div role="row"><strong role="cell">Maximum crew size</strong><span className="status-open" role="cell">Unannounced</span><span role="cell">Steam field or FLEXUS statement</span></div>
-                  <div role="row"><strong role="cell">Proximity voice chat</strong><span className="status-open" role="cell">Unannounced</span><span role="cell">Feature description or playable test</span></div>
-                  <div role="row"><strong role="cell">Controller / Steam Deck</strong><span className="status-open" role="cell">Unannounced</span><span role="cell">Input field and Valve compatibility result</span></div>
+                  <div role="row"><strong role="cell">Maximum crew size</strong><span className="status-confirmed" role="cell">Four currently</span><span role="cell">October 2 Q&amp;A</span></div>
+                  <div role="row"><strong role="cell">Proximity voice chat</strong><span className="status-open" role="cell">Mentioned by FLEXUS</span><span role="cell">Range and settings pending</span></div>
+                  <div role="row"><strong role="cell">Controller / Steam Deck</strong><span className="status-open" role="cell">Planned / unknown</span><span role="cell">Input field and Valve compatibility result</span></div>
                   <div role="row"><strong role="cell">Console versions</strong><span className="status-open" role="cell">Unannounced</span><span role="cell">Official platform store listing</span></div>
                   <div role="row"><strong role="cell">Exact date and price</strong><span className="status-open" role="cell">Unannounced</span><span role="cell">Updated Steam purchase information</span></div>
                 </div>

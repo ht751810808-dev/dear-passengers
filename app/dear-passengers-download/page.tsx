@@ -52,7 +52,7 @@ const faqs: FaqItem[] = [
   {
     question: 'Can I download Dear Passengers now?',
     answer:
-      'No official Dear Passengers download is available for the full FLEXUS game yet. The official Steam app is live for wishlisting, but it has no purchase, install, preload, or full-game download button. Steam currently gives the Dear Passengers game a broad 2026 Windows release window.',
+      'No official Dear Passengers download is available for the full FLEXUS game yet. The official Steam app is live for wishlisting, but it has no purchase, install, preload, or full-game download button. Steam currently gives the Dear Passengers game a Q1 2027 Windows release window.',
   },
   {
     question: 'Where will the official Dear Passengers download be available?',
@@ -108,7 +108,7 @@ const articleSchema = {
   description: 'A source-backed guide to the official Dear Passengers download status and safe access checks.',
   mainEntityOfPage: PAGE_URL,
   datePublished: '2026-07-21',
-  dateModified: '2026-09-08',
+  dateModified: '2026-12-27',
   author: {
     '@type': 'Organization',
     name: 'DearPassengers.net Editorial Team',
@@ -165,7 +165,7 @@ export default function DearPassengersDownloadPage() {
               <nav className="breadcrumbs" aria-label="Breadcrumb">
                 <Link href="/">Dear Passengers Game</Link><span>/</span><span>Download</span>
               </nav>
-              <div className="eyebrow"><span>●</span> ACCESS CONTROL · CHECKED SEPTEMBER 8, 2026</div>
+              <div className="eyebrow"><span>●</span> ACCESS CONTROL · CHECKED DECEMBER 27, 2026</div>
               <h1>Dear Passengers Download:<br /><em>Official Steam & APK Safety</em></h1>
               <p>
                 The official <strong>Dear Passengers download</strong> is not live yet. This independent checkpoint shows
@@ -173,7 +173,7 @@ export default function DearPassengersDownloadPage() {
                 the planned demo, and avoid installers that promise access before an official release.
               </p>
               <div className="hero-actions">
-                <a className="button" href={STEAM_URL} target="_blank" rel="noopener noreferrer">Open verified Steam app ↗</a>
+                <a className="button" href={STEAM_URL} target="_blank" rel="noopener noreferrer">Open verified Steam app</a>
                 <Link className="button button-ghost" href="/dear-passengers-demo">Check public demo status →</Link>
               </div>
               <div className="status-strip" aria-label="Dear Passengers download status">
@@ -197,12 +197,12 @@ export default function DearPassengersDownloadPage() {
               <a href="#platforms">Platform status</a>
               <a href="#warnings">Warning signs</a>
               <a href="#download-faq">FAQ</a>
-              <a className="toc-cta" href={STEAM_URL} target="_blank" rel="noopener noreferrer">Steam page ↗</a>
+              <a className="toc-cta" href={STEAM_URL} target="_blank" rel="noopener noreferrer">Steam page</a>
             </aside>
 
             <div className="article-prose prose">
               <EditorialNote
-                checked="September 8, 2026"
+                checked="December 27, 2026"
                 note="The hero is an original editorial illustration, not an official screenshot. Access claims are checked against the Steam app that names FLEXUS as developer and publisher and against the developer identities shown on cited Google Play records. We do not download, execute, or endorse third-party installers."
               />
 
@@ -212,7 +212,7 @@ export default function DearPassengersDownloadPage() {
                 <p className="snippet-answer">
                   No official <strong>Dear Passengers download</strong> is available today. The authentic Dear Passengers
                   Steam page is open for wishlisting and following, but it does not offer a purchase, install, preload,
-                  Download Demo, or Steam Playtest button. Steam lists Windows PC and a broad 2026 release window.
+                  Download Demo, or Steam Playtest button. Steam lists Windows PC and a Q1 2027 release window.
                 </p>
                 <p>
                   That status applies to the FLEXUS action-adventure game about operating a chaotic airline. A search
@@ -229,7 +229,7 @@ export default function DearPassengersDownloadPage() {
                 <div className="fact-callout">
                   <span>OFFICIAL ACCESS STATUS</span>
                   <strong>Wishlist now; download only after a first-party button appears</strong>
-                  <p>Windows PC · Steam app 4534960 · FLEXUS · 2026 window · no current install button.</p>
+                  <p>Windows PC · Steam app 4534960 · FLEXUS · Q1 2027 window · no current install button.</p>
                 </div>
               </section>
 
@@ -259,7 +259,7 @@ export default function DearPassengersDownloadPage() {
                   <div className="platform-head" role="row"><span role="columnheader">Dear Passengers access</span><span role="columnheader">Status</span><span role="columnheader">Verification</span></div>
                   <div role="row"><strong role="cell">Dear Passengers Steam app</strong><span className="status-confirmed" role="cell">Official</span><span role="cell">App 4534960; FLEXUS listed twice</span></div>
                   <div role="row"><strong role="cell">Dear Passengers wishlist</strong><span className="status-confirmed" role="cell">Available</span><span role="cell">No file is downloaded</span></div>
-                  <div role="row"><strong role="cell">Dear Passengers full game</strong><span className="status-open" role="cell">Not downloadable</span><span role="cell">2026 window; no purchase button</span></div>
+                  <div role="row"><strong role="cell">Dear Passengers full game</strong><span className="status-open" role="cell">Not downloadable</span><span role="cell">Q1 2027 window; no purchase button</span></div>
                   <div role="row"><strong role="cell">Dear Passengers preload</strong><span className="status-open" role="cell">Not announced</span><span role="cell">No preload date or package</span></div>
                   <div role="row"><strong role="cell">Dear Passengers preorder</strong><span className="status-open" role="cell">Not announced</span><span role="cell">No price or edition</span></div>
                   <div role="row"><strong role="cell">Dear Passengers public demo</strong><span className="status-confirmed" role="cell">Planned</span><span role="cell">No date or public button</span></div>
@@ -288,7 +288,7 @@ export default function DearPassengersDownloadPage() {
                   <li><span>02</span><p><strong>Match the store record.</strong> Verify Steam app 4534960 and check that FLEXUS appears as developer and publisher.</p></li>
                   <li><span>03</span><p><strong>Match the platform.</strong> The confirmed Dear Passengers target is Windows PC; Android, iOS, Mac, Linux, and consoles are not announced.</p></li>
                   <li><span>04</span><p><strong>Match the access state.</strong> Wait for a visible purchase, install, Download Demo, or Playtest control on the official ecosystem.</p></li>
-                  <li><span>05</span><p><strong>Match the announcement.</strong> Confirm any unusual external step through <a href={STEAM_NEWS_URL} target="_blank" rel="noopener noreferrer">official Steam news ↗</a> or another FLEXUS-controlled channel.</p></li>
+                  <li><span>05</span><p><strong>Match the announcement.</strong> Confirm any unusual external step through <a href={STEAM_NEWS_URL} target="_blank" rel="noopener noreferrer">official Steam news</a> or another FLEXUS-controlled channel.</p></li>
                 </ol>
                 <p>
                   Do not type a Steam password into a page that claims to generate a Dear Passengers key. Steam sign-in
@@ -309,15 +309,15 @@ export default function DearPassengersDownloadPage() {
                 </p>
                 <p>
                   The closest title collision is <a href={ROUGH_AIR_PLAY_URL} target="_blank" rel="noopener noreferrer">
-                  Dear Passengers: Rough Air on Google Play ↗</a>. Google Play shows Kusya Games as its developer,
+                  Dear Passengers: Rough Air on Google Play</a>. Google Play shows Kusya Games as its developer,
                   package <code>com.dearpassenger</code>, a Pre-register button, and a July 24, 2026 update date. Those
                   fields do not match the <a href={STEAM_URL} target="_blank" rel="noopener noreferrer">official Dear
-                  Passengers Steam page ↗</a>, which identifies FLEXUS as developer and publisher under app 4534960 and
+                  Passengers Steam page</a>, which identifies FLEXUS as developer and publisher under app 4534960 and
                   currently confirms Windows PC. No FLEXUS-controlled source links to the Rough Air listing.
                 </p>
                 <p>
                   Search results can also surface <a href={HAPPY_PASSENGERS_PLAY_URL} target="_blank" rel="noopener noreferrer">
-                  Happy Passengers Sim on Google Play ↗</a>. Google Play identifies its developer as DEV TEMPLE
+                  Happy Passengers Sim on Google Play</a>. Google Play identifies its developer as DEV TEMPLE
                   (SMC-PRIVATE) LIMITED and says the listing was updated August 6, 2026. Its name, developer, package,
                   and store record are also different from the FLEXUS Dear Passengers product.
                 </p>
@@ -446,7 +446,7 @@ export default function DearPassengersDownloadPage() {
                 <span className="kicker">PASSENGER QUESTIONS</span>
                 <h2>Dear Passengers Download FAQ</h2>
                 <p>
-                  These answers cover the FLEXUS game and reflect the official record checked September 8, 2026. The Dear
+                  These answers cover the FLEXUS game and reflect the official record checked December 27, 2026. The Dear
                   Passengers download status will be updated when Steam adds an access button or FLEXUS publishes a new
                   platform, demo, Playtest, price, preorder, or launch announcement.
                 </p>

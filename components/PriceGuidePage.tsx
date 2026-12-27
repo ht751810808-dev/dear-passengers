@@ -59,7 +59,7 @@ export default function PriceGuidePage(props: PriceGuideProps) {
       <main id="main-content" className="price-guide-page">
         <article>
           <header className="article-hero price-hero">
-            <Image src="/images/release-date.webp" alt={props.heroAlt} fill sizes="100vw" priority />
+            <Image src="/images/hero-bg.webp" alt={props.heroAlt} fill sizes="100vw" priority />
             <div className="hero-shade" />
             <div className="container article-hero-content">
               <nav className="breadcrumbs" aria-label="Breadcrumb">
@@ -70,7 +70,7 @@ export default function PriceGuidePage(props: PriceGuideProps) {
               <h1>{props.h1}</h1>
               <p>{props.intro}</p>
               <div className="hero-actions">
-                <a className="button" href={STEAM_URL} target="_blank" rel="noopener noreferrer">{props.steamLabel} ↗</a>
+                <a className="button" href={STEAM_URL} target="_blank" rel="noopener noreferrer">{props.steamLabel}</a>
                 <Link className="button button-ghost" href={props.parentHref} hrefLang={props.parentHrefLang}>{props.parentLabel} →</Link>
               </div>
               <div className="article-meta">{props.meta.map((item) => <span key={item}>{item}</span>)}</div>
@@ -83,7 +83,7 @@ export default function PriceGuidePage(props: PriceGuideProps) {
               <a href="#status">{props.statusHeading}</a>
               {props.sections.map((section) => <a href={`#${section.id}`} key={section.id}>{section.heading}</a>)}
               <a href="#price-faq">{props.faqsHeading}</a><a href="#price-sources">{props.sourcesHeading}</a>
-              <a className="toc-cta" href={STEAM_URL} target="_blank" rel="noopener noreferrer">{props.steamLabel} ↗</a>
+              <a className="toc-cta" href={STEAM_URL} target="_blank" rel="noopener noreferrer">{props.steamLabel}</a>
             </aside>
 
             <div className="article-prose prose">

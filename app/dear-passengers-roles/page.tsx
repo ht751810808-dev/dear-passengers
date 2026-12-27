@@ -80,7 +80,7 @@ const articleSchema = {
     'A source-labeled comparison of Dear Passengers cockpit, cabin, cargo and emergency responsibilities.',
   mainEntityOfPage: PAGE_URL,
   datePublished: '2026-07-17',
-  dateModified: '2026-07-17',
+  dateModified: '2026-12-27',
   author: {
     '@type': 'Organization',
     name: 'DearPassengers.net Editorial Team',
@@ -145,7 +145,7 @@ export default function RolesPage() {
                 appear naturally suited to online co-op and why no role can yet be called the best solo choice.
               </p>
               <div className="hero-actions">
-                <a className="button" href={STEAM_URL} target="_blank" rel="noopener noreferrer">Check official roles ↗</a>
+                <a className="button" href={STEAM_URL} target="_blank" rel="noopener noreferrer">Check official roles</a>
                 <Link className="button button-ghost" href="/dear-passengers-player-count">Multiplayer status →</Link>
               </div>
               <div className="status-strip" aria-label="Dear Passengers roles summary">
@@ -168,11 +168,11 @@ export default function RolesPage() {
               <a href="#solo-coop">Solo vs co-op</a>
               <a href="#coordination">Crew coordination</a>
               <a href="#roles-faq">FAQ</a>
-              <a className="toc-cta" href={STEAM_URL} target="_blank" rel="noopener noreferrer">Steam page ↗</a>
+              <a className="toc-cta" href={STEAM_URL} target="_blank" rel="noopener noreferrer">Steam page</a>
             </aside>
 
             <div className="article-prose prose">
-              <EditorialNote note="Official material confirms broad cockpit and cabin duties, not a fixed class roster. Co-pilot, cargo specialist, cabin lead, and emergency responder are labeled as possible team assignments unless FLEXUS confirms them as selectable roles." />
+              <EditorialNote checked="December 27, 2026" note="Official material confirms broad cockpit and cabin duties, not a fixed class roster. Co-pilot, cargo specialist, cabin lead, and emergency responder are labeled as possible team assignments unless FLEXUS confirms them as selectable roles." />
 
               <section id="comparison">
                 <span className="kicker">AT-A-GLANCE COMPARISON</span>
@@ -303,7 +303,7 @@ export default function RolesPage() {
                 <p>
                   In online co-op, the pilot should be treated as a communication hub. Calling out rough weather before
                   a sharp correction gives cabin players time to secure themselves, passengers, and loose cargo. The
-                  exact voice and ping tools remain unconfirmed, so groups may need an external voice channel.
+                  range of proximity chat and the available ping tools remain unclear.
                 </p>
               </section>
 
@@ -391,7 +391,7 @@ export default function RolesPage() {
                   status</Link>. A public build or detailed developer walkthrough would be the first reliable way to
                   see how a single person moves between responsibilities. The{' '}
                   <Link href="/dear-passengers-player-count">Dear Passengers multiplayer guide</Link> tracks the
-                  confirmed modes, maximum-player question, matchmaking, local co-op, crossplay, and voice status.
+                  confirmed modes, current four-player limit, matchmaking, local co-op, crossplay, and voice status.
                 </p>
               </section>
 
@@ -419,7 +419,7 @@ export default function RolesPage() {
                 <p>
                   For the full gameplay loop, return to the{' '}
                   <Link href="/dear-passengers-gameplay">complete Dear Passengers gameplay guide</Link>. You can also watch the{' '}
-                  <a href={TRAILER_URL} target="_blank" rel="noopener noreferrer">official FLEXUS trailer ↗</a> and
+                  <a href={TRAILER_URL} target="_blank" rel="noopener noreferrer">official FLEXUS trailer</a> and
                   compare what is shown with the wording on Steam.
                 </p>
               </section>

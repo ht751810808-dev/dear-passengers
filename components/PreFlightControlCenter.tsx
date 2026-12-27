@@ -118,7 +118,7 @@ export default function PreFlightControlCenter({ latestOfficialUpdate, statusBoa
 
           <div className="preflight-latest">
             <div className="preflight-date">
-              <span>LATEST VERIFIED CHANGE</span>
+              <span>LATEST STORE CHECK</span>
               <time dateTime={latestOfficialUpdate.publishedAt}>
                 {latestOfficialUpdate.dateLabel}<br />{latestOfficialUpdate.yearLabel}
               </time>
@@ -142,7 +142,7 @@ export default function PreFlightControlCenter({ latestOfficialUpdate, statusBoa
                 rel="noopener noreferrer"
                 onClick={() => track('steam_cta_click', { placement: 'preflight_control_center' })}
               >
-                Official Steam listing <span aria-hidden="true">↗</span>
+                Official Steam listing <span aria-hidden="true">→</span>
               </a>
             </div>
           </div>

@@ -20,7 +20,7 @@ export default function OfficialTrailer() {
           maximum player count, local co-op, voice-chat system, controller support, or a precise release date.
         </p>
         <a href="https://www.youtube.com/watch?v=XRvd_HZesys" target="_blank" rel="noopener noreferrer">
-          Watch on the official FLEXUS channel ↗
+          Watch on the official FLEXUS channel
         </a>
         <Link href="/dear-passengers-trailer">
           Read the scene and feature breakdown →

@@ -270,7 +270,7 @@ export default function Header({ locale = 'en', languageHref }: { locale?: Local
             </div>
           </details>
           <a className="button button-small" href={STEAM_URL} target="_blank" rel="noopener noreferrer">
-            {isChinese ? 'Steam 愿望单' : isGerman ? 'Auf Steam vormerken' : isArabic ? 'أضفها إلى قائمة الأمنيات' : isTurkish ? 'Steam istek listesi' : isPortuguese ? 'Adicionar à lista de desejos' : isSpanish ? 'Añadir a deseados' : isMyanmar ? 'Steam ဆန္ဒစာရင်း' : isRussian ? 'В желаемое Steam' : isCzech ? 'Přidat na seznam přání' : isItalian ? 'Aggiungi ai desideri' : 'Wishlist on Steam'} <span aria-hidden="true">↗</span>
+            {isChinese ? 'Steam 愿望单' : isGerman ? 'Auf Steam vormerken' : isArabic ? 'أضفها إلى قائمة الأمنيات' : isTurkish ? 'Steam istek listesi' : isPortuguese ? 'Adicionar à lista de desejos' : isSpanish ? 'Añadir a deseados' : isMyanmar ? 'Steam ဆန္ဒစာရင်း' : isRussian ? 'В желаемое Steam' : isCzech ? 'Přidat na seznam přání' : isItalian ? 'Aggiungi ai desideri' : 'Wishlist on Steam'} <span aria-hidden="true">→</span>
           </a>
           <button
             className="menu-button"
@@ -305,7 +305,7 @@ export default function Header({ locale = 'en', languageHref }: { locale?: Local
             ))}
           </div>
           <a href={STEAM_URL} target="_blank" rel="noopener noreferrer">
-            {isChinese ? '打开 Steam 官方页面' : isGerman ? 'Offizielle Steam-Seite öffnen' : isArabic ? 'افتح صفحة Steam الرسمية' : isTurkish ? 'Resmî Steam sayfasını aç' : isPortuguese ? 'Abrir a página oficial na Steam' : isSpanish ? 'Abrir la página oficial de Steam' : isMyanmar ? 'Steam တရားဝင်စာမျက်နှာ ဖွင့်ရန်' : isRussian ? 'Открыть официальную страницу Steam' : isCzech ? 'Otevřít oficiální stránku Steam' : isItalian ? 'Apri la pagina Steam ufficiale' : 'Open the official Steam page'} ↗
+            {isChinese ? '打开 Steam 官方页面' : isGerman ? 'Offizielle Steam-Seite öffnen' : isArabic ? 'افتح صفحة Steam الرسمية' : isTurkish ? 'Resmî Steam sayfasını aç' : isPortuguese ? 'Abrir a página oficial na Steam' : isSpanish ? 'Abrir la página oficial de Steam' : isMyanmar ? 'Steam တရားဝင်စာမျက်နှာ ဖွင့်ရန်' : isRussian ? 'Открыть официальную страницу Steam' : isCzech ? 'Otevřít oficiální stránku Steam' : isItalian ? 'Apri la pagina Steam ufficiale' : 'Open the official Steam page'}
           </a>
         </nav>
       )}

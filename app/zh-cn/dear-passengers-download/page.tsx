@@ -60,7 +60,7 @@ const faqs: FaqItem[] = [
   {
     question: 'Dear Passengers 现在可以下载吗？',
     answer:
-      '不可以。FLEXUS 开发的 Dear Passengers 正式版尚未发售，官方 Steam 页面目前只有愿望单与关注入口，没有购买、安装、预载或正式版下载按钮。Steam 仍标注 2026 年发售。',
+      '不可以。FLEXUS 开发的 Dear Passengers 正式版尚未发售，官方 Steam 页面目前只有愿望单与关注入口，没有购买、安装、预载或正式版下载按钮。Steam 目前标注 2027 年第一季度发售。',
   },
   {
     question: 'Dear Passengers 在哪里下载才是正版？',
@@ -80,7 +80,7 @@ const faqs: FaqItem[] = [
   {
     question: 'Dear Passengers Demo 可以下载了吗？',
     answer:
-      '目前还不可以。FLEXUS 创始人确认团队在准备 Gamescom 展会版本，并计划之后提供公开 Demo，但没有公布公开日期、下载方式或开放时长。Steam 当前没有 Download Demo 或 Playtest 请求入口。',
+      '还不可以。FLEXUS 曾谈及 Gamescom 展会版本和公开 Demo 计划，10 月 2 日的答疑又提到封闭测试。请关注官方 Discord。Steam 目前没有公开 Demo 下载或测试申请入口。',
   },
   {
     question: 'Dear Passengers 是免费游戏吗？',
@@ -106,7 +106,7 @@ const articleSchema = {
   description: 'Dear Passengers 正版下载状态、Steam 入口、Demo、APK 与同名移动应用的中文核验指南。',
   mainEntityOfPage: PAGE_URL,
   datePublished: '2026-08-20',
-  dateModified: '2026-08-20',
+  dateModified: '2026-12-27',
   inLanguage: 'zh-CN',
   author: {
     '@type': 'Organization',
@@ -164,14 +164,14 @@ export default function ChineseDearPassengersDownloadPage() {
               <nav className="breadcrumbs" aria-label="面包屑导航">
                 <Link href="/zh-cn/">Dear Passengers 中文指南</Link><span>/</span><span>下载与安装</span>
               </nav>
-              <div className="eyebrow"><span>●</span> 正版入口检查 · 2026 年 8 月 20 日核验</div>
+              <div className="eyebrow"><span>●</span> 正版入口检查 · 2026 年 12 月 27 日核验</div>
               <h1>Dear Passengers<br />下载：<br /><em>Steam 正版、<br className="mobile-only-break" />Demo 与 APK<br className="mobile-only-break" />安全指南</em></h1>
               <p>
                 官方 <strong>Dear Passengers 下载</strong>目前还没有开放。这里直接说明正版 PC 游戏在哪里、
                 为什么现在不能安装、公开 Demo 到了哪一步，以及如何分辨同名 Android 应用、APK 和虚假下载页。
               </p>
               <div className="hero-actions">
-                <a className="button" href={STEAM_URL} target="_blank" rel="noopener noreferrer">打开正版 Steam 页面 ↗</a>
+                <a className="button" href={STEAM_URL} target="_blank" rel="noopener noreferrer">打开正版 Steam 页面</a>
                 <Link className="button button-ghost" href="/zh-cn/dear-passengers-release-date/">查看发售与试玩状态 →</Link>
               </div>
               <div className="status-strip" aria-label="Dear Passengers 下载状态">
@@ -195,13 +195,13 @@ export default function ChineseDearPassengersDownloadPage() {
               <a href="#warnings">安全检查</a>
               <a href="#keywords">搜索词说明</a>
               <a href="#download-faq">常见问题</a>
-              <a className="toc-cta" href={STEAM_URL} target="_blank" rel="noopener noreferrer">Steam 正版页 ↗</a>
+              <a className="toc-cta" href={STEAM_URL} target="_blank" rel="noopener noreferrer">Steam 正版页</a>
             </aside>
 
             <div className="article-prose prose">
               <EditorialNote
                 locale="zh-CN"
-                checked="2026 年 8 月 20 日"
+                checked="2026 年 12 月 27 日"
                 note="页面主图是原创编辑示意图，不是官方游戏截图或下载界面。正式版、平台、语言和配置以 Steam App 4534960 为准；同名移动应用只按各自商店显示的开发者身份进行区分。本站不托管、不运行，也不推荐第三方安装包。"
               />
 
@@ -210,20 +210,20 @@ export default function ChineseDearPassengersDownloadPage() {
                 <h2>Dear Passengers 现在可以下载吗？</h2>
                 <p className="snippet-answer">
                   不可以。FLEXUS 的 <strong>Dear Passengers 下载</strong>尚未正式开放。Steam 官方页面当前可以加入愿望单和关注，
-                  但没有购买、安装、预载、Download Demo 或 Steam Playtest 按钮。商店只公布 Windows PC 与 2026 年发售窗口。
+                  但没有购买、安装、预载、Download Demo 或 Steam Playtest 按钮。商店只公布 Windows PC 与 2027 年第一季度发售计划。
                 </p>
                 <p>
                   这个答案只针对 FLEXUS 开发和发行的合作航空游戏。搜索结果里出现“Dear Passengers”并不等于找到了同一产品。
                   正版身份要同时匹配游戏名称、FLEXUS、Steam App ID 4534960、Windows 平台与官方访问状态，而不是只看图标或页面标题。
                 </p>
                 <p>
-                  已确认的是：Steam 商店页面存在，Windows 版本计划在 2026 年推出，开发者也计划提供公开 Demo。
+                  已确认的是：Steam 商店页面存在，Windows 版本计划在 2027 年第一季度推出，开发者也计划提供公开 Demo。
                   合理推断是正式版可用后会通过 Steam 客户端安装。仍然未知的是准确日期、价格、预载、最终文件大小、Demo 日期和其他平台。
                 </p>
                 <div className="status-grid" aria-label="已确认和未公布的下载信息">
                   <div className="fact-callout">
                     <span>已确认</span><strong>Steam 是当前唯一正版入口</strong>
-                    <p>App ID 4534960 · 开发商/发行商 FLEXUS · Windows · 2026 年。</p>
+                    <p>App ID 4534960 · 开发商/发行商 FLEXUS · Windows · 2027 年第一季度。</p>
                   </div>
                   <div className="fact-callout unknown-callout">
                     <span>未公布</span><strong>安装开放日期与最终下载规格</strong>
@@ -236,7 +236,7 @@ export default function ChineseDearPassengersDownloadPage() {
                 <span className="kicker">正版路线</span>
                 <h2>Dear Passengers 下载入口在哪里？</h2>
                 <p>
-                  目前唯一应当收藏的入口是 <a href={STEAM_URL} target="_blank" rel="noopener noreferrer">Dear Passengers 官方 Steam 页面 ↗</a>。
+                  目前唯一应当收藏的入口是 <a href={STEAM_URL} target="_blank" rel="noopener noreferrer">Dear Passengers 官方 Steam 页面</a>。
                   页面显示 FLEXUS 同时担任开发商与发行商，应用编号是 4534960。官方站点的“Get the game”也会把玩家带到这一商店记录，
                   形成从开发者控制页面到 Steam 的身份链。
                 </p>
@@ -284,7 +284,7 @@ export default function ChineseDearPassengersDownloadPage() {
                   只能证明有页面使用这个名称，不能证明它是 Steam 游戏的移动移植。判断产品身份要比较开发者、包名、商店记录、平台和官方互链。
                 </p>
                 <p>
-                  例如 <a href={ROUGH_AIR_PLAY_URL} target="_blank" rel="noopener noreferrer">Google Play 上的 Dear Passengers: Rough Air ↗</a>
+                  例如 <a href={ROUGH_AIR_PLAY_URL} target="_blank" rel="noopener noreferrer">Google Play 上的 Dear Passengers: Rough Air</a>
                   显示开发商为 Kusya Games，而 Steam 上的 Dear Passengers 显示开发商和发行商都是 FLEXUS。
                   两者开发者身份不同，也没有找到 FLEXUS 第一方页面把这个移动应用称为官方端口，因此应当按不同产品理解。
                 </p>
@@ -303,8 +303,7 @@ export default function ChineseDearPassengersDownloadPage() {
                 <span className="kicker">公开试玩</span>
                 <h2>Dear Passengers Demo 下载开放了吗？</h2>
                 <p>
-                  公开 Demo 已经是开发者确认的计划，但还不是可下载产品。FLEXUS 创始人 Semen Kozyura 表示团队正在为 Gamescom 准备版本，
-                  之后会推出公开 Demo；这段话没有给出公开日期、时长、内容、参与人数、下载平台或进度继承方式。
+                  FLEXUS 创始人 Semen Kozyura 在 7 月的采访中谈到为 Gamescom 准备展会版本，以及随后推出公开 Demo 的计划。10 月 2 日，开发者又在答疑中提到封闭测试，建议关注官方 Discord。两项计划都没有公布可供所有玩家下载的版本。
                 </p>
                 <p>
                   展会现场版本、公开 Demo、Steam Playtest、Beta 和 Early Access 是不同访问形式。Steam 当前没有 Download Demo 按钮，
@@ -366,7 +365,7 @@ export default function ChineseDearPassengersDownloadPage() {
                 <span className="kicker">玩家常见问题</span>
                 <h2>Dear Passengers 下载 FAQ</h2>
                 <p>
-                  以下回答只针对 FLEXUS 的 Dear Passengers，并以 2026 年 8 月 20 日可核验的官方状态为准。
+                  以下回答只针对 FLEXUS 的 Dear Passengers，并以 2026 年 12 月 27 日可核验的官方状态为准。
                   新的安装、Demo、平台或价格必须先在 Steam 或 FLEXUS 第一方渠道出现。
                 </p>
                 <FAQ items={faqs} />
@@ -376,11 +375,11 @@ export default function ChineseDearPassengersDownloadPage() {
                 <span className="kicker">证据来源</span>
                 <h2>下载状态如何核验？</h2>
                 <ul>
-                  <li><a href={STEAM_URL} target="_blank" rel="noopener noreferrer">Steam 官方商店 ↗</a>：游戏身份、开发商、发行商、平台、发售窗口、语言、配置与当前按钮。</li>
-                  <li><a href={OFFICIAL_SITE_URL} target="_blank" rel="noopener noreferrer">Dear Passengers 官方站 ↗</a>：第一方产品介绍与通往正版商店的入口。</li>
-                  <li><a href={STEAM_NEWS_URL} target="_blank" rel="noopener noreferrer">Steam 官方新闻中心 ↗</a>：FLEXUS 发布的后续更新。</li>
-                  <li><a href={INTERVIEW_URL} target="_blank" rel="noopener noreferrer">开发者采访 ↗</a>：Gamescom 版本与之后公开 Demo 的计划。</li>
-                  <li><a href={ROUGH_AIR_PLAY_URL} target="_blank" rel="noopener noreferrer">Google Play 产品记录 ↗</a>：只用于核对同名应用显示的开发者身份。</li>
+                  <li><a href={STEAM_URL} target="_blank" rel="noopener noreferrer">Steam 官方商店</a>：游戏身份、开发商、发行商、平台、发售窗口、语言、配置与当前按钮。</li>
+                  <li><a href={OFFICIAL_SITE_URL} target="_blank" rel="noopener noreferrer">Dear Passengers 官方站</a>：第一方产品介绍与通往正版商店的入口。</li>
+                  <li><a href={STEAM_NEWS_URL} target="_blank" rel="noopener noreferrer">Steam 官方新闻中心</a>：FLEXUS 发布的后续更新。</li>
+                  <li><a href={INTERVIEW_URL} target="_blank" rel="noopener noreferrer">开发者采访</a>：Gamescom 版本与之后公开 Demo 的计划。</li>
+                  <li><a href={ROUGH_AIR_PLAY_URL} target="_blank" rel="noopener noreferrer">Google Play 产品记录</a>：只用于核对同名应用显示的开发者身份。</li>
                 </ul>
                 <p>
                   页面不使用下载站自行填写的版本号、文件大小、评分或“已验证”标签来确认 FLEXUS 产品。

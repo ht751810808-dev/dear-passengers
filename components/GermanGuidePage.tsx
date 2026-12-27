@@ -18,7 +18,7 @@ const labels: Record<string, string> = {
   'dear-passengers-ps5': 'PS5-Status und PlayStation Store',
   'dear-passengers-gameplay': 'Gameplay',
   'dear-passengers-spielerzahl': 'Spielerzahl und Koop',
-  'dear-passengers-release': 'Release 2026',
+  'dear-passengers-release': 'Release Q1 2027',
   'dear-passengers-demo': 'Demo-Status',
   'dear-passengers-download': 'Sicherer Download',
   'dear-passengers-systemanforderungen': 'Systemanforderungen',
@@ -39,11 +39,11 @@ const supplements: Record<string, string[]> = {
     'Dieser Hub wird nicht täglich umformuliert. Eine Aktualisierung erfolgt bei neuer Primärquelle, neuer deutscher Suchabsicht oder einer sachlichen Korrektur. So bleibt das Dear Passengers Spiel ausführlich dokumentiert, ohne künstliche News oder dünne Übersetzungsseiten zu erzeugen.'
   ],
   'dear-passengers-spielerzahl': [
-    'Deutsche Suchfragen verwenden neben „Spielerzahl“ besonders die Form „Wie viele Spieler können Dear Passengers spielen?“. Beide Formulierungen beschreiben dieselbe technische Absicht. Der Guide nutzt die natürliche Frage in Überschriften, hält den Hauptbegriff Dear Passengers Spielerzahl aber stabil, damit Antwort und Status klar auffindbar bleiben.',
-    'Sobald eine Zahl erscheint, muss zusätzlich geklärt werden, ob sie Minimum, Maximum oder empfohlene Gruppengröße meint. Eine Storeangabe wie „2–4“ wäre stärker als eine Demo mit begrenzten Stationen. Die Dear Passengers Spielerzahl wird deshalb nicht ohne Plattform, Modus und Quellenzeitpunkt veröffentlicht.'
+    'Derzeit können zwei bis vier Personen online gemeinsam spielen. Für ein Zweierteam bietet sich an, dass eine Person den Flug überwacht und die andere den Kabinendienst übernimmt.',
+    'Die vier Plätze sind die aktuelle Obergrenze. Für den Einzelspielermodus ist kein zweiter Mitspieler nötig. Wer sich an einem PC einen Bildschirm teilen möchte, sollte auf eine ausdrückliche Bestätigung für lokalen Koop warten.'
   ],
   'dear-passengers-demo': [
-    'Für deutsche Nutzer ist der Gamescom-Kontext ein eigener Informationswert. Die Teilnahme von FLEXUS ist inzwischen bestätigt; daraus folgt jedoch weder, dass ein Dear-Passengers-Build gezeigt wird oder wurde, noch dass Besucher ihn ausprobieren können. Die Dear Passengers Demo bleibt ohne Steam-Zugang und Termin ein früherer Plan, keine verfügbare Testversion.',
+    'FLEXUS war auf der Gamescom 2026 vertreten. Ob Besucher Dear Passengers vor Ort selbst spielen konnten, ist nicht bestätigt. Für die geplanten geschlossenen Tests verweist das Studio auf Discord.',
     'Nach einer Veröffentlichung wird außerdem geprüft, ob Fortschritt gespeichert wird, ob der Test zeitlich begrenzt ist und welche Region teilnehmen kann. Diese Angaben beeinflussen die Antwort stärker als die bloße Existenz eines Buttons. Die Dear Passengers Demo erhält deshalb einen vollständigen Status statt einer kurzen Downloadmeldung.'
   ],
   'dear-passengers-download': [
@@ -105,7 +105,7 @@ const supplementDetails: Record<string, string[]> = {
     'Die Startseite dient dabei als Wegweiser, nicht als Ersatz für jede Fachantwort. Sie nennt den belastbaren Status und führt anschließend zur passenden Vertiefung. Das reduziert Wiederholung, stärkt interne Orientierung und verhindert, dass mehrere deutsche URLs um dieselbe Suchfrage konkurrieren.'
   ],
   'dear-passengers-spielerzahl': [
-    'Eine spätere Demo kann eine begrenzte Testgruppe vorgeben, die nicht zwingend dem finalen Limit entspricht. Deshalb wird eine beobachtete Messe- oder Playtest-Zahl mit Build und Kontext gespeichert. Erst ein finales Storefeld oder eine eindeutige FLEXUS-Aussage beantwortet die Dear Passengers Spielerzahl ohne Einschränkung.'
+    'Die Angabe von vier Personen stammt aus der Fragerunde des Studios vom 2. Oktober. Für eine spätere Demo oder einen geschlossenen Test können eigene Gruppengrößen gelten.'
   ],
   'dear-passengers-demo': [
     'Auch nach einem Start kann eine Dear Passengers Demo zeitweise entfernt oder durch einen neuen Build ersetzt werden. Der Guide speichert deshalb nicht nur „verfügbar“, sondern Prüfdatum, Plattform und Zugangsweg. So führt ein alter Suchtreffer nicht dauerhaft zu einer abgelaufenen Aktion oder einer nicht mehr erreichbaren Testversion.'
@@ -181,8 +181,8 @@ function RichText({ text }: { text: string }) {
 export default function GermanGuidePage({
   guide,
   canonicalPath,
-  modifiedDate = '2026-07-24',
-  verifiedDate = '24.07.2026',
+  modifiedDate = '2026-12-27',
+  verifiedDate = '27.12.2026',
 }: {
   guide: GermanGuide;
   canonicalPath: string;
@@ -192,7 +192,7 @@ export default function GermanGuidePage({
   const pageUrl = `https://dearpassengers.net${canonicalPath}`;
   const isDemo = guide.slug === 'dear-passengers-demo';
   const isNewsOrDemo = guide.slug === 'dear-passengers-news' || guide.slug === 'dear-passengers-demo';
-  const resolvedModifiedDate = isDemo ? '2026-09-18' : guide.modifiedDate ?? modifiedDate;
+  const resolvedModifiedDate = guide.modifiedDate ?? modifiedDate;
   const resolvedVerifiedDate = guide.verifiedDate ?? verifiedDate;
   const articleSchema = {
     '@context': 'https://schema.org',
@@ -251,7 +251,7 @@ export default function GermanGuidePage({
               <h1>{guide.h1}<br /><em>{guide.h1Accent}</em></h1>
               <p><RichText text={guide.intro} /></p>
               <div className="article-meta">
-                <span>Geprüft: {resolvedVerifiedDate}</span><span>Primärquellen: Steam + FLEXUS</span><span>Sprache: Deutsch</span>
+                <span>Geprüft: {resolvedVerifiedDate}</span><span>Primärquellen: Steam + FLEXUS</span><span>PC-Release für das 1. Quartal 2027 geplant</span>
               </div>
             </div>
           </header>
@@ -261,7 +261,7 @@ export default function GermanGuidePage({
               <p>IN DIESEM GUIDE</p>
               {guide.sections.map((section) => <a href={`#${section.id}`} key={section.id}>{section.heading}</a>)}
               <a href="#faq">FAQ</a>
-              <a className="toc-cta" href={STEAM_URL} target="_blank" rel="noopener noreferrer">Auf Steam vormerken ↗</a>
+              <a className="toc-cta" href={STEAM_URL} target="_blank" rel="noopener noreferrer">Auf Steam vormerken</a>
             </aside>
 
             <div className="article-prose prose">
@@ -320,14 +320,14 @@ export default function GermanGuidePage({
                 <span className="kicker">PRIMÄRQUELLEN</span>
                 <h2>Offizielle Angaben selbst prüfen</h2>
                 <p>
-                  Die <a href={STEAM_URL} target="_blank" rel="noopener noreferrer">deutsche Steam-Seite ↗</a> ist die
+                  Die <a href={STEAM_URL} target="_blank" rel="noopener noreferrer">deutsche Steam-Seite</a> ist die
                   Ausgangsquelle für Plattform, Modi, Sprachen, Anforderungen und den beschriebenen Spielablauf. Das
-                  <a href={DOU_RELEASE_INTERVIEW} target="_blank" rel="noopener noreferrer"> direkte FLEXUS-Interview ↗</a>
-                  liefert Kontext zu Entwicklung, Demo und Release-Ziel. Medienberichte helfen bei deutscher Terminologie,
+                  <a href={DOU_RELEASE_INTERVIEW} target="_blank" rel="noopener noreferrer"> direkte FLEXUS-Interview</a>
+                  liefert Kontext zu Entwicklung und Demo. Die <a href={STEAM_NEWS_URL} target="_blank" rel="noopener noreferrer">Fragerunde vom 2. Oktober</a> erläutert Koop und geplante Tests. Medienberichte helfen bei deutscher Terminologie,
                   ersetzen aber keine Produktbestätigung.
                 </p>
                 {isNewsOrDemo && <p>
-                  Für den aktuellen Status werden zusätzlich der <a href={STEAM_NEWS_URL} target="_blank" rel="noopener noreferrer">offizielle Steam-Newsfeed ↗</a> und die <a href={GAMESCOM_PARTICIPATION_URL} target="_blank" rel="noopener noreferrer">Games-From-Ukraine-Teilnehmerinformation ↗</a> geprüft. Die Messequelle bestätigt die Teilnahme von FLEXUS, aber keine öffentliche Vorführung eines Dear-Passengers-Builds.
+                  Für den aktuellen Status werden zusätzlich der <a href={STEAM_NEWS_URL} target="_blank" rel="noopener noreferrer">offizielle Steam-Newsfeed</a> und die <a href={GAMESCOM_PARTICIPATION_URL} target="_blank" rel="noopener noreferrer">Games-From-Ukraine-Teilnehmerinformation</a> geprüft. Die Messequelle bestätigt die Teilnahme von FLEXUS, aber keine öffentliche Vorführung eines Dear-Passengers-Builds.
                 </p>}
               </section>
 

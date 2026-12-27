@@ -43,22 +43,22 @@ const faqs: FaqItem[] = [
   {
     question: 'What Dear Passengers features are officially confirmed?',
     answer:
-      'Steam confirms Dear Passengers for a 2026 Windows release with single-player, online co-op, cockpit and cabin duties, physics-based passengers and cargo, dynamic weather, turbulence, air pockets, risky passengers, and high-paying cargo. Six interface languages and minimum PC requirements are also published.',
+      'Steam confirms Dear Passengers for a Q1 2027 Windows release with single-player, online co-op, cockpit and cabin duties, physics-based passengers and cargo, dynamic weather, turbulence, air pockets, risky passengers, and high-paying cargo. Six interface languages and minimum PC requirements are also published.',
   },
   {
     question: 'How many players can play Dear Passengers?',
     answer:
-      'A maximum Dear Passengers player count has not been announced. Steam confirms multiplayer, co-op, and online co-op, while the trailer shows multiple crew members. Neither source currently provides an official lobby limit.',
+      'FLEXUS confirmed a current maximum of four players on October 2. You can fly with two players, invite friends or share a lobby code. Support for larger groups is undecided.',
   },
   {
     question: 'Does Dear Passengers have proximity voice chat?',
     answer:
-      'Dear Passengers proximity voice chat is not confirmed. Steam may display general chat or online-interaction notices, but those fields do not define an in-game spatial voice system, range, channels, moderation, or push-to-talk support.',
+      'FLEXUS mentions proximity chat in the October 2 Q&A. Its range, push-to-talk options and moderation settings remain open questions.',
   },
   {
     question: 'Will Dear Passengers support controllers or Steam Deck?',
     answer:
-      'Dear Passengers controller support has not been listed, and Dear Passengers does not yet have a published Valve Steam Deck compatibility result. Minimum Windows specifications cannot predict input support or Proton compatibility.',
+      'Controller support is planned. FLEXUS confirms key remapping and has no current plans for full HOTAS support. Valve has not published a Steam Deck compatibility rating.',
   },
   {
     question: 'Is Dear Passengers coming to PS5, Xbox, or Nintendo Switch?',
@@ -85,7 +85,7 @@ const articleSchema = {
     'A comprehensive status board for official Dear Passengers features, announced plans, trailer observations, and unconfirmed claims.',
   mainEntityOfPage: PAGE_URL,
   datePublished: '2026-07-18',
-  dateModified: '2026-09-12',
+  dateModified: '2026-12-27',
   author: {
     '@type': 'Organization',
     name: 'DearPassengers.net Editorial Team',
@@ -131,8 +131,8 @@ export default function DearPassengersConfirmedFeaturesPage() {
         <article>
           <header className="article-hero facts-hero">
             <Image
-              src="/images/release-date.webp"
-              alt="Dear Passengers confirmed features status board and aircraft"
+              src="/images/hero-bg.webp"
+              alt="An airliner in flight with the Dear Passengers crew and luggage tumbling from the cabin"
               fill
               sizes="100vw"
               priority
@@ -151,14 +151,14 @@ export default function DearPassengersConfirmedFeaturesPage() {
                 requirements, Demo access, and release information without turning repetition into evidence.
               </p>
               <div className="hero-actions">
-                <a className="button" href={STEAM_URL} target="_blank" rel="noopener noreferrer">Open official Steam page ↗</a>
+                <a className="button" href={STEAM_URL} target="_blank" rel="noopener noreferrer">Open official Steam page</a>
                 <Link className="button button-ghost" href="/dear-passengers-trailer">Compare the trailer →</Link>
               </div>
               <div className="status-strip" aria-label="Dear Passengers confirmed features summary">
                 <div><small>PLATFORM</small><strong>WINDOWS · STEAM</strong></div>
                 <div><small>PLAY MODES</small><strong>SOLO · ONLINE CO-OP</strong></div>
                 <div><small>PUBLIC DEMO</small><strong>PLANNED · NOT LIVE</strong></div>
-                <div><small>PLAYER LIMIT</small><strong>NOT ANNOUNCED</strong></div>
+                <div><small>CURRENT LIMIT</small><strong>4 PLAYERS</strong></div>
               </div>
             </div>
           </header>
@@ -174,12 +174,12 @@ export default function DearPassengersConfirmedFeaturesPage() {
               <a href="#release-access">Release & Demo</a>
               <a href="#languages-specs">Languages & specs</a>
               <a href="#fact-faq">FAQ</a>
-              <a className="toc-cta" href={STEAM_URL} target="_blank" rel="noopener noreferrer">Verify on Steam ↗</a>
+              <a className="toc-cta" href={STEAM_URL} target="_blank" rel="noopener noreferrer">Verify on Steam</a>
             </aside>
 
             <div className="article-prose prose">
               <EditorialNote
-                checked="September 12, 2026"
+                checked="December 27, 2026"
                 note="Confirmed means a current first-party store field or direct FLEXUS statement. Planned means a named developer intention without public access. Observed means visible in official footage but not fully specified. Unannounced means no reliable first-party answer."
               />
 
@@ -187,11 +187,11 @@ export default function DearPassengersConfirmedFeaturesPage() {
                 <span className="kicker">COMPLETE STATUS BOARD</span>
                 <h2>Which Dear Passengers Features Are Confirmed?</h2>
                 <p className="snippet-answer">
-                  Official <strong>Dear Passengers features</strong> include a 2026 Windows PC release through Steam,
+                  Official <strong>Dear Passengers features</strong> include a Q1 2027 Windows PC release through Steam,
                   single-player, online co-op, piloting or working in the cabin, physics-based passengers and cargo,
                   dynamic weather, turbulence, air pockets, difficult passengers, and higher-paying risky cargo. The
-                  exact date, price, maximum player count, consoles, controllers, Steam Deck, crossplay, local co-op,
-                  VR, and proximity voice chat remain unannounced.
+                  exact date, price, console ports, Steam Deck status, crossplay, local co-op and VR remain open.
+                  FLEXUS describes a current limit of four players and plans controller support.
                 </p>
                 <div className="role-table-wrap">
                   <table className="role-comparison-table">
@@ -207,7 +207,7 @@ export default function DearPassengersConfirmedFeaturesPage() {
                     <tbody>
                       <tr>
                         <th scope="row">Dear Passengers release window</th>
-                        <td>Planned for 2026; no exact date.</td>
+                        <td>Planned for Q1 2027; no exact date.</td>
                         <td><span className="role-status role-confirmed">Confirmed</span></td>
                         <td>Steam store page</td>
                       </tr>
@@ -231,9 +231,9 @@ export default function DearPassengersConfirmedFeaturesPage() {
                       </tr>
                       <tr>
                         <th scope="row">Dear Passengers maximum players</th>
-                        <td>No official lobby-size number.</td>
-                        <td><span className="role-status role-unknown">Unannounced</span></td>
-                        <td>Requires FLEXUS or Steam update</td>
+                        <td>Up to four players at present.</td>
+                        <td><span className="role-status role-confirmed">Confirmed</span></td>
+                        <td>FLEXUS Q&amp;A, October 2</td>
                       </tr>
                       <tr>
                         <th scope="row">Pilot and cabin work</th>
@@ -267,9 +267,9 @@ export default function DearPassengersConfirmedFeaturesPage() {
                       </tr>
                       <tr>
                         <th scope="row">Dear Passengers controllers / Steam Deck</th>
-                        <td>No controller field or Valve compatibility result.</td>
-                        <td><span className="role-status role-unknown">Unannounced</span></td>
-                        <td>Requires input and compatibility fields</td>
+                        <td>Controller support planned. Steam Deck rating pending.</td>
+                        <td><span className="role-status role-unknown">Planned / open</span></td>
+                        <td>FLEXUS Q&amp;A and Steam</td>
                       </tr>
                       <tr>
                         <th scope="row">PS5 / Xbox / Switch</th>
@@ -279,9 +279,9 @@ export default function DearPassengersConfirmedFeaturesPage() {
                       </tr>
                       <tr>
                         <th scope="row">Dear Passengers voice chat / crossplay</th>
-                        <td>No specific system or supported network matrix.</td>
-                        <td><span className="role-status role-unknown">Unannounced</span></td>
-                        <td>Requires feature documentation</td>
+                        <td>Proximity chat mentioned. Crossplay unconfirmed.</td>
+                        <td><span className="role-status role-unknown">Details pending</span></td>
+                        <td>FLEXUS Q&amp;A, October 2</td>
                       </tr>
                       <tr>
                         <th scope="row">Interface languages</th>
@@ -306,7 +306,7 @@ export default function DearPassengersConfirmedFeaturesPage() {
                 </ol>
                 <p>
                   Community discussions identify Dear Passengers questions but cannot verify implementation. That is why
-                  the <a href={COMMUNITY_URL} target="_blank" rel="noopener noreferrer">Steam Community Hub ↗</a> is
+                  the <a href={COMMUNITY_URL} target="_blank" rel="noopener noreferrer">Steam Community Hub</a> is
                   treated as a question source rather than a product specification.
                 </p>
               </section>
@@ -344,15 +344,14 @@ export default function DearPassengersConfirmedFeaturesPage() {
                 <h2>Dear Passengers Multiplayer, Solo and Voice Features</h2>
                 <p>
                   Steam confirms single-player, multiplayer, co-op, and online co-op. The store description is written
-                  around friends operating the airline together. That confirms the broad mode but not the maximum Dear
-                  Passengers player count, minimum group size, public matchmaking, private lobbies, invitations,
-                  join-in-progress, host migration, dedicated servers, region selection, or server browsing.
+                  around friends operating the airline together. In its{' '}
+                  <a href="https://store.steampowered.com/news/app/4534960/">October 2 Q&amp;A</a>, FLEXUS
+                  confirmed a maximum of four players for now. Two players can fly together. Friends can use
+                  invites or lobby codes. Public matchmaking is under consideration.
                 </p>
                 <p>
-                  Voice chat is a common source of confusion. A general store notice about chat or online interaction
-                  does not confirm proximity voice chat. It does not reveal distance falloff, radio channels, text chat,
-                  push-to-talk, mute tools, moderation, or accessibility options. The safe answer is that Dear Passengers
-                  communication tools are unannounced; players may eventually use external voice services if necessary.
+                  FLEXUS mentions proximity chat. The studio has yet to explain the range, whether players can
+                  switch to a radio channel or how push-to-talk and mute controls will work.
                 </p>
                 <p>
                   Local co-op, split screen, Remote Play Together, and crossplay are unannounced. The{' '}
@@ -371,9 +370,9 @@ export default function DearPassengersConfirmedFeaturesPage() {
                   been announced.
                 </p>
                 <p>
-                  The Steam page does not display a Dear Passengers controller-support classification. Full or partial
-                  controller support, remapping, vibration, flight-stick support, and accessibility inputs are
-                  unannounced.
+                  FLEXUS plans controller support and confirms key remapping for non-QWERTY layouts.
+                  There are no current plans for full HOTAS support. The Steam page has yet to specify full
+                  or partial gamepad support.
                 </p>
                 <p>
                   The <Link href="/dear-passengers-platforms">Dear Passengers platforms guide</Link> keeps the full PC,
@@ -389,7 +388,7 @@ export default function DearPassengersConfirmedFeaturesPage() {
                 <span className="kicker">AVAILABILITY CHECK</span>
                 <h2>Dear Passengers Release, Price and Demo Status</h2>
                 <p>
-                  Dear Passengers has a confirmed 2026 release window but no exact month or day. Steam allows
+                  Dear Passengers has a planned Q1 2027 release window but no exact month or day. Steam allows
                   wishlisting and does not yet show a purchase price, preorder, launch discount, preload, edition list,
                   or Early Access label. An exact countdown or regional price published without an updated first-party
                   source is speculation.
@@ -458,7 +457,7 @@ export default function DearPassengersConfirmedFeaturesPage() {
                   <Link className="button button-ghost" href="/dear-passengers-news">Verified news →</Link>
                   <Link className="button button-ghost" href="/dear-passengers-platforms">Platform status →</Link>
                   <Link className="button button-ghost" href="/dear-passengers-developer-flexus">Developer profile →</Link>
-                  <a className="button button-ghost" href={STEAM_URL} target="_blank" rel="noopener noreferrer">Official Steam ↗</a>
+                  <a className="button button-ghost" href={STEAM_URL} target="_blank" rel="noopener noreferrer">Official Steam</a>
                 </div>
               </section>
             </div>

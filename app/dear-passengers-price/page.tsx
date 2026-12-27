@@ -30,7 +30,7 @@ const faqs = [
 const articleSchema = {
   '@context': 'https://schema.org', '@type': 'Article', headline: 'Dear Passengers Price: Steam Cost and Free Status',
   description: 'An evidence-led guide to the unannounced numeric price, free-to-play tag, regional fields, editions and discounts.',
-  mainEntityOfPage: PAGE_URL, datePublished: '2026-08-27', dateModified: '2026-08-27',
+  mainEntityOfPage: PAGE_URL, datePublished: '2026-08-27', dateModified: '2026-12-27',
   author: { '@type': 'Organization', name: 'DearPassengers.net Editorial Team', url: 'https://dearpassengers.net/about/' },
   publisher: { '@type': 'Organization', name: 'DearPassengers.net', url: 'https://dearpassengers.net/', logo: { '@type': 'ImageObject', url: 'https://dearpassengers.net/images/logo.png' } },
   image: 'https://dearpassengers.net/images/og-image.png', citation: [STEAM_URL, COMMUNITY_URL, OFFICIAL_SITE_URL, INSIDER_URL],
@@ -50,8 +50,8 @@ export default function DearPassengersPricePage() {
     <PriceGuidePage
       locale="en" languageHref="/dear-passengers-price/" eyebrow="PRICE DESK · OFFICIAL FIELDS"
       h1="Dear Passengers Price: Steam Cost & Free Status"
-      intro={<><strong>The Dear Passengers price has not been published as a number.</strong> Steam shows a 2026 Windows game and wishlist access, but no buy panel, currency, edition or preorder. FLEXUS has given only a broad market-position answer. This Dear Passengers price guide separates that confirmed direction from estimates, a user-defined Free to Play tag and every still-unknown launch field.</>}
-      checked="August 27, 2026" note="The Dear Passengers price changes only when a publisher-controlled store field or attributable FLEXUS statement changes. Community tags and comparisons stay labelled separately."
+      intro={<><strong>The Dear Passengers price has not been published as a number.</strong> Steam shows a Q1 2027 Windows game and wishlist access, but no buy panel, currency, edition or preorder. FLEXUS has given only a broad market-position answer. This Dear Passengers price guide separates that confirmed direction from estimates, a user-defined Free to Play tag and every still-unknown launch field.</>}
+      checked="December 27, 2026" note="The Dear Passengers price changes only when a publisher-controlled store field or attributable FLEXUS statement changes. Community tags and comparisons stay labelled separately."
       breadcrumbHome="Dear Passengers Game" breadcrumbParent="Release Date" parentHref="/dear-passengers-release-date/" pageLabel="Price"
       meta={['Published August 27, 2026', 'Numeric price: unknown', 'Store: wishlist only']}
       tocLabel="PRICE CHECK" statusHeading="Dear Passengers Price Status Board" statusHeaders={['Price field', 'Current status', 'Evidence']}
@@ -63,7 +63,7 @@ export default function DearPassengersPricePage() {
         { label: 'Preorder and editions', status: 'Not announced', evidence: 'Wishlist action only' },
         { label: 'Launch discount', status: 'Not announced', evidence: 'Event badge is insufficient' },
       ]}
-      confirmedLabel="CONFIRMED" confirmedTitle="A broad pricing direction" confirmed={['The Dear Passengers price direction refers to similar games in the genre', 'The Dear Passengers price listing is Steam App 4534960', 'The Dear Passengers price awaits the planned 2026 release', 'The Dear Passengers price page currently offers wishlisting only']}
+      confirmedLabel="CONFIRMED" confirmedTitle="A broad pricing direction" confirmed={['The Dear Passengers price direction refers to similar games in the genre', 'The Dear Passengers price listing is Steam App 4534960', 'The Dear Passengers price awaits the planned Q1 2027 release', 'The Dear Passengers price page currently offers wishlisting only']}
       unknownLabel="UNKNOWN" unknownTitle="No amount or package" unknown={['Dollar, euro and regional Dear Passengers price', 'Dear Passengers price: paid versus free model', 'Dear Passengers price: standard, deluxe or supporter editions', 'Preorder, launch discount and refund terms']}
       sections={[
         { id: 'answer', kicker: 'DIRECT ANSWER', heading: 'How Much Will Dear Passengers Cost?', paragraphs: [
@@ -87,8 +87,8 @@ export default function DearPassengersPricePage() {
           <>Subscription claims are also outside the current evidence. PC Game Pass, PlayStation Plus and other console services are unannounced because Windows Steam is the only confirmed product. A subscription placement would not itself reveal the standalone Dear Passengers price on Steam, so each access route must be documented independently.</>,
         ]},
         { id: 'verify', kicker: 'VERIFICATION ROUTE', heading: 'How to Verify the Real Dear Passengers Price', paragraphs: [
-          <>Start with the <a href={STEAM_URL} target="_blank" rel="noopener noreferrer">official Steam App 4534960 ↗</a>. Confirm that developer and publisher are FLEXUS, then inspect the publisher-controlled area below the feature panel. Today it says the title is not yet available and offers wishlisting. A real Dear Passengers price update should add an amount, license or purchase action on that same identity.</>,
-          <>Next, compare any claim with the <a href={COMMUNITY_URL} target="_blank" rel="noopener noreferrer">price discussion on the official Community hub ↗</a> and a dated FLEXUS channel. The moderator response confirms only the intended market position. It does not validate a copied number. The official product site links back to Steam but currently adds no Dear Passengers price field.</>,
+          <>Start with the <a href={STEAM_URL} target="_blank" rel="noopener noreferrer">official Steam App 4534960</a>. Confirm that developer and publisher are FLEXUS, then inspect the publisher-controlled area below the feature panel. Today it says the title is not yet available and offers wishlisting. A real Dear Passengers price update should add an amount, license or purchase action on that same identity.</>,
+          <>Next, compare any claim with the <a href={COMMUNITY_URL} target="_blank" rel="noopener noreferrer">price discussion on the official Community hub</a> and a dated FLEXUS channel. The moderator response confirms only the intended market position. It does not validate a copied number. The official product site links back to Steam but currently adds no Dear Passengers price field.</>,
           <>Reject pages that offer a key, preorder, crack, APK, torrent or deposit before the official package exists. A copied logo and plausible amount do not create a legitimate Dear Passengers price. Use the <Link href="/dear-passengers-download/">download safety guide</Link> for installer claims and the <Link href="/dear-passengers-steam/">Steam identity guide</Link> for the correct store record.</>,
         ]},
         { id: 'labels', kicker: 'FACT BOUNDARIES', heading: 'Confirmed, Inferred and Unknown Price Claims', paragraphs: [
@@ -99,12 +99,12 @@ export default function DearPassengersPricePage() {
       ]}
       faqsHeading="Dear Passengers Price FAQ" faqs={faqs}
       sourcesHeading="Sources for the Dear Passengers Price Check"
-      sourcesIntro={<>The price record uses the <a href={STEAM_URL} target="_blank" rel="noopener noreferrer">official Steam listing ↗</a>, the <a href={COMMUNITY_URL} target="_blank" rel="noopener noreferrer">official Community discussion ↗</a>, the <a href={OFFICIAL_SITE_URL} target="_blank" rel="noopener noreferrer">FLEXUS product site ↗</a> and <a href={INSIDER_URL} target="_blank" rel="noopener noreferrer">Insider Gaming&apos;s attributed comparison ↗</a>. The first three establish identity and current store status; the media estimate is labelled inference, not the Dear Passengers price itself. Last checked August 27, 2026.</>}
+      sourcesIntro={<>The price record uses the <a href={STEAM_URL} target="_blank" rel="noopener noreferrer">official Steam listing</a>, the <a href={COMMUNITY_URL} target="_blank" rel="noopener noreferrer">official Community discussion</a>, the <a href={OFFICIAL_SITE_URL} target="_blank" rel="noopener noreferrer">FLEXUS product site</a> and <a href={INSIDER_URL} target="_blank" rel="noopener noreferrer">Insider Gaming&apos;s attributed comparison</a>. The first three establish identity and current store status; the media estimate is labelled inference, not the Dear Passengers price itself. Last checked December 27, 2026.</>}
       relatedHeading="Next Dear Passengers Checks" related={[
         { href: '/dear-passengers-release-date/', label: 'Release date parent' }, { href: '/dear-passengers-steam/', label: 'Official Steam identity' }, { href: '/dear-passengers-download/', label: 'Download safety' },
         { href: '/it/prezzo-di-dear-passengers/', label: 'Guida italiana', hrefLang: 'it' },
       ]}
-      steamLabel="Check official Steam" parentLabel="Return to release date" heroAlt="Airliner and editorial fare board for the Dear Passengers price guide"
+      steamLabel="Check official Steam" parentLabel="Return to release date" heroAlt="An airliner in flight with the Dear Passengers crew and luggage tumbling from the cabin"
     />
   </>;
 }

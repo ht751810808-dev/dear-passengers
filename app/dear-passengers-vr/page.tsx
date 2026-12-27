@@ -75,7 +75,7 @@ const faqs: FaqItem[] = [
   {
     question: 'Is there a Dear Passengers VR release date?',
     answer:
-      'FLEXUS has not announced a Dear Passengers VR release date. Steam gives the flat-screen Windows game a broad 2026 window. Dates attached to the separate Fun Land Games Quest record do not apply to Steam app 4534960.',
+      'FLEXUS has not announced a Dear Passengers VR release date. Steam gives the flat-screen Windows game a Q1 2027 window. Dates attached to the separate Fun Land Games Quest record do not apply to Steam app 4534960.',
   },
   {
     question: 'How can I verify a future Dear Passengers VR announcement?',
@@ -91,7 +91,7 @@ const articleSchema = {
   description: 'A source-led VR status and same-name Quest listing identity check for the Dear Passengers game by FLEXUS.',
   mainEntityOfPage: PAGE_URL,
   datePublished: '2026-08-21',
-  dateModified: '2026-08-21',
+  dateModified: '2026-12-27',
   inLanguage: 'en',
   author: { '@type': 'Organization', name: 'DearPassengers.net Editorial Team', url: 'https://dearpassengers.net/about/' },
   publisher: {
@@ -160,7 +160,7 @@ export default function DearPassengersVrPage() {
                     products separate and shows exactly what would count as an official VR announcement.
                   </p>
                   <div className="hero-actions">
-                    <a className="button" href={STEAM_URL} target="_blank" rel="noopener noreferrer">Verify the FLEXUS Steam game ↗</a>
+                    <a className="button" href={STEAM_URL} target="_blank" rel="noopener noreferrer">Verify the FLEXUS Steam game</a>
                     <Link className="button button-ghost" href="/dear-passengers-platforms/">All platform status →</Link>
                   </div>
                   <div className="article-meta">
@@ -187,12 +187,12 @@ export default function DearPassengersVrPage() {
               <a href="#hardware">Headsets and controls</a>
               <a href="#confirmation">Confirmation standard</a>
               <a href="#vr-faq">FAQ</a>
-              <a className="toc-cta" href={STEAM_URL} target="_blank" rel="noopener noreferrer">Check Steam ↗</a>
+              <a className="toc-cta" href={STEAM_URL} target="_blank" rel="noopener noreferrer">Check Steam</a>
             </aside>
 
             <div className="article-prose prose">
               <EditorialNote
-                checked="August 21, 2026"
+                checked="December 27, 2026"
                 note="This page distinguishes the FLEXUS Windows game from a same-name Quest record. It does not accuse either publisher of affiliation, copying or misconduct."
               />
 
@@ -227,16 +227,16 @@ export default function DearPassengersVrPage() {
                 <h2>What Steam Confirms About Dear Passengers VR</h2>
                 <p>
                   The official source for Dear Passengers VR verification is the <a href={STEAM_URL} target="_blank" rel="noopener noreferrer">Dear
-                  Passengers Steam page ↗</a>. It identifies FLEXUS in both the developer and publisher fields, gives a
-                  broad 2026 release window, lists Windows 10 minimum requirements and offers a wishlist action. Its
+                  Passengers Steam page</a>. It identifies FLEXUS in both the developer and publisher fields, gives a
+                  Q1 2027 release window, lists Windows 10 minimum requirements and offers a wishlist action. Its
                   feature panel confirms single-player and online co-op. That panel does not contain a Dear Passengers
                   VR feature, a headset requirement or a VR-only label.
                 </p>
                 <p>
-                  For Dear Passengers VR verification, the <a href={OFFICIAL_SITE_URL} target="_blank" rel="noopener noreferrer">official Dear Passengers website ↗</a>
+                  For Dear Passengers VR verification, the <a href={OFFICIAL_SITE_URL} target="_blank" rel="noopener noreferrer">official Dear Passengers website</a>
                   sends its “Get the game” action to that same Steam listing. It does not send players to Meta Quest or
                   describe Dear Passengers VR hardware. The two first-party paths therefore converge on one Windows
-                  product identity: FLEXUS, Steam app 4534960 and a still-unreleased 2026 game.
+                  product identity: FLEXUS, Steam app 4534960 and a still-unreleased Q1 2027 game.
                 </p>
                 <p>
                   Steam user tags are not enough to change the Dear Passengers VR answer. Tags can be added by the
@@ -249,7 +249,7 @@ export default function DearPassengersVrPage() {
                   <div role="row"><strong role="cell">Dear Passengers VR mode</strong><span className="status-open" role="cell">Not announced</span><span role="cell">No SteamVR feature or FLEXUS statement</span></div>
                   <div role="row"><strong role="cell">Dear Passengers VR headsets</strong><span className="status-open" role="cell">Unknown</span><span role="cell">No supported-HMD list</span></div>
                   <div role="row"><strong role="cell">Dear Passengers VR controls</strong><span className="status-open" role="cell">Unknown</span><span role="cell">No motion-control specification</span></div>
-                  <div role="row"><strong role="cell">FLEXUS PC version</strong><span className="status-confirmed" role="cell">Windows · 2026</span><span role="cell">Steam app 4534960</span></div>
+                  <div role="row"><strong role="cell">FLEXUS PC version</strong><span className="status-confirmed" role="cell">Windows · Q1 2027</span><span role="cell">Steam app 4534960</span></div>
                 </div>
               </section>
 
@@ -265,7 +265,7 @@ export default function DearPassengersVrPage() {
                   announcements by FLEXUS.
                 </p>
                 <p>
-                  The archive&apos;s <a href={META_URL} target="_blank" rel="noopener noreferrer">Meta product URL ↗</a> currently
+                  The archive&apos;s <a href={META_URL} target="_blank" rel="noopener noreferrer">Meta product URL</a> currently
                   returns “This page isn&apos;t available.” An unavailable store page cannot verify a current purchase,
                   preorder, supported region or release. More importantly, neither the Meta URL nor the Dear Passengers
                   VR archive identifies FLEXUS or Steam app 4534960. Matching words in a title are weaker identity
@@ -357,11 +357,11 @@ export default function DearPassengersVrPage() {
                 <span className="kicker">SOURCE LEDGER</span>
                 <h2>Verify the Dear Passengers VR Status</h2>
                 <p>
-                  The <a href={STEAM_URL} target="_blank" rel="noopener noreferrer">official Steam record ↗</a> and
-                  <a href={OFFICIAL_SITE_URL} target="_blank" rel="noopener noreferrer"> official product website ↗</a>
+                  The <a href={STEAM_URL} target="_blank" rel="noopener noreferrer">official Steam record</a> and
+                  <a href={OFFICIAL_SITE_URL} target="_blank" rel="noopener noreferrer"> official product website</a>
                   confirm the FLEXUS Windows identity. The <a href={QUEST_ARCHIVE_URL} target="_blank" rel="noopener noreferrer">Dear
-                  Passengers VR Quest archive ↗</a> records Fun Land Games and Meta ID 1251691901365016; the linked
-                  <a href={META_URL} target="_blank" rel="noopener noreferrer"> Meta page ↗</a> is unavailable. No
+                  Passengers VR Quest archive</a> records Fun Land Games and Meta ID 1251691901365016; the linked
+                  <a href={META_URL} target="_blank" rel="noopener noreferrer"> Meta page</a> is unavailable. No
                   reviewed Dear Passengers VR source links that Quest record to FLEXUS.
                 </p>
                 <p>

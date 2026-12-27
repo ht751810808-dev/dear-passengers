@@ -33,7 +33,7 @@ function RichText({ text }: { text: string }) {
 export default function RussianGuidePage({ guide, canonicalPath }: { guide: RussianGuide; canonicalPath: string }) {
   const pageUrl = `https://dearpassengers.net${canonicalPath}`;
   const isDemo = guide.slug === 'dear-passengers-demo';
-  const modifiedDate = isDemo ? '2026-09-18' : guide.modifiedDate ?? '2026-08-05';
+  const modifiedDate = guide.modifiedDate ?? '2026-08-05';
   const verifiedDate = guide.verifiedDate ?? '05.08.2026';
   const articleSchema = {
     '@context': 'https://schema.org', '@type': guide.slug ? 'Article' : 'WebPage',
@@ -71,7 +71,7 @@ export default function RussianGuidePage({ guide, canonicalPath }: { guide: Russ
             <div className="eyebrow"><span>●</span> {guide.eyebrow}</div>
             <h1><RichText text={guide.h1} /></h1>
             <p><RichText text={guide.intro} /></p>
-            <div className="article-meta"><span>Проверено {verifiedDate}</span><span>Первоисточники: Steam и FLEXUS</span><span>Язык раздела: русский</span></div>
+            <div className="article-meta"><span>Проверено {verifiedDate}</span><span>Первоисточники: Steam и FLEXUS</span><span>Выход на ПК запланирован на I квартал 2027 года</span></div>
           </div>
         </header>
         <div className="container article-layout">
@@ -79,7 +79,7 @@ export default function RussianGuidePage({ guide, canonicalPath }: { guide: Russ
             <p>НА ЭТОЙ СТРАНИЦЕ</p><a href="#answer">Короткий ответ</a>
             {guide.sections.map((section) => <a href={`#${section.id}`} key={section.id}>{section.heading}</a>)}
             <a href="#russian-search">Семантика в России</a><a href="#faq">Частые вопросы</a>
-            <a className="toc-cta" href={STEAM_URL} target="_blank" rel="noopener noreferrer">Добавить в желаемое ↗</a>
+            <a className="toc-cta" href={STEAM_URL} target="_blank" rel="noopener noreferrer">Добавить в желаемое</a>
           </aside>
           <div className="article-prose prose">
             <aside className="editorial-note" aria-label="Редакционная проверка">
@@ -114,11 +114,11 @@ export default function RussianGuidePage({ guide, canonicalPath }: { guide: Russ
             <section id="verification">
               <span className="kicker">МЕТОД ПРОВЕРКИ</span><h2>Как проверяется информация о Dear Passengers?</h2>
               <p>Сначала мы сверяем Steam: платформу, окно релиза, режимы, языки и требования к PC. Прямые сообщения и интервью FLEXUS дают контекст о планах, но план не считается готовой функцией. Форумы используются только для поиска вопросов аудитории и никогда не заменяют ответ разработчика.</p>
-              <p>«Подтверждено» означает прямое утверждение первоисточника. «Наблюдение» описывает только то, что видно в официальном кадре или видео. «План» может измениться. «Не опубликовано» — точный ответ для цены, дня выхода, числа игроков, русского перевода и других отсутствующих характеристик.</p>
+              <p>«Подтверждено» означает прямое утверждение первоисточника. «Наблюдение» описывает только то, что видно в официальном кадре или видео. «План» может измениться. «Не опубликовано» — точный ответ для цены, дня выхода, русского перевода и других отсутствующих характеристик.</p>
               <p>DearPassengers.net — независимый неофициальный гид без связи с FLEXUS, Valve или Steam. Официальные изображения цитируются в редакционном контексте и принадлежат правообладателям. Исправление со ссылкой на источник можно отправить через <Link href="/contact" hrefLang="en">страницу контактов</Link>.</p>
             </section>
             <section id="faq"><span className="kicker">ЧАСТЫЕ ВОПРОСЫ</span><h2>Вопросы о {guide.keyword}</h2><p>Ответы сохраняют естественный русский язык и не заполняют пробелы догадками.</p><FAQ items={guide.faqs} /></section>
-            <section id="sources"><span className="kicker">ПЕРВОИСТОЧНИКИ</span><h2>Где проверить сведения самостоятельно?</h2><p><a href={STEAM_URL} target="_blank" rel="noopener noreferrer">Официальная карточка Dear Passengers в Steam ↗</a> показывает платформу, режимы, языки и минимальные требования. <a href={FLEXUS_INTERVIEW} target="_blank" rel="noopener noreferrer">Прямое интервью с FLEXUS ↗</a> объясняет план демоверсии. Сторонние установочные файлы не используются как источники.</p>{guide.slug === 'dear-passengers-demo' && <p>Дату последнего отдельного сообщения можно сверить в <a href={STEAM_NEWS_URL} target="_blank" rel="noopener noreferrer">ленте Dear Passengers в Steam ↗</a>, а контекст участия FLEXUS в выставке — на сайте <a href={GAMES_FROM_UKRAINE_URL} target="_blank" rel="noopener noreferrer">Games From Ukraine ↗</a>.</p>}</section>
+            <section id="sources"><span className="kicker">ПЕРВОИСТОЧНИКИ</span><h2>Где проверить сведения самостоятельно?</h2><p><a href={STEAM_URL} target="_blank" rel="noopener noreferrer">Официальная карточка Dear Passengers в Steam</a> показывает платформу, режимы, языки и минимальные требования. <a href={FLEXUS_INTERVIEW} target="_blank" rel="noopener noreferrer">Прямое интервью с FLEXUS</a> объясняет план демоверсии. В <a href={STEAM_NEWS_URL} target="_blank" rel="noopener noreferrer">ответах FLEXUS от 2 октября</a> указаны лимит в четыре игрока и планы закрытых тестов.</p>{guide.slug === 'dear-passengers-demo' && <p>Дату последнего отдельного сообщения можно сверить в <a href={STEAM_NEWS_URL} target="_blank" rel="noopener noreferrer">ленте Dear Passengers в Steam</a>, а контекст участия FLEXUS в выставке — на сайте <a href={GAMES_FROM_UKRAINE_URL} target="_blank" rel="noopener noreferrer">Games From Ukraine</a>.</p>}</section>
             <section className="related-guide"><span className="kicker">РУССКИЙ ГИД</span><h2>Другие темы о Dear Passengers</h2><p>Каждая страница отвечает на отдельную поисковую задачу, а контекстные ссылки помогают перейти к следующему решению без дублирования материалов.</p><div className="related-actions"><Link className="button" href="/ru/">Главная на русском →</Link>{guide.related.map((slug) => <Link className="button button-ghost" href={`/ru/${slug}/`} key={slug}>{labels[slug] || slug} →</Link>)}</div></section>
           </div>
         </div>

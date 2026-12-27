@@ -50,7 +50,7 @@ const faqs: FaqItem[] = [
   },
   {
     question: 'Wann erscheint Dear Passengers VR?',
-    answer: 'FLEXUS hat keinen Dear Passengers VR Termin veröffentlicht. Das Windows-Spiel hat nur das Release-Fenster 2026; Daten des separaten Quest-Eintrags gelten nicht für Steam 4534960.',
+    answer: 'FLEXUS hat keinen Dear Passengers VR Termin veröffentlicht. Für das Windows-Spiel ist das erste Quartal 2027 geplant. Daten des separaten Quest-Eintrags gelten nicht für Steam 4534960.',
   },
 ];
 
@@ -61,7 +61,7 @@ const articleSchema = {
   description: 'Deutscher Quellencheck zu VR-Unterstützung, Headsets und einem gleichnamigen Quest-Datensatz.',
   mainEntityOfPage: PAGE_URL,
   datePublished: '2026-08-21',
-  dateModified: '2026-08-21',
+  dateModified: '2026-12-27',
   inLanguage: 'de',
   author: { '@type': 'Organization', name: 'DearPassengers.net Redaktion', url: 'https://dearpassengers.net/de/ueber-uns/' },
   publisher: { '@type': 'Organization', name: 'DearPassengers.net', url: 'https://dearpassengers.net/', logo: { '@type': 'ImageObject', url: 'https://dearpassengers.net/images/logo.png' } },
@@ -105,8 +105,8 @@ export default function GermanDearPassengersVrPage() {
                     <div className="eyebrow"><span>●</span> VR-STATUS · IDENTITÄTSPRÜFUNG</div>
                     <h1>Dear Passengers VR:<br /><em>Support und Quest-Eintrag erklärt</em></h1>
                     <p><strong>Dear Passengers VR ist für das FLEXUS-Spiel nicht bestätigt.</strong> Steam nennt nur Windows-PC. Ein gleichnamiger Quest-Datensatz gehört laut Archiv zu Fun Land Games. Dieser Guide trennt beide Produkte.</p>
-                    <a className="button" href={STEAM_URL} target="_blank" rel="noopener noreferrer">FLEXUS-Spiel auf Steam prüfen ↗</a>
-                    <div className="article-meta"><span>21. August 2026</span><span>Steam-App 4534960</span><span>VR: nicht angekündigt</span></div>
+                    <a className="button" href={STEAM_URL} target="_blank" rel="noopener noreferrer">FLEXUS-Spiel auf Steam prüfen</a>
+                    <div className="article-meta"><span>27. Dezember 2026</span><span>Steam-App 4534960</span><span>VR: nicht angekündigt</span></div>
                   </div>
                   <dl className="steam-identity-board" aria-label="Dear Passengers VR Kurzstatus">
                     <div><dt>FLEXUS</dt><dd>Windows</dd><small>Steam 4534960</small></div>
@@ -121,7 +121,7 @@ export default function GermanDearPassengersVrPage() {
             <div className="container article-layout">
               <aside className="article-toc" aria-label="Inhalt"><p>VR-CHECK</p><a href="#antwort">Kurzantwort</a><a href="#vergleich">Produktvergleich</a><a href="#hardware">Headsets</a><a href="#faq">FAQ</a><a href="#quellen">Quellen</a></aside>
               <div className="article-prose prose">
-                <EditorialNote checked="21. August 2026" locale="de" note="Gleicher Titel bedeutet nicht gleicher Publisher. Wir übernehmen keine Quest-Daten in das FLEXUS-Spiel." />
+                <EditorialNote checked="27. Dezember 2026" locale="de" note="Gleicher Titel bedeutet nicht gleicher Publisher. Wir übernehmen keine Quest-Daten in das FLEXUS-Spiel." />
 
                 <section id="antwort">
                   <span className="kicker">KURZANTWORT</span>
@@ -151,7 +151,7 @@ export default function GermanDearPassengersVrPage() {
 
                 <section id="quellen" className="related-guide related-links-panel">
                   <span className="kicker">QUELLEN</span><h2>Dear Passengers VR selbst prüfen</h2>
-                  <p>Dear Passengers VR lässt sich mit diesen Quellen prüfen: <a href={STEAM_URL} target="_blank" rel="noopener noreferrer">Steam ↗</a> bestätigt FLEXUS und Windows. Das <a href={QUEST_URL} target="_blank" rel="noopener noreferrer">Quest-Archiv ↗</a> nennt Fun Land Games; die <a href={META_URL} target="_blank" rel="noopener noreferrer">Meta-Seite ↗</a> ist nicht verfügbar.</p>
+                  <p>Dear Passengers VR lässt sich mit diesen Quellen prüfen: <a href={STEAM_URL} target="_blank" rel="noopener noreferrer">Steam</a> bestätigt FLEXUS und Windows. Das <a href={QUEST_URL} target="_blank" rel="noopener noreferrer">Quest-Archiv</a> nennt Fun Land Games; die <a href={META_URL} target="_blank" rel="noopener noreferrer">Meta-Seite</a> ist nicht verfügbar.</p>
                   <p>Weiter zum <Link href="/dear-passengers-platforms/" hrefLang="en">Plattform-Überblick</Link>, zum <Link href="/de/dear-passengers-steam/">deutschen Steam-Check</Link> oder zum <Link href="/de/dear-passengers-bestaetigte-features/">Faktenboard</Link>. Dieser Guide bleibt auf Headsets und Produktidentität begrenzt.</p>
                 </section>
               </div>

@@ -63,7 +63,7 @@ const articleSchema = {
   description: '根据 Steam 第一方资料整理的 Dear Passengers 最低配置和平台兼容性中文指南。',
   mainEntityOfPage: PAGE_URL,
   datePublished: '2026-07-16',
-  dateModified: '2026-07-19',
+  dateModified: '2026-12-27',
   inLanguage: 'zh-CN',
   author: { '@type': 'Organization', name: 'DearPassengers.net 编辑团队', url: 'https://dearpassengers.net/about/' },
   publisher: { '@type': 'Organization', name: 'DearPassengers.net', logo: { '@type': 'ImageObject', url: 'https://dearpassengers.net/images/logo.png' } },
@@ -107,10 +107,10 @@ export default function ChineseSystemRequirementsPage() {
                 和 4GB 可用空间。本页逐项解释最低电脑配置，并明确区分尚未公布的推荐配置、Steam Deck、Mac 和 Linux 状态。
               </p>
               <div className="hero-actions">
-                <a className="button" href={STEAM_URL} target="_blank" rel="noopener noreferrer">查看 Steam 官方配置 ↗</a>
+                <a className="button" href={STEAM_URL} target="_blank" rel="noopener noreferrer">查看 Steam 官方配置</a>
                 <Link className="button button-ghost" href="/dear-passengers-system-requirements" hrefLang="en">English version →</Link>
               </div>
-              <div className="article-meta"><span>发布于 2026 年 7 月 16 日</span><span>核验于 2026 年 7 月 19 日</span><span>已公布最低配置</span></div>
+              <div className="article-meta"><span>发布于 2026 年 7 月 16 日</span><span>核验于 2026 年 12 月 27 日</span><span>已公布最低配置</span></div>
             </div>
           </header>
 
@@ -120,11 +120,11 @@ export default function ChineseSystemRequirementsPage() {
               <a href="#official">官方最低配置</a><a href="#can-i-run-it">能否运行</a><a href="#graphics">显卡要求</a>
               <a href="#recommended">推荐配置</a><a href="#laptops">笔记本</a><a href="#deck-os">Deck 与系统</a>
               <a href="#storage">存储与安装</a><a href="#languages">中文支持</a><a href="#requirements-faq">常见问题</a>
-              <a className="toc-cta" href={STEAM_URL} target="_blank" rel="noopener noreferrer">Steam 页面 ↗</a>
+              <a className="toc-cta" href={STEAM_URL} target="_blank" rel="noopener noreferrer">Steam 页面</a>
             </aside>
 
             <div className="article-prose prose">
-              <EditorialNote locale="zh-CN" checked="2026 年 7 月 19 日" note="以下正式配置与六种界面语言已重新核对 Steam 商店页面；硬件解释与 FLEXUS 尚未公布的内容会被明确分开。" />
+              <EditorialNote locale="zh-CN" checked="2026 年 12 月 27 日" note="以下正式配置与六种界面语言已重新核对 Steam 商店页面；硬件解释与 FLEXUS 尚未公布的内容会被明确分开。" />
 
               <section id="official">
                 <span className="kicker">官方配置表</span>
@@ -148,7 +148,7 @@ export default function ChineseSystemRequirementsPage() {
                   乘客、货物和物理物体很多的场景中达到特定帧率。
                 </p>
                 <p>
-                  Dear Passengers 仍处于 2026 年计划发售阶段，配置可能随着优化继续变化。本站会记录核验日期，正式发售前
+                  Dear Passengers 计划于 2027 年第一季度发售，配置可能随着优化继续变化。本站会记录核验日期，正式发售前
                   仍应再次检查 Steam 页面，不能把当前快照当成永久不变的要求。
                 </p>
 
@@ -231,12 +231,12 @@ export default function ChineseSystemRequirementsPage() {
                 <span className="kicker">平台兼容性</span>
                 <h2>Steam Deck、Mac 和 Linux 支持状态</h2>
                 <p>
-                  Dear Passengers 当前没有 Steam Deck Verified 或 Playable 评级，FLEXUS 也没有公布控制器操作、文字大小、
+                  Dear Passengers 当前没有 Steam Deck Verified 或 Playable 评级，FLEXUS 表示计划支持手柄，但尚未说明掌机操作、文字大小、
                   启动器或 Linux 兼容情况。Windows 最低配置不能直接证明 Steam Deck 支持，因此掌机状态应保持“未确认”。
                 </p>
                 <p>
                   原生 Mac 和 Linux 版本也没有公布。Steam 只显示 Windows 操作系统。未来玩家可能会使用兼容层进行测试，
-                  但社区实验与官方平台支持是两件不同的事。控制器支持同样没有出现在当前 Steam 功能栏中。
+                  但社区实验与官方平台支持是两件不同的事。开发者提到按键可重设，目前没有完整支持 HOTAS 飞行摇杆和油门组合的计划。
                 </p>
               </section>
 

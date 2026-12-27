@@ -36,7 +36,7 @@ export const metadata: Metadata = {
     template: '%s | DearPassengers.net',
   },
   description:
-    'Explore the Dear Passengers game, including its 2026 release window, co-op gameplay, player count, Steam platforms, system requirements, demo news, and FAQs.',
+    'Explore the Dear Passengers game, including its Q1 2027 release window, co-op gameplay, player count, Steam platforms, system requirements, demo news, and FAQs.',
   applicationName: 'DearPassengers.net',
   alternates: {
     canonical: '/',

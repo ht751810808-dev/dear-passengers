@@ -34,12 +34,12 @@ const faqs: FaqItem[] = [
   {
     question: 'When will Dear Passengers be released?',
     answer:
-      'The official Steam listing gives a 2026 release window but does not provide an exact day or month. Our dedicated release-date guide separates confirmed details from speculation and will be updated when FLEXUS changes the listing.',
+      'Steam now lists Q1 2027 for Windows PC. That means January through March 2027. FLEXUS has not named a day or month.',
   },
   {
     question: 'How many players can play Dear Passengers?',
     answer:
-      'The Steam page confirms online co-op but does not currently state a maximum group size in the feature list. Reveal footage shows multiple crew members working together. Until FLEXUS publishes a formal player-count specification, a precise maximum should be treated as unconfirmed.',
+      'FLEXUS confirmed a current maximum of four players in its October 2 Q&A. Two friends can also play together, using a direct invite or lobby code. Larger groups are still under consideration.',
   },
   {
     question: 'Can you play Dear Passengers alone?',
@@ -54,12 +54,12 @@ const faqs: FaqItem[] = [
   {
     question: 'Does Dear Passengers support local co-op or split screen?',
     answer:
-      'The current store listing confirms online co-op but does not list shared-screen or split-screen play. Local co-op, crossplay, Remote Play Together, controller support, and Steam Deck status are therefore unconfirmed at this stage.',
+      'The current store listing confirms online co-op but does not list shared-screen or split-screen play. Local co-op, crossplay, Remote Play Together and Steam Deck compatibility remain unconfirmed. FLEXUS plans controller support.',
   },
   {
     question: 'Is there a Dear Passengers demo or beta?',
     answer:
-      'FLEXUS described a Gamescom build and a later public demo in its July interview. Gamescom ended on August 30; that plan does not confirm a public release. Our September 15 Steam check found no Download Demo button or Playtest request panel. The demo guide tracks access and remaining questions.',
+      'FLEXUS described a Gamescom build and a later public demo in its July interview. Gamescom ended on August 30; that plan does not confirm a public release. Our December 27 Steam check found no Download Demo button or Playtest request panel. The demo guide tracks access and remaining questions.',
   },
   {
     question: 'What are the Dear Passengers system requirements?',
@@ -99,7 +99,7 @@ const articleSchema = {
   description: 'A sourced guide to Dear Passengers gameplay, multiplayer, release timing, requirements, and open questions.',
   mainEntityOfPage: 'https://dearpassengers.net/',
   datePublished: '2026-07-15',
-  dateModified: '2026-09-15',
+  dateModified: '2026-12-27',
   author: { '@type': 'Organization', name: 'DearPassengers.net Editorial Team', url: 'https://dearpassengers.net/about/' },
   publisher: {
     '@type': 'Organization',
@@ -153,18 +153,18 @@ export default function HomePage() {
           />
           <div className="hero-shade" />
           <div className="container hero-content">
-            <div className="eyebrow"><span>●</span> INDEPENDENT PASSENGER BRIEFING · UPDATED AUGUST 8, 2026</div>
+            <div className="eyebrow"><span>●</span> INDEPENDENT PASSENGER BRIEFING · UPDATED DECEMBER 27, 2026</div>
             <h1>Dear Passengers Game:<br /><em>The Complete Co-op Airline Guide</em></h1>
             <p className="hero-lede">
               The <strong>Dear Passengers game</strong> turns a routine flight into a cooperative comedy of broken
               equipment, demanding travelers, risky cargo, and spectacularly bad decisions. This independent guide
-              gathers every confirmed detail about gameplay, multiplayer, the 2026 Steam launch, PC requirements,
+              gathers every confirmed detail about gameplay, multiplayer, the planned Q1 2027 Steam launch, PC requirements,
               language support, and the questions FLEXUS has not answered yet.
             </p>
             <div className="hero-actions">
               <Link className="button button-ghost" href="/play/cabin-crisis/">Play the 3D fan game →</Link>
               <a className="button" href={STEAM_URL} target="_blank" rel="noopener noreferrer">
-                Wishlist on Steam <span aria-hidden="true">↗</span>
+                Wishlist on Steam <span aria-hidden="true">→</span>
               </a>
               <Link className="button button-ghost" href="/dear-passengers-release-date">
                 Check the release date <span aria-hidden="true">→</span>
@@ -183,7 +183,7 @@ export default function HomePage() {
         </section>
 
         <div className="container home-editorial-note">
-          <EditorialNote checked="August 8, 2026" />
+          <EditorialNote checked="December 27, 2026" />
         </div>
 
         <section className="section intro-section" id="overview">
@@ -225,8 +225,8 @@ export default function HomePage() {
               <h3>Is Dear Passengers an Official Steam Game?</h3>
               <p>
                 Yes. The game has a <Link href="/dear-passengers-steam">verified Dear Passengers Steam listing</Link>{' '}
-                and can be added to a wishlist now. The listing names Windows as the operating system and 2026 as the
-                planned release year. Its interface table currently includes English, Arabic, Simplified Chinese,
+                and can be added to a wishlist now. The listing names Windows as the operating system and Q1 2027 as the
+                planned release window. Its interface table currently includes English, Arabic, Simplified Chinese,
                 Turkish, Ukrainian, and Japanese. It has no user reviews because it is unreleased.
               </p>
             </div>
@@ -307,14 +307,13 @@ export default function HomePage() {
               <h2>Dear Passengers Multiplayer and Player Count</h2>
               <p>
                 Steam confirms that the game supports online co-op and single-player.
-                Reveal footage clearly shows several people sharing crew duties, but the current store feature panel
-                does not publish an official maximum player count. Some coverage interprets the trailer as showing four
-                players; until FLEXUS writes that number in an official specification, this guide keeps the maximum
-                marked as unconfirmed.
+                FLEXUS confirmed a current maximum of four players in its{' '}
+                <a href="https://store.steampowered.com/news/app/4534960/" target="_blank" rel="noopener noreferrer">October 2 Q&amp;A</a>.
+                You can also fly with just one friend. Send an invitation or share a lobby code.
               </p>
               <p>
-                The cockpit-versus-cabin structure gives each participant a responsibility. Matchmaking,
-                public lobbies, join-in-progress, and an in-game voice system remain unannounced.
+                FLEXUS mentions proximity chat and is considering public matchmaking.
+                Joining a flight in progress and support for groups larger than four remain open questions.
               </p>
 
               <h3>Can You Play Dear Passengers Solo?</h3>
@@ -326,8 +325,8 @@ export default function HomePage() {
               <h3>Local Co-op, Split Screen and Crossplay Status</h3>
               <p>
                 Online co-op is confirmed; local co-op and split screen are not. Steam also does not currently list
-                Remote Play Together. With no console edition announced, crossplay is unconfirmed. Controller, Steam
-                Deck, VR, and cross-progression details are also open.
+                Remote Play Together. FLEXUS plans controller support. Crossplay, Steam Deck compatibility,
+                VR and cross-progression remain open questions.
               </p>
               <p>
                 Our <Link href="/dear-passengers-player-count">player-count guide</Link> tracks the
@@ -345,30 +344,29 @@ export default function HomePage() {
               <div className="board-header"><span>STATUS BOARD</span><b>CONFIRMED VS OPEN</b></div>
               <div className="board-row confirmed"><span>Single-player</span><b>CONFIRMED</b></div>
               <div className="board-row confirmed"><span>Online co-op</span><b>CONFIRMED</b></div>
-              <div className="board-row open"><span>Maximum player count</span><b>NOT STATED</b></div>
+              <div className="board-row confirmed"><span>Current maximum</span><b>4 PLAYERS</b></div>
               <div className="board-row open"><span>Local co-op / split screen</span><b>NOT ANNOUNCED</b></div>
               <div className="board-row open"><span>Crossplay</span><b>NOT ANNOUNCED</b></div>
-              <div className="board-row open"><span>Controller / Steam Deck</span><b>NOT ANNOUNCED</b></div>
-              <p>Source: current official Steam store feature panel. Checked July 29, 2026.</p>
+              <div className="board-row open"><span>Controller support</span><b>PLANNED</b></div>
+              <p>Sources: Steam store and FLEXUS Q&amp;A. Checked December 27, 2026.</p>
             </div>
           </div>
         </section>
 
         <section className="section release-preview">
           <div className="container release-card">
-            <div className="release-stamp"><small>PLANNED ARRIVAL</small><strong>2026</strong><span>EXACT DATE PENDING</span></div>
+            <div className="release-stamp"><small>PLANNED ARRIVAL</small><strong>Q1 2027</strong><span>EXACT DATE PENDING</span></div>
             <div className="prose">
               <span className="kicker">ARRIVALS BOARD</span>
               <h2>Dear Passengers Release Date and Platforms</h2>
               <p>
-                The game is scheduled for 2026, but FLEXUS has not announced a month
+                Steam now lists Q1 2027, but FLEXUS has not announced a month
                 or day. Its Windows PC edition through Steam is the only confirmed platform. There is no announced PlayStation 5,
                 Xbox Series, Nintendo Switch, Mac, or Linux version, and no public price or preorder option is listed.
               </p>
               <p>
-                In a July 17 interview, Kozyura said the team still intends to release the game in 2026 but will
-                not rush an unpolished build. That statement supports the year shown on Steam without creating a more
-                precise launch date.
+                The store previously showed 2026. The current window runs from January through March 2027.
+                Adding the game to your Steam wishlist lets you receive a notification when it launches.
               </p>
               <p>
                 Our <Link href="/dear-passengers-release-date">complete release-date guide</Link>
@@ -382,7 +380,7 @@ export default function HomePage() {
               <p>
                 In its July interview, FLEXUS described a Gamescom build and a later public demo.
                 Gamescom ended on August 30; the event ending does not establish that a demo was released.
-                Our September 15 Steam check found no Download Demo button or Playtest request panel. Read the{' '}
+                FLEXUS plans closed tests. As of December 27, Steam has no public demo or Playtest signup. Read the{' '}
                 <Link href="/dear-passengers-demo/">Dear Passengers demo and Playtest status</Link> for sources and access updates.
                 For the official PC route, same-name Android listings, and installer checks, use the{' '}
                 <Link href="/dear-passengers-download">Dear Passengers download safety guide</Link>.
@@ -503,7 +501,7 @@ export default function HomePage() {
               system requirements, and launch details.
             </p>
             <div className="hero-actions">
-              <a className="button" href={STEAM_URL} target="_blank" rel="noopener noreferrer">Wishlist on Steam ↗</a>
+              <a className="button" href={STEAM_URL} target="_blank" rel="noopener noreferrer">Wishlist on Steam</a>
               <Link className="button button-ghost" href="/dear-passengers-trailer">Watch and inspect the trailer →</Link>
             </div>
           </div>

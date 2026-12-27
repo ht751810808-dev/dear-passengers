@@ -47,7 +47,7 @@ const faqs: FaqItem[] = [
   {
     question: 'Is Dear Passengers on PlayStation?',
     answer:
-      'No Dear Passengers PlayStation edition is announced. The current first-party product record identifies Windows PC through Steam, FLEXUS and a 2026 window, while no matching PlayStation Store product page is available.',
+      'No Dear Passengers PlayStation edition is announced. The current first-party product record identifies Windows PC through Steam, FLEXUS and a Q1 2027 window, while no matching PlayStation Store product page is available.',
   },
   {
     question: 'Is Dear Passengers coming to PS5?',
@@ -67,7 +67,7 @@ const faqs: FaqItem[] = [
   {
     question: 'What is the Dear Passengers PlayStation release date?',
     answer:
-      'There is no Dear Passengers PlayStation release date. Steam lists the Windows edition for 2026, but that PC window cannot be copied to an unannounced PS5 or PS4 version.',
+      'There is no Dear Passengers PlayStation release date. Steam lists the Windows edition for Q1 2027, but that PC window cannot be copied to an unannounced PS5 or PS4 version.',
   },
   {
     question: 'Will Dear Passengers be on PS Plus?',
@@ -93,7 +93,7 @@ const articleSchema = {
   description: 'A source-led check of PlayStation Store, PS5, PS4, release and platform-feature evidence.',
   mainEntityOfPage: PAGE_URL,
   datePublished: '2026-08-25',
-  dateModified: '2026-08-25',
+  dateModified: '2026-12-27',
   author: { '@type': 'Organization', name: 'DearPassengers.net Editorial Team', url: 'https://dearpassengers.net/about/' },
   publisher: {
     '@type': 'Organization',
@@ -137,8 +137,8 @@ export default function PlayStationPage() {
         <article>
           <header className="article-hero">
             <Image
-              src="/images/release-date.webp"
-              alt="Airliner approaching a platform board for the PlayStation status guide"
+              src="/images/hero-bg.webp"
+              alt="An airliner in flight with the Dear Passengers crew and luggage tumbling from the cabin"
               fill
               sizes="100vw"
               priority
@@ -154,12 +154,12 @@ export default function PlayStationPage() {
               <h1>Dear Passengers PlayStation:<br /><em>PS5 & PS4 Status</em></h1>
               <p>
                 <strong>No Dear Passengers PlayStation edition is announced.</strong> FLEXUS currently identifies a
-                Windows PC game on Steam with a broad 2026 window. Dear Passengers PlayStation searches show clear
+                Windows PC game on Steam with a Q1 2027 window. Dear Passengers PlayStation searches show clear
                 interest, but there is no verified PlayStation Store page, PS5 or PS4 date, price, preorder, PS Plus
                 plan, DualSense specification, local co-op promise or crossplay announcement.
               </p>
               <div className="hero-actions">
-                <a className="button" href={PLAYSTATION_SEARCH_URL} target="_blank" rel="noopener noreferrer">Check PlayStation Store ↗</a>
+                <a className="button" href={PLAYSTATION_SEARCH_URL} target="_blank" rel="noopener noreferrer">Check PlayStation Store</a>
                 <Link className="button button-ghost" href="/dear-passengers-console/">Console parent →</Link>
               </div>
               <div className="article-meta">
@@ -180,18 +180,18 @@ export default function PlayStationPage() {
               <a href="#multiplayer">Co-op & crossplay</a>
               <a href="#confirmation">Confirmation test</a>
               <a href="#playstation-faq">FAQ</a>
-              <a className="toc-cta" href={STEAM_URL} target="_blank" rel="noopener noreferrer">Official Steam page ↗</a>
+              <a className="toc-cta" href={STEAM_URL} target="_blank" rel="noopener noreferrer">Official Steam page</a>
             </aside>
 
             <div className="article-prose prose">
-              <EditorialNote note="Confirmed means a matching FLEXUS or PlayStation record. Not announced does not mean cancelled, impossible or secretly scheduled." />
+              <EditorialNote checked="December 27, 2026" note="Confirmed means a matching FLEXUS or PlayStation record. Not announced does not mean cancelled, impossible or secretly scheduled." />
 
               <section id="answer">
                 <span className="kicker">DIRECT ANSWER</span>
                 <h2>Is Dear Passengers on PlayStation?</h2>
                 <p className="snippet-answer">
                   <strong>Dear Passengers PlayStation support is not confirmed.</strong> Steam app 4534960 names
-                  FLEXUS, Windows PC and 2026, while the current first-party Dear Passengers PlayStation record does
+                  FLEXUS, Windows PC and Q1 2027, while the current first-party Dear Passengers PlayStation record does
                   not name PS5 or PS4. There is no official Dear Passengers PlayStation store page, release date,
                   price, preorder or playable download.
                 </p>
@@ -220,9 +220,9 @@ export default function PlayStationPage() {
                   confirm console compatibility. The board separates the published product from requested Sony
                   editions.
                 </p>
-                <div className="platform-table" role="table" aria-label="Dear Passengers PlayStation status on August 25, 2026">
+                <div className="platform-table" role="table" aria-label="Dear Passengers PlayStation status on December 27, 2026">
                   <div className="platform-head" role="row"><span role="columnheader">Product</span><span role="columnheader">Status</span><span role="columnheader">Evidence</span></div>
-                  <div role="row"><strong role="cell">Windows PC / Steam</strong><span className="status-confirmed" role="cell">Planned for 2026</span><span role="cell">Official app 4534960</span></div>
+                  <div role="row"><strong role="cell">Windows PC / Steam</strong><span className="status-confirmed" role="cell">Planned for Q1 2027</span><span role="cell">Official app 4534960</span></div>
                   <div role="row"><strong role="cell">PlayStation 5</strong><span className="status-open" role="cell">Not announced</span><span role="cell">No Dear Passengers PlayStation listing</span></div>
                   <div role="row"><strong role="cell">PlayStation 4</strong><span className="status-open" role="cell">Not announced</span><span role="cell">No generation-specific record</span></div>
                   <div role="row"><strong role="cell">PlayStation Store access</strong><span className="status-open" role="cell">Unavailable</span><span role="cell">No verified product page</span></div>
@@ -230,7 +230,7 @@ export default function PlayStationPage() {
                 <div className="status-grid" aria-label="Confirmed and unknown PlayStation facts">
                   <div className="fact-callout">
                     <span>CONFIRMED PRODUCT</span><strong>Windows through Steam</strong>
-                    <ul><li>FLEXUS developer and publisher</li><li>Broad 2026 release field</li><li>Single-player and online co-op</li><li>Published Windows minimums</li></ul>
+                    <ul><li>FLEXUS developer and publisher</li><li>Q1 2027 release field</li><li>Single-player and online co-op</li><li>Published Windows minimums</li></ul>
                   </div>
                   <div className="fact-callout unknown-callout">
                     <span>PLAYSTATION UNKNOWNS</span><strong>No Sony product record</strong>
@@ -297,7 +297,7 @@ export default function PlayStationPage() {
                 <span className="kicker">ACCESS & TIMING</span>
                 <h2>Dear Passengers PlayStation Release Date, Price and PS Plus</h2>
                 <p>
-                  There is no Dear Passengers PlayStation release date. The visible 2026 field belongs to Steam on
+                  There is no Dear Passengers PlayStation release date. The visible Q1 2027 field belongs to Steam on
                   Windows and must not be copied into an unannounced console product. Simultaneous launch, a later port,
                   Early Access and preorder timing are all unknown. A holder page or direct FLEXUS statement must name
                   the Sony version before a date can be tracked.
@@ -378,7 +378,7 @@ export default function PlayStationPage() {
                 <ol className="numbered-list">
                   <li><span>01</span><p><strong>Check FLEXUS.</strong> Look for a direct Dear Passengers PlayStation statement naming the generation.</p></li>
                   <li><span>02</span><p><strong>Check PlayStation.</strong> Record the official product URL, publisher, regions and release state.</p></li>
-                  <li><span>03</span><p><strong>Separate the dates.</strong> Do not inherit the Windows 2026 window without console wording.</p></li>
+                  <li><span>03</span><p><strong>Separate the dates.</strong> Do not inherit the Windows Q1 2027 window without console wording.</p></li>
                   <li><span>04</span><p><strong>Audit each feature.</strong> Price, PS Plus, controls, local co-op and crossplay require their own evidence.</p></li>
                 </ol>
                 <p>
@@ -393,7 +393,7 @@ export default function PlayStationPage() {
                 <h2>Dear Passengers PlayStation FAQ</h2>
                 <p>
                   These Dear Passengers PlayStation answers reflect Steam, FLEXUS, the official product site,
-                  PlayStation Store search and the dated community response checked on August 25, 2026. Missing fields
+                  PlayStation Store search and the dated community response checked on December 27, 2026. Missing fields
                   remain unknown until a direct source changes.
                 </p>
                 <FAQ items={faqs} />
@@ -403,18 +403,18 @@ export default function PlayStationPage() {
                 <span className="kicker">SOURCE LEDGER</span>
                 <h2>Verify Dear Passengers PlayStation News at the Source</h2>
                 <p>
-                  The <a href={STEAM_URL} target="_blank" rel="noopener noreferrer">official Steam listing ↗</a>
-                  identifies Windows, FLEXUS, 2026, single-player, online co-op and the current PC requirements. The{' '}
-                  <a href={OFFICIAL_SITE_URL} target="_blank" rel="noopener noreferrer">official product site ↗</a>
-                  and <a href={FLEXUS_URL} target="_blank" rel="noopener noreferrer">FLEXUS studio site ↗</a> lead
+                  The <a href={STEAM_URL} target="_blank" rel="noopener noreferrer">official Steam listing</a>
+                  identifies Windows, FLEXUS, Q1 2027, single-player, online co-op and the current PC requirements. The{' '}
+                  <a href={OFFICIAL_SITE_URL} target="_blank" rel="noopener noreferrer">official product site</a>
+                  and <a href={FLEXUS_URL} target="_blank" rel="noopener noreferrer">FLEXUS studio site</a> lead
                   players to Steam rather than a Dear Passengers PlayStation product.
                 </p>
                 <p>
                   Check the <a href={PLAYSTATION_SEARCH_URL} target="_blank" rel="noopener noreferrer">official
-                  PlayStation Store search ↗</a> for a future holder record. The{' '}
-                  <a href={COMMUNITY_URL} target="_blank" rel="noopener noreferrer">Steam Community response ↗</a>
+                  PlayStation Store search</a> for a future holder record. The{' '}
+                  <a href={COMMUNITY_URL} target="_blank" rel="noopener noreferrer">Steam Community response</a>
                   keeps PS5 support open without promising it, while the{' '}
-                  <a href={INSIDER_URL} target="_blank" rel="noopener noreferrer">secondary console report ↗</a>
+                  <a href={INSIDER_URL} target="_blank" rel="noopener noreferrer">secondary console report</a>
                   documents the same uncertainty. Neither source creates a Dear Passengers PlayStation release.
                 </p>
                 <p>

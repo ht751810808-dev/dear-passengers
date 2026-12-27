@@ -12,7 +12,7 @@ const PAGE_URL = 'https://dearpassengers.net/zh-cn/';
 
 export const metadata: Metadata = {
   title: { absolute: 'Dear Passengers 中文指南：发售时间、玩法与配置要求' },
-  description: 'Dear Passengers 中文资料指南，整理游戏玩法、发售时间、联机人数、最低电脑配置、简体中文支持和 Steam 官方信息。',
+  description: 'Dear Passengers 中文资料指南，整理 2027 年第一季度发售计划、游戏玩法、最多 4 人联机、最低电脑配置、简体中文支持和 Steam 官方信息。',
   alternates: {
     canonical: '/zh-cn/',
     languages: { en: '/', ar: '/ar/', de: '/de/', tr: '/tr/', 'pt-BR': '/pt-br/', es: '/es/', 'my-MM': '/my/', ru: '/ru/', cs: '/cs/', 'zh-CN': '/zh-cn/', 'x-default': '/' },
@@ -42,7 +42,7 @@ const faqs: FaqItem[] = [
   },
   {
     question: 'Dear Passengers 什么时候发售？',
-    answer: 'Steam 官方页面目前只公布 2026 年发售窗口，没有具体月份或日期，也没有公开价格。Windows PC 的 Steam 版本是当前唯一确认的平台。',
+    answer: 'Steam 已把发售计划从 2026 年调整到 2027 年第一季度（1 至 3 月）。目前只确认 Windows PC 版，具体日期和价格还未公布。',
   },
   {
     question: 'Dear Passengers 支持中文吗？',
@@ -50,7 +50,7 @@ const faqs: FaqItem[] = [
   },
   {
     question: 'Dear Passengers 可以几个人玩？',
-    answer: 'Steam 已确认单人和在线合作，但 FLEXUS 尚未公布正式的最大玩家人数。预告片出现多名机组成员，不等于官方确认具体房间上限。',
+    answer: 'FLEXUS 在 10 月 2 日答疑中表示，目前在线合作最多 4 人，两个人也能玩。可以通过邀请或房间码组队，Steam 也列出了单人模式。',
   },
   {
     question: 'Dear Passengers 最低配置是什么？',
@@ -58,7 +58,7 @@ const faqs: FaqItem[] = [
   },
   {
     question: 'Dear Passengers 有试玩或测试吗？',
-    answer: '目前 Steam 页面没有公开 Demo 下载按钮、Steam Playtest 报名入口或测试日期。请只通过 Steam 与 FLEXUS 的第一方页面确认下载和测试消息。',
+    answer: 'Steam 还没有公开 Demo 或 Playtest 申请入口。FLEXUS 计划开展封闭测试，建议关注官方 Discord 的后续通知。',
   },
 ];
 
@@ -82,7 +82,7 @@ const articleSchema = {
   headline: 'Dear Passengers 中文指南：发售时间、玩法与配置要求',
   mainEntityOfPage: PAGE_URL,
   datePublished: '2026-07-16',
-  dateModified: '2026-07-29',
+  dateModified: '2026-12-27',
   inLanguage: 'zh-CN',
   author: { '@type': 'Organization', name: 'DearPassengers.net 编辑团队', url: 'https://dearpassengers.net/about/' },
   publisher: { '@type': 'Organization', name: 'DearPassengers.net', logo: { '@type': 'ImageObject', url: 'https://dearpassengers.net/images/logo.png' } },
@@ -108,7 +108,7 @@ export default function ChineseHomePage() {
           <Image className="hero-image" src="/images/hero-bg.webp" alt="Dear Passengers 游戏中的混乱飞机客舱与机组成员" fill sizes="100vw" priority />
           <div className="hero-shade" />
           <div className="container hero-content">
-            <div className="eyebrow"><span>●</span> 独立游戏资料 · 2026 年 7 月 29 日更新</div>
+            <div className="eyebrow"><span>●</span> 独立游戏资料 · 2026 年 12 月 27 日更新</div>
             <h1>Dear Passengers 中文指南：<br /><em>玩法、发售与电脑配置</em></h1>
             <p className="hero-lede">
               <strong>Dear Passengers 游戏</strong>把普通航班变成一场多人合作灾难：机长要驾驶故障频发的飞机，
@@ -116,14 +116,14 @@ export default function ChineseHomePage() {
               并将玩家关心但尚未确认的内容明确标出。
             </p>
             <div className="hero-actions">
-              <a className="button" href={STEAM_URL} target="_blank" rel="noopener noreferrer">加入 Steam 愿望单 ↗</a>
+              <a className="button" href={STEAM_URL} target="_blank" rel="noopener noreferrer">加入 Steam 愿望单</a>
               <Link className="button button-ghost" href="/zh-cn/dear-passengers-steam/">核对 Steam 商店状态 →</Link>
               <Link className="button button-ghost" href="/zh-cn/dear-passengers-game">这是什么游戏？ →</Link>
               <Link className="button button-ghost" href="/zh-cn/dear-passengers-release-date">查看发售与试玩状态 →</Link>
               <Link className="button button-ghost" href="/zh-cn/dear-passengers-download">下载与 APK 安全 →</Link>
             </div>
             <div className="status-strip" aria-label="Dear Passengers 已确认信息">
-              <div><small>发售窗口</small><strong>2026 年</strong></div>
+              <div><small>发售窗口</small><strong>2027 年第一季度</strong></div>
               <div><small>确认平台</small><strong>PC · STEAM</strong></div>
               <div><small>游戏模式</small><strong>单人 · 在线合作</strong></div>
               <div><small>开发商</small><strong>FLEXUS</strong></div>
@@ -132,7 +132,7 @@ export default function ChineseHomePage() {
         </section>
 
         <div className="container home-editorial-note">
-          <EditorialNote locale="zh-CN" checked="2026 年 7 月 29 日" note="游戏事实以 Steam 和 FLEXUS 第一方资料为准；预告片解读与玩家讨论不会被当作官方功能承诺。" />
+          <EditorialNote locale="zh-CN" checked="2026 年 12 月 27 日" note="游戏事实以 Steam 和 FLEXUS 第一方资料为准；预告片解读与玩家讨论不会被当作官方功能承诺。" />
         </div>
 
         <section className="section intro-section" id="overview">
@@ -186,12 +186,11 @@ export default function ChineseHomePage() {
               <span className="kicker">联机状态</span>
               <h2>Dear Passengers 可以几个人玩？</h2>
               <p>
-                Steam 已确认 <strong>Dear Passengers</strong> 支持单人和在线合作，但没有公布正式的最大玩家人数。
-                预告片显示多名机组成员共同工作，只能证明多人分工是游戏表现的一部分，不能据此把具体人数写成官方上限。
+                Steam 列出了单人游戏和在线合作。FLEXUS 在 10 月 2 日的开发者答疑中确认，<strong>Dear Passengers</strong> 目前最多支持 4 人在线合作。两个人也能组队，通过邀请或房间码即可加入同一机组。
               </p>
               <p>
                 本地合作、分屏、跨平台联机、公开房间、服务器浏览器和加入中途游戏目前都没有正式说明。
-                控制器、Steam Deck 和 VR 状态也仍然未知。中文读者可以查看
+                FLEXUS 计划支持手柄。Steam Deck 和 VR 兼容情况暂未公布。中文读者可以查看
                 <Link href="/zh-cn/dear-passengers-player-count"> Dear Passengers 玩家人数与联机指南</Link>，
                 需要英文来源分析时再切换到对应英文页面。
               </p>
@@ -201,27 +200,26 @@ export default function ChineseHomePage() {
               <div className="board-header"><span>状态看板</span><b>已确认与未公布</b></div>
               <div className="board-row confirmed"><span>单人游戏</span><b>已确认</b></div>
               <div className="board-row confirmed"><span>在线合作</span><b>已确认</b></div>
-              <div className="board-row open"><span>最大玩家人数</span><b>未说明</b></div>
+              <div className="board-row confirmed"><span>联机人数上限</span><b>4 人</b></div>
               <div className="board-row open"><span>本地合作与分屏</span><b>未公布</b></div>
               <div className="board-row open"><span>跨平台联机</span><b>未公布</b></div>
-              <p>来源：Steam 商店功能栏，核验于 2026 年 7 月 29 日。</p>
+              <p>来源：Steam 商店与 FLEXUS 开发者答疑，核验于 2026 年 12 月 27 日。</p>
             </div>
           </div>
         </section>
 
         <section className="section release-preview" id="release">
           <div className="container release-card">
-            <div className="release-stamp"><small>计划抵达</small><strong>2026</strong><span>具体日期待公布</span></div>
+            <div className="release-stamp"><small>计划抵达</small><strong>2027</strong><span>第一季度 · 1 至 3 月</span></div>
             <div className="prose">
               <span className="kicker">发售信息</span>
               <h2>Dear Passengers 发售时间与平台</h2>
               <p>
-                Dear Passengers 计划在 2026 年登陆 Windows PC 的 Steam，但没有具体月份或日期，也没有价格、预购、
+                Dear Passengers 计划在 2027 年第一季度登陆 Windows PC 的 Steam，但没有具体月份或日期，也没有价格、预购、
                 公开 Demo 或 Playtest 入口。PlayStation、Xbox、Nintendo Switch、Mac 和 Linux 版本都未公布。
               </p>
               <p>
-                FLEXUS 已宣布游戏在两天内达到 100 万 Steam 愿望单并进入愿望单 Top 25。创始人在 7 月 17 日采访时
-                表示数字约为 120 万，同时仍以 2026 年为目标，但不会为了赶时间发布未打磨完成的版本。
+                Steam 最初列出的发售年份是 2026 年。7 月的采访中，FLEXUS 创始人表示团队会优先保证游戏质量。现在商店已将发售计划调整到 2027 年第一季度。
               </p>
               <p>
                 中文用户可以查看
@@ -287,7 +285,7 @@ export default function ChineseHomePage() {
             <span className="kicker">登机提醒</span>
             <h2>在 Dear Passengers 发售前关注官方消息</h2>
             <p>将游戏加入 Steam 愿望单以获取官方发售提醒，并收藏本站查看配置、联机、平台和语言信息的核验更新。</p>
-            <div className="hero-actions"><a className="button" href={STEAM_URL} target="_blank" rel="noopener noreferrer">加入 Steam 愿望单 ↗</a><Link className="button button-ghost" href="/" hrefLang="en">English site →</Link></div>
+            <div className="hero-actions"><a className="button" href={STEAM_URL} target="_blank" rel="noopener noreferrer">加入 Steam 愿望单</a><Link className="button button-ghost" href="/" hrefLang="en">English site →</Link></div>
           </div>
         </section>
       </main>

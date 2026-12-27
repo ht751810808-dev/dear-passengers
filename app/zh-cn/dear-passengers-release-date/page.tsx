@@ -13,9 +13,9 @@ const DOU_INTERVIEW_URL = 'https://gamedev.dou.ua/articles/dear-passengers-inter
 const PAGE_URL = 'https://dearpassengers.net/zh-cn/dear-passengers-release-date/';
 
 export const metadata: Metadata = {
-  title: { absolute: 'Dear Passengers 发售时间：2026、试玩与平台中文指南' },
+  title: { absolute: 'Dear Passengers 发售时间：2027 年第一季度、试玩与平台中文指南' },
   description:
-    'Dear Passengers 发售时间中文指南：核对 2026 年 Steam 上线窗口、公开 Demo、Gamescom 试玩、价格、下载、PS5、Xbox、Switch 和中文支持。',
+    'Dear Passengers 发售时间已调整为 2027 年第一季度。核对 Steam 版发售计划、公开 Demo、封闭测试、价格、下载、主机平台和中文支持。',
   alternates: {
     canonical: '/zh-cn/dear-passengers-release-date/',
     languages: {
@@ -35,7 +35,7 @@ export const metadata: Metadata = {
   },
   openGraph: {
     title: 'Dear Passengers 发售时间、试玩与平台状态',
-    description: '只根据 Steam 与开发者资料整理的 Dear Passengers 2026 发售和 Demo 中文状态页。',
+    description: '只根据 Steam 与开发者资料整理的 Dear Passengers 2027 年第一季度发售和 Demo 中文状态页。',
     url: PAGE_URL,
     siteName: 'DearPassengers.net',
     images: [
@@ -52,7 +52,7 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: 'summary_large_image',
-    title: 'Dear Passengers 发售时间：2026、试玩与平台',
+    title: 'Dear Passengers 发售时间：2027 年第一季度、试玩与平台',
     description: '准确区分已确认发售窗口、公开试玩计划与尚未公布的日期、价格和平台。',
     images: ['/images/og-image.png'],
   },
@@ -62,7 +62,7 @@ const faqs: FaqItem[] = [
   {
     question: 'Dear Passengers 什么时候发售？',
     answer:
-      'Steam 官方页面目前只公布 Dear Passengers 将在 2026 年发售。FLEXUS 创始人在 7 月 17 日采访中表示仍计划今年发布，但不会为了赶时间推出未完成打磨的版本。具体月份、日期或上线时间仍未公布。',
+      'Steam 已将 Dear Passengers 的发售计划从 2026 年调整至 2027 年第一季度，即 1 至 3 月。具体月份、日期和上线时间尚未公布。',
   },
   {
     question: 'Dear Passengers 现在可以玩吗？',
@@ -72,7 +72,7 @@ const faqs: FaqItem[] = [
   {
     question: 'Dear Passengers 有 Demo 或试玩版吗？',
     answer:
-      '开发者已确认正在为 Gamescom 准备一个 Dear Passengers Demo，并计划之后推出公开 Demo。但公开试玩尚未上线，也没有公布日期、下载平台、开放时长、内容范围或支持人数。',
+      'FLEXUS 曾提到公开 Demo 计划，10 月 2 日又在开发者答疑中提到封闭测试。官方建议关注 Discord。公开试玩目前没有下载入口，Steam 也尚未开放测试申请。',
   },
   {
     question: 'Dear Passengers 会在 PS5、Xbox 或 Switch 上发售吗？',
@@ -99,11 +99,11 @@ const faqs: FaqItem[] = [
 const articleSchema = {
   '@context': 'https://schema.org',
   '@type': 'Article',
-  headline: 'Dear Passengers 发售时间：2026、试玩与平台中文指南',
+  headline: 'Dear Passengers 发售时间：2027 年第一季度、试玩与平台中文指南',
   description: 'Dear Passengers 发售窗口、Demo 计划、平台、价格、下载与中文支持的第一方资料核验。',
   mainEntityOfPage: PAGE_URL,
   datePublished: '2026-07-18',
-  dateModified: '2026-07-19',
+  dateModified: '2026-12-27',
   inLanguage: 'zh-CN',
   author: {
     '@type': 'Organization',
@@ -150,8 +150,8 @@ export default function ChineseReleaseDatePage() {
         <article>
           <header className="article-hero">
             <Image
-              src="/images/release-date.webp"
-              alt="Dear Passengers 发售时间中文指南与 2026 航班到达信息"
+              src="/images/hero-bg.webp"
+              alt="An airliner in flight with the Dear Passengers crew and luggage tumbling from the cabin"
               fill
               sizes="100vw"
               priority
@@ -162,18 +162,16 @@ export default function ChineseReleaseDatePage() {
                 <Link href="/zh-cn/">Dear Passengers 中文指南</Link><span>/</span><span>发售时间</span>
               </nav>
               <div className="eyebrow"><span>●</span> 发售资料 · 依据 STEAM 与开发者信息核验</div>
-              <h1>Dear Passengers 发售时间：<br /><em>2026、试玩与平台中文指南</em></h1>
+              <h1>Dear Passengers 发售时间：<br /><em>2027 年第一季度、试玩与平台中文指南</em></h1>
               <p>
-                <strong>Dear Passengers 发售时间</strong>目前确定为 2026 年，平台是 Windows PC 的 Steam。
-                官方尚未公布具体日期、价格或主机版本。开发者已经确认 Gamescom Demo 与之后的公开试玩计划，
-                但公开版本仍不能下载。本页把已确认内容、开发者计划和未公布问题分别说明。
+                Steam 已将 <strong>Dear Passengers 发售时间</strong>从 2026 年调整至 2027 年第一季度（1 至 3 月），目前仅确认 Windows PC 版。游戏尚未发售，具体日期和价格仍未公布，公开 Demo 也尚未开放下载。
               </p>
               <div className="hero-actions">
-                <a className="button" href={STEAM_URL} target="_blank" rel="noopener noreferrer">打开 Steam 官方页面 ↗</a>
+                <a className="button" href={STEAM_URL} target="_blank" rel="noopener noreferrer">打开 Steam 官方页面</a>
                 <Link className="button button-ghost" href="/zh-cn/dear-passengers-system-requirements">查看电脑配置 →</Link>
               </div>
               <div className="status-strip" aria-label="Dear Passengers 发售状态摘要">
-                <div><small>发售窗口</small><strong>2026 年</strong></div>
+                <div><small>发售窗口</small><strong>2027 年第一季度</strong></div>
                 <div><small>确认平台</small><strong>WINDOWS · STEAM</strong></div>
                 <div><small>公开试玩</small><strong>计划中 · 未上线</strong></div>
                 <div><small>准确日期与价格</small><strong>未公布</strong></div>
@@ -192,32 +190,29 @@ export default function ChineseReleaseDatePage() {
               <a href="#languages">中文与配置</a>
               <a href="#safe-download">安全下载</a>
               <a href="#release-faq">常见问题</a>
-              <a className="toc-cta" href={STEAM_URL} target="_blank" rel="noopener noreferrer">Steam 官方页 ↗</a>
+              <a className="toc-cta" href={STEAM_URL} target="_blank" rel="noopener noreferrer">Steam 官方页</a>
             </aside>
 
             <div className="article-prose prose">
               <EditorialNote
                 locale="zh-CN"
-                checked="2026 年 7 月 19 日"
-                note="2026 年发售窗口、Windows 平台、游戏模式、语言和最低配置以 Steam 为准；Gamescom 与公开 Demo 计划来自具名开发者采访。没有第一方资料的问题统一标为未公布。"
+                checked="2026 年 12 月 27 日"
+                note="发售季度以 Steam 商店当前标注为准。早期访谈记录了曾经的开发目标，10 月 2 日的开发者答疑补充了联机与测试计划。"
               />
 
               <section id="current-answer">
                 <span className="kicker">当前准确答案</span>
                 <h2>Dear Passengers 发售时间是什么时候？</h2>
                 <p className="snippet-answer">
-                  <strong>Dear Passengers 发售时间</strong>目前是 2026 年，确定登陆 Windows PC 的 Steam。
+                  Steam 显示，<strong>Dear Passengers 发售时间</strong>预计为 2027 年第一季度，平台为 Windows PC。
                   FLEXUS 和 Steam 都没有公布具体月份、日期或时区。商店页面可以加入愿望单，但暂时没有购买、
                   预购、预载、公开 Demo 或 Steam Playtest 入口。
                 </p>
                 <p>
-                  7 月 17 日的 GameDev DOU 采访提供了最新开发背景：创始人 Semen Kozyura 表示团队仍计划在 2026 年
-                  发布，但不会为了赶进度推出质量不足或没有完成打磨的版本。这确认了年份目标，却没有产生更精确日期。
+                  在 2026 年 7 月 17 日的 GameDev DOU 采访中，创始人 Semen Kozyura 谈到当年的发布目标，也表示不会为了赶进度而牺牲质量。这段采访记录的是早期计划，Steam 现在列出的是 2027 年第一季度。
                 </p>
                 <p>
-                  现阶段最准确的写法就是“2026 年，具体日期未公布”。搜索结果中的季度预测、倒计时、某一天上线、
-                  限时预购或提前解锁，如果没有链接到新的 Steam 页面或 FLEXUS 官方消息，都不能当作
-                  Dear Passengers 发售时间。发售年份并不自动代表已经可以下载。
+                  第一季度覆盖 1 月至 3 月。1 月 1 日和 3 月 31 日只是季度的起止日期，FLEXUS 还没有指定其中哪一天发售。请以 Steam 或开发团队公布的确切日期为准。
                 </p>
                 <p>
                   Steam 同时把 FLEXUS 列为开发商和发行商，页面状态仍是未发售。用户可以加入愿望单，让 Steam
@@ -227,15 +222,13 @@ export default function ChineseReleaseDatePage() {
 
                 <div className="fact-callout">
                   <span>已经确认</span>
-                  <strong>2026 · WINDOWS PC · STEAM</strong>
+                  <strong>2027 Q1 · WINDOWS PC · STEAM</strong>
                   <p>具体日期、价格、预购、Early Access、预载和主机版本均未公布。</p>
                 </div>
 
-                <h3>为什么现在没有更精确的日期？</h3>
+                <h3>发售计划是什么时候改的？</h3>
                 <p>
-                  Dear Passengers 刚完成公开亮相，开发商可以先展示概念、开放愿望单并准备试玩，再确定最终上线日。
-                  这并不代表延期，也不代表一定会在某个季度发布。只有官方商店把“2026”改为具体日期，或 FLEXUS
-                  发布明确公告后，本页才会更新倒计时、时区和购买信息。
+                  本站在 2026 年 12 月 27 日核对了 Steam 商店的最新标注，尚未查到 FLEXUS 说明调整日期的公告。现有资料只支持确认发售季度已变更，无法确定商店具体在哪一天修改。
                 </p>
               </section>
 
@@ -243,9 +236,7 @@ export default function ChineseReleaseDatePage() {
                 <span className="kicker">试玩状态</span>
                 <h2>Dear Passengers 有 Demo 或公开试玩吗？</h2>
                 <p>
-                  Dear Passengers Demo 已经从“完全未公布”变成“开发者确认的计划”。FLEXUS 创始人 Semen Kozyura
-                  在具名采访中表示，团队正在为 Gamescom 准备试玩版本，并计划之后发布公开 Demo。这证明试玩计划
-                  存在，但不代表公开版本已经上线。
+                  FLEXUS 创始人 Semen Kozyura 在 7 月的采访中提到过 Gamescom 展会版本和后续公开 Demo 计划。展会已经结束，工作室参展的信息无法证明现场向所有参观者提供了试玩。
                 </p>
                 <p>
                   截至本次核验，Steam 没有显示“下载 Demo”按钮，也没有 Steam Playtest 的“请求访问权限”面板。
@@ -253,9 +244,7 @@ export default function ChineseReleaseDatePage() {
                   玩家上限、存档规则、配置表现或地区限制。
                 </p>
                 <p>
-                  Gamescom 会场版本和之后的公开版本也不一定完全相同。会场 Demo 可能由工作人员控制设备、时间和
-                  队伍，而公开 Demo 需要处理下载、服务器、设置和硬件兼容。现阶段可以确认“会准备”和“之后公开”，
-                  不能确认具体内容或把任何第三方文件称为正式试玩。
+                  FLEXUS 在 10 月 2 日的开发者答疑中表示计划开展封闭测试，并建议玩家关注官方 Discord。封测的参与条件和时间尚待公布。公开 Demo 仍需等待单独的下载通知。
                 </p>
                 <p>
                   英文 <Link href="/dear-passengers-demo" hrefLang="en">Dear Passengers Demo 完整状态页</Link>
@@ -265,10 +254,10 @@ export default function ChineseReleaseDatePage() {
 
                 <div className="platform-table" role="table" aria-label="Dear Passengers 试玩形式状态">
                   <div className="platform-head" role="row"><span role="columnheader">形式</span><span role="columnheader">状态</span><span role="columnheader">当前答案</span></div>
-                  <div role="row"><strong role="cell">Gamescom Demo</strong><span className="status-confirmed" role="cell">已确认准备</span><span role="cell">具体展位与试玩安排待公布</span></div>
+                  <div role="row"><strong role="cell">Gamescom 2026</strong><span className="status-open" role="cell">展会已结束</span><span role="cell">未核实公开试玩安排</span></div>
                   <div role="row"><strong role="cell">公开 Demo</strong><span className="status-confirmed" role="cell">开发者计划</span><span role="cell">没有日期或下载入口</span></div>
                   <div role="row"><strong role="cell">Steam Playtest</strong><span className="status-open" role="cell">未公布</span><span role="cell">商店没有申请面板</span></div>
-                  <div role="row"><strong role="cell">Beta / 测试资格</strong><span className="status-open" role="cell">未公布</span><span role="cell">没有官方报名表</span></div>
+                  <div role="row"><strong role="cell">封闭测试</strong><span className="status-open" role="cell">计划中</span><span role="cell">请关注官方 Discord，暂无公开申请</span></div>
                 </div>
               </section>
 
@@ -283,12 +272,12 @@ export default function ChineseReleaseDatePage() {
                 <p>
                   PlayStation 5、Xbox Series X|S、Nintendo Switch、Switch 2、Mac 和 Linux 版本都没有官方公告。
                   Epic Games Store、GOG、Microsoft Store、Game Pass 或其他订阅服务同样未公布。合作游戏适合主机、
-                  画面看起来可以使用手柄，或者最低存储只有 4GB，都不能证明移植计划存在。
+                  手柄支持计划和 4GB 最低存储要求都不足以证明开发者会推出主机版。
                 </p>
 
                 <div className="platform-table" role="table" aria-label="Dear Passengers 各平台发售状态">
                   <div className="platform-head" role="row"><span role="columnheader">平台</span><span role="columnheader">状态</span><span role="columnheader">可靠依据</span></div>
-                  <div role="row"><strong role="cell">Windows PC · Steam</strong><span className="status-confirmed" role="cell">2026 年确认</span><span role="cell">官方 Steam 页面</span></div>
+                  <div role="row"><strong role="cell">Windows PC · Steam</strong><span className="status-confirmed" role="cell">2027 年第一季度</span><span role="cell">官方 Steam 页面</span></div>
                   <div role="row"><strong role="cell">PlayStation 5</strong><span className="status-open" role="cell">未公布</span><span role="cell">没有官方商店页面</span></div>
                   <div role="row"><strong role="cell">Xbox Series X|S</strong><span className="status-open" role="cell">未公布</span><span role="cell">没有官方商店页面</span></div>
                   <div role="row"><strong role="cell">Switch / Switch 2</strong><span className="status-open" role="cell">未公布</span><span role="cell">没有官方商店页面</span></div>
@@ -306,7 +295,7 @@ export default function ChineseReleaseDatePage() {
                 <h2>Dear Passengers 价格公布了吗？</h2>
                 <p>
                   Dear Passengers 目前没有公开售价。Steam 页面没有购买按钮、预购价格、豪华版、捆绑包、首发折扣、
-                  区域价格或人民币价格。也没有 Early Access 标记，因此不能把 2026 发售窗口写成抢先体验时间。
+                  区域价格或人民币价格。也没有 Early Access 标记，因此不能把 2027 年第一季度的发售计划写成抢先体验时间。
                 </p>
                 <p>
                   不同地区的最终价格通常需要商店正式开放后才能核对。根据其他合作游戏猜测一个价格区间可以作为玩家
@@ -323,11 +312,13 @@ export default function ChineseReleaseDatePage() {
                 <span className="kicker">公告时间线</span>
                 <h2>Dear Passengers 发售与试玩时间线</h2>
                 <div className="timeline">
-                  <div><time>7 月 14 日<br />2026</time><p><strong>Dear Passengers 公开亮相。</strong> Steam 页面上线，确认 FLEXUS、Windows PC、2026 年、单人和在线合作。</p></div>
+                  <div><time>7 月 14 日<br />2026</time><p><strong>Dear Passengers 公开亮相。</strong> Steam 页面上线，列出 FLEXUS、Windows PC、单人游戏和在线合作，当时的发售目标是 2026 年。</p></div>
                   <div><time>7 月 15 日<br />2026</time><p><strong>开发者说明试玩计划。</strong> 具名采访提到 Gamescom Demo，并表示之后会推出公开 Demo。</p></div>
                   <div><time>7 月 16 日<br />2026</time><p><strong>FLEXUS 报告愿望单里程碑。</strong> 官方公司渠道称 36 小时达到 70 万愿望单；该数字属于开发者报告，不代表销量。</p></div>
                   <div><time>7 月 17 日<br />2026</time><p><strong>两天达到 100 万愿望单。</strong> FLEXUS 表示游戏进入 Steam 愿望单 Top 25；创始人采访时称约为 120 万，并重申 2026 年目标但不会赶工。</p></div>
-                  <div className="future"><time>下一次<br />更新</time><p><strong>等待可验证变化。</strong> 包括 Demo 日期、公开下载、准确发售日、价格、玩家上限、推荐配置或新平台。</p></div>
+                  <div><time>10 月 2 日<br />2026</time><p><strong><a href="https://store.steampowered.com/news/app/4534960/">开发者答疑</a>。</strong> FLEXUS 确认当前最多 4 人联机，支持双人组队、邀请和房间码，并提到计划开展封闭测试。</p></div>
+                  <div><time>10 月 30 日<br />2026</time><p><strong>万圣节消息。</strong> 这是截至核验时最新的 Steam 公告，未给出具体发售日。</p></div>
+                  <div><time>12 月 27 日<br />2026</time><p><strong>本站核验。</strong> <a href={STEAM_URL}>Steam 商店</a>现标注 2027 年第一季度。此日期仅记录本站查询时间。</p></div>
                 </div>
                 <p>
                   时间线不会为了保持“每日更新”而添加没有变化的条目。下一条记录必须包含日期、原始来源，以及它如何
@@ -349,7 +340,7 @@ export default function ChineseReleaseDatePage() {
                   的分辨率、画质和帧率。
                 </p>
                 <p>
-                  手柄支持、Steam Deck 兼容等级、Mac、Linux、VR、飞行摇杆和按键重映射均未公布。硬件玩家可以阅读
+                  FLEXUS 表示可以重新绑定按键，计划支持手柄，目前没有完整支持 HOTAS 飞行摇杆和油门组合的计划。Steam Deck 兼容等级、Mac、Linux 和 VR 版本尚未公布。硬件玩家可以阅读
                   <Link href="/zh-cn/dear-passengers-system-requirements"> Dear Passengers 配置要求中文指南</Link>，
                   其中分别解释显卡、笔记本、核显、存储、Steam Deck 和语言状态。
                 </p>
@@ -382,12 +373,12 @@ export default function ChineseReleaseDatePage() {
                 <span className="kicker">常见问题</span>
                 <h2>Dear Passengers 发售时间 FAQ</h2>
                 <p>
-                  以下答案根据 2026 年 7 月 19 日可以核验的第一方资料整理。没有公布的内容不会用竞品推测、预告片
+                  以下答案根据 2026 年 12 月 27 日可以核验的第一方资料整理。没有公布的内容不会用竞品推测、预告片
                   截图或玩家愿望补齐。发生正式变化后，本页会更新答案、修改日期和相关内链。
                 </p>
                 <FAQ items={faqs} />
                 <p>
-                  查看<a href={DOU_INTERVIEW_URL} target="_blank" rel="noopener noreferrer">GameDev DOU 创始人采访 ↗</a>
+                  查看<a href={DOU_INTERVIEW_URL} target="_blank" rel="noopener noreferrer">GameDev DOU 创始人采访</a>
                   或英文<Link href="/dear-passengers-developer-flexus" hrefLang="en">开发商专题</Link>了解完整背景。
                 </p>
               </section>
@@ -408,7 +399,7 @@ export default function ChineseReleaseDatePage() {
                   <Link className="button button-ghost" href="/zh-cn/dear-passengers-system-requirements">中文配置要求 →</Link>
                   <Link className="button button-ghost" href="/dear-passengers-news" hrefLang="en">英文新闻 →</Link>
                   <Link className="button button-ghost" href="/de/dear-passengers-release/" hrefLang="de">德语发售指南 →</Link>
-                  <a className="button button-ghost" href={INTERVIEW_URL} target="_blank" rel="noopener noreferrer">开发者采访 ↗</a>
+                  <a className="button button-ghost" href={INTERVIEW_URL} target="_blank" rel="noopener noreferrer">开发者采访</a>
                 </div>
               </section>
             </div>

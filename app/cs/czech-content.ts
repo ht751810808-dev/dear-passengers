@@ -23,7 +23,7 @@ export type CzechGuide = {
   related: string[];
 };
 
-const sharedUnknown = ['Přesné datum vydání a cena', 'Maximální počet hráčů', 'Verze pro konzole', 'Česká lokalizace přímo ve hře'];
+const sharedUnknown = ['Přesné datum vydání a cena', 'Hra ve více než čtyřech', 'Verze pro konzole', 'Česká lokalizace přímo ve hře'];
 
 export const czechGuides: CzechGuide[] = [
   {
@@ -31,18 +31,18 @@ export const czechGuides: CzechGuide[] = [
     title: 'Hra Dear Passengers: co je zač, hratelnost a vydání',
     description: 'Hra Dear Passengers česky: ověřený přehled kooperativního letu, rolí posádky, vydání, dema, PC požadavků a podpory češtiny.',
     eyebrow: 'PŘEHLED HRY · OVĚŘENÁ FAKTA', h1: 'Hra Dear Passengers: co je zač a co už opravdu víme?',
-    intro: 'Hra Dear Passengers je připravovaná kooperativní komedie o posádce katastrofální aerolinky. Český hráč ale v tuto chvíli naráží hlavně na anglické výsledky, neověřené datumy a stránky slibující stažení. Tento přehled proto odděluje údaje ze služby Steam a vyjádření studia FLEXUS od dohadů.',
-    answer: 'Dear Passengers je připravovaná hra studia FLEXUS pro Windows PC ve službě Steam. Posádka vybírá cestující a náklad, pilotuje letadlo, obsluhuje kabinu a řeší fyzikální chaos, počasí a mimořádné události. Steam potvrzuje režim pro jednoho hráče a online kooperaci a uvádí vydání v roce 2026. Přesný den, cena, počet hráčů ani čeština zatím potvrzené nejsou.',
+    intro: 'Hra Dear Passengers je připravovaná kooperativní komedie o posádce katastrofální aerolinky. Český hráč ale v tuto chvíli naráží hlavně na anglické výsledky, neověřená data a stránky slibující stažení. Tento přehled proto odděluje údaje ze služby Steam a vyjádření studia FLEXUS od dohadů.',
+    answer: 'Dear Passengers je připravovaná hra studia FLEXUS pro Windows. Posádka vybírá cestující a náklad, pilotuje letadlo a řeší mimořádné události v kabině. Hrát půjde sólo nebo online až ve čtyřech. Steam uvádí první čtvrtletí roku 2027. Přesný den, cena ani čeština zatím nejsou potvrzené.',
     note: 'Název Dear Passengers je značka hry a nepřekládáme jej jako „Vážení cestující“. Česká část DearPassengers.net je nezávislý redakční průvodce; neznamená to, že hra samotná už podporuje češtinu.',
     heroImage: '/images/hero-bg.webp', heroAlt: 'Oficiální scéna ze hry Dear Passengers pro český přehled',
-    confirmed: ['Vývojářem i vydavatelem je FLEXUS', 'Potvrzenou platformou je Windows PC a obchodem Steam', 'Režim pro jednoho hráče a online kooperace', 'Plánované vydání v roce 2026'], unknown: sharedUnknown,
+    confirmed: ['Vývojářem i vydavatelem je FLEXUS', 'Potvrzenou platformou je Windows PC a obchodem Steam', 'Režim pro jednoho hráče a online kooperace', 'Plánované vydání v prvním čtvrtletí roku 2027'], unknown: sharedUnknown,
     sections: [
       { id: 'o-hre', kicker: 'ZÁKLADNÍ KONCEPT', heading: 'O čem je hra Dear Passengers?', paragraphs: [
         'Hra Dear Passengers staví jeden let na několika propojených povinnostech. Ještě před startem posádka rozhoduje, které cestující a jaký náklad vezme na palubu. Rizikovější volba může přinést vyšší odměnu, ale také více problémů. Po vzletu jeden člen posádky řídí letadlo, zatímco ostatní roznášejí jídlo a pití, hlídají kabinu a snaží se zabránit tomu, aby se drobný problém změnil v katastrofu.',
         'Fyzika propojuje kokpit s kabinou. Turbulence, vzdušné kapsy nebo prudký manévr mohou rozházet zavazadla, cestující i volné předměty. To je potvrzený základ hry Dear Passengers. Neznamená to však automaticky realistický letecký simulátor, licencovaná letadla, kariéru nebo podrobnou ekonomiku; takové systémy FLEXUS dosud nepopsal.'
       ]},
       { id: 'stav', kicker: 'AKTUÁLNÍ STAV', heading: 'Kdy a kde hra Dear Passengers vyjde?', paragraphs: [
-        'Česká karta hry ve službě Steam uvádí pouze rok 2026. Neobsahuje měsíc ani den a hra zatím není dostupná k zakoupení. Potvrzená je verze pro Windows PC. PlayStation, Xbox, Nintendo Switch, macOS ani Linux v oficiálních materiálech potvrzené nejsou.',
+        'Steam změnil plánované vydání na první čtvrtletí roku 2027. Přesný den ani měsíc zatím neuvádí. Hra má vyjít na PC s Windows. Verze pro PlayStation, Xbox, Nintendo Switch, macOS ani Linux studio zatím neoznámilo.',
         'Ve službě Steam lze hru přidat do seznamu přání. Veřejné demo tam zatím není ke stažení. FLEXUS mluvil o plánovaném demu, ale plán není hotový produkt. Bez aktivního tlačítka ve službě Steam nebo přímého odkazu od studia nelze tvrdit, že je testovací verze dostupná.'
       ]},
       { id: 'overeni', kicker: 'JAK SE NESPLÉST', heading: 'Jak poznat správnou hru Dear Passengers?', paragraphs: [
@@ -53,10 +53,10 @@ export const czechGuides: CzechGuide[] = [
     localContext: ['V českém vyhledávání je přirozené spojení „hra Dear Passengers“ nebo otázka „co je Dear Passengers za hru“. Brand zůstává anglicky; slovo „hra“ pouze objasňuje, že nejde o frázi z palubního hlášení.', 'Výraz „letecký simulátor“ může pomoci s orientací, ale bez detailů o letovém modelu je přesnější mluvit o kooperativní hře s pilotováním, fyzikou a obsluhou kabiny.'],
     faqs: [
       { question: 'Co je Dear Passengers za hru?', answer: 'Připravovaná hra FLEXUS o pilotování letadla a práci posádky v chaotické kabině.' },
-      { question: 'Kdy hra Dear Passengers vyjde?', answer: 'Steam uvádí rok 2026, přesné datum zatím zveřejněno nebylo.' },
+      { question: 'Kdy hra Dear Passengers vyjde?', answer: 'Steam uvádí první čtvrtletí roku 2027. Přesné datum zatím neznáme.' },
       { question: 'Na čem půjde Dear Passengers hrát?', answer: 'Potvrzený je pouze Windows PC a obchod Steam.' },
       { question: 'Půjde hrát sólo?', answer: 'Ano, Steam uvádí režim pro jednoho hráče, ale jeho provedení zatím neznáme.' },
-      { question: 'Má hra kooperaci?', answer: 'Ano, online kooperace je potvrzená; maximální počet hráčů zveřejněn nebyl.' },
+      { question: 'Má hra kooperaci?', answer: 'Ano. V online kooperaci mohou podle studia FLEXUS hrát až čtyři lidé.' },
       { question: 'Bude Dear Passengers česky?', answer: 'Aktuální tabulka jazyků ve službě Steam označuje češtinu jako nepodporovanou.' },
     ], related: ['dear-passengers-jak-hrat', 'dear-passengers-datum-vydani', 'dear-passengers-demo', 'dear-passengers-cestina', 'dear-passengers-pocet-hracu'],
   },
@@ -66,10 +66,10 @@ export const czechGuides: CzechGuide[] = [
     description: 'Dear Passengers jak hrát: ověřený herní cyklus, pilot a palubní posádka, sólo, online kooperace a dosud neznámé mechaniky.',
     eyebrow: 'HRATELNOST · BEZ DOMNĚNEK', h1: 'Dear Passengers: jak hrát a co dělá posádka?',
     intro: 'Dotaz „Dear Passengers jak hrát“ může znamenat ovládání letadla, práci v kabině i hraní s přáteli. Oficiální materiály už ukazují základní průběh letu, ale nezveřejnily ovládací schéma, tutoriál, postup kampaní ani přesná pravidla jednotlivých rolí.',
-    answer: 'V Dear Passengers posádka nejprve vybírá cestující a náklad a potom absolvuje let. Jeden hráč může pilotovat, ostatní obsluhují kabinu, chrání náklad a reagují na počasí a fyziku. Režim pro jednoho hráče i online kooperace jsou potvrzené. Přesné ovládání, struktura misí a velikost týmu zatím oznámené nejsou.',
+    answer: 'V Dear Passengers posádka nejdříve vybírá cestující a náklad. Za letu jeden hráč pilotuje a ostatní obsluhují kabinu a řeší problémy s nákladem. Hrát půjde i sólo. V online kooperaci mohou být v jedné skupině až čtyři hráči.',
     note: 'FLEXUS potvrdil, že letadlo půjde přímo ovládat. Z této věty ale nelze odvodit profesionální model letu, podporu leteckého joysticku ani konkrétní hloubku kokpitu.',
     heroImage: '/images/dear-passengers-unity-flight.webp', heroAlt: 'Vývojový záběr letadla Dear Passengers v Unity, nikoli finální rozhraní',
-    confirmed: ['Pilotování letadla', 'Práce v kokpitu i kabině', 'Fyzika cestujících, nákladu a předmětů', 'Sólo a online kooperace'], unknown: ['Rozložení kláves a podpora ovladače', 'Hloubka letového modelu', 'Mise, postup a ukládání', 'Maximální velikost posádky'],
+    confirmed: ['Pilotování letadla', 'Práce v kokpitu i kabině', 'Fyzika cestujících, nákladu a předmětů', 'Sólo a online kooperace'], unknown: ['Výchozí rozložení kláves a seznam ovladačů', 'Hloubka letového modelu', 'Počet misí a ukládání', 'Posádka větší než čtyři lidé'],
     sections: [
       { id: 'prubeh', kicker: 'HERNÍ CYKLUS', heading: 'Jak probíhá let v Dear Passengers?', paragraphs: [
         'Před startem tým vybírá cestující a náklad. Oficiální popis spojuje větší riziko s vyšší odměnou, takže složení letu pravděpodobně ovlivní jeho obtížnost. Zatím však nebylo ukázáno hotové menu zakázek, měna, obchod s vylepšeními ani dlouhodobá kampaň. Tyto prvky proto nelze vydávat za potvrzenou součást hry.',
@@ -81,7 +81,7 @@ export const czechGuides: CzechGuide[] = [
       ]},
       { id: 'rezimy', kicker: 'HERNÍ REŽIMY', heading: 'Jak hrát Dear Passengers sólo a s přáteli?', paragraphs: [
         'Režim pro jednoho hráče je uveden přímo ve službě Steam. Nevíme, zda sólo hráč přepíná stanoviště, dostane pomoc umělé inteligence, nebo hraje upravené mise. Správná odpověď proto zní: sólo je potvrzené, ale způsob obsluhy celé posádky nikoli.',
-        'Online kooperace je také potvrzená. Studio zatím neuvedlo lobby, matchmaking, dedikované servery, možnost připojení během letu, hlasový chat ani lokální kooperaci. Počet postav v traileru není spolehlivý limit. Podrobnosti sleduje stránka [[/cs/dear-passengers-pocet-hracu/|Dear Passengers počet hráčů]].'
+        'FLEXUS potvrdil pozvánky a připojení pomocí kódu. Zmínil také hlasový chat na krátkou vzdálenost. Vyhledávání veřejných her a možnost připojit se za letu zatím nepopsal. Další podrobnosti najdete v přehledu [[/cs/dear-passengers-pocet-hracu/|počtu hráčů]].'
       ]},
     ],
     localContext: ['Čeští hráči hledají „jak hrát“, „jak se hraje“ a „gameplay“. Před vydáním je výraz „návod“ příliš silný, protože neexistuje veřejná finální verze s ověřitelnými postupy.', 'Anglické slovo gameplay je v české herní komunitě běžné, ale nadpis „jak hrát“ lépe odpovídá otázce a umožňuje přirozeně vysvětlit, co je potvrzené a co chybí.'],
@@ -89,24 +89,24 @@ export const czechGuides: CzechGuide[] = [
       { question: 'Jak se hraje Dear Passengers?', answer: 'Tým vybere cestující a náklad, rozdělí pilotování a práci v kabině a během letu reaguje na fyziku, počasí a mimořádné situace.' },
       { question: 'Lze letadlo opravdu pilotovat?', answer: 'Ano, přímé ovládání letadla je potvrzené, přesná hloubka simulace ale ne.' },
       { question: 'Má Dear Passengers singleplayer?', answer: 'Ano, režim pro jednoho hráče je uveden ve službě Steam.' },
-      { question: 'Je ve hře online kooperace?', answer: 'Ano. Přesná velikost týmu a síťové funkce zveřejněné nejsou.' },
-      { question: 'Bude fungovat gamepad?', answer: 'Podpora ovladače zatím potvrzená není.' },
+      { question: 'Je ve hře online kooperace?', answer: 'Ano. Do jedné hry se vejdou až čtyři hráči. Hrát můžete i ve dvojici.' },
+      { question: 'Bude fungovat gamepad?', answer: 'FLEXUS plánuje podporu ovladačů a potvrdil možnost změnit přiřazení kláves. Seznam podporovaných modelů zatím nezveřejnil.' },
     ], related: ['hra-dear-passengers', 'dear-passengers-pocet-hracu', 'dear-passengers-systemove-pozadavky', 'dear-passengers-demo'],
   },
   {
     slug: 'dear-passengers-pocet-hracu', englishPath: '/dear-passengers-player-count/', keyword: 'Dear Passengers počet hráčů',
-    title: 'Dear Passengers počet hráčů: kooperace a sólo',
-    description: 'Kolik hráčů má Dear Passengers? Steam potvrzuje singleplayer a online kooperaci, ale maximální počet hráčů zatím FLEXUS neuvedl.',
+    title: 'Dear Passengers: počet hráčů, sólo a kooperace až ve čtyřech',
+    description: 'Dear Passengers si zahrajete sami nebo online až ve čtyřech. FLEXUS popsal pozvánky, kódy pro připojení a hru ve dvojici.',
     eyebrow: 'POČET HRÁČŮ · OVĚŘENÝ STAV', h1: 'Dear Passengers: pro kolik hráčů hra je?',
-    intro: 'Otázka „Dear Passengers pro kolik hráčů“ zatím nemá číselnou odpověď. Trailer ukazuje více členů posádky, ale počet postav v sestříhané scéně není potvrzený limit lobby. Jisté jsou pouze režimy uvedené na oficiální kartě hry.',
-    answer: 'Steam potvrzuje v Dear Passengers režim pro jednoho hráče a online kooperaci. FLEXUS zatím nezveřejnil minimum ani maximum členů posádky, lokální kooperaci, cross-play ani fungování serverů. Jakékoli konkrétní číslo je proto v tuto chvíli odhad, ne oficiální údaj.',
-    note: 'Počet viditelných postav v traileru používáme jen jako pozorování scény. Nezaměňujeme jej za technický limit hráčů.',
-    heroImage: '/images/hero-bg.webp', heroAlt: 'Posádka ve scéně Dear Passengers bez tvrzení o maximálním počtu hráčů',
-    confirmed: ['Režim pro jednoho hráče', 'Online kooperace s přáteli', 'Společné úkoly v kokpitu a kabině'], unknown: ['Minimální a maximální počet hráčů', 'Lokální kooperace a split-screen', 'Cross-play', 'Matchmaking a dedikované servery'],
+    intro: 'Do jedné hry Dear Passengers se vejdou až čtyři hráči včetně toho, kdo místnost založil. Nemusíte ale sehnat celou čtveřici. FLEXUS počítá i s dvojicemi a Steam uvádí také režim pro jednoho hráče.',
+    answer: 'Současný limit jsou čtyři lidé v jedné online hře. Přátele můžete pozvat nebo jim poslat kód místnosti. Studio zvažuje větší skupiny, ale pro vydání hry je zatím neslíbilo.',
+    note: 'Počet hráčů uvedlo studio FLEXUS v odpovědích na dotazy hráčů 2. října 2026. Lokální kooperaci ani hraní napříč platformami zatím nepotvrdilo.',
+    heroImage: '/images/hero-bg.webp', heroAlt: 'Posádka ve scéně Dear Passengers při práci v kabině',
+    confirmed: ['Režim pro jednoho hráče', 'Online kooperace až ve čtyřech', 'Společné úkoly v kokpitu a kabině'], unknown: ['Skupiny nad čtyři hráče', 'Lokální kooperace a split-screen', 'Cross-play', 'Matchmaking a dedikované servery'],
     sections: [
       { id: 'co-vime', kicker: 'POTVRZENÉ REŽIMY', heading: 'Co Steam říká o počtu hráčů?', paragraphs: [
-        'V části Funkce uvádí česká stránka Steamu „Režim pro jednoho hráče“ a „Online kooperace“. To potvrzuje možnost hrát sólo i s dalšími lidmi přes internet. Neurčuje to však počet míst v lobby. Označení „pro více hráčů“ mezi komunitními značkami také není technická specifikace.',
-        'Oficiální popis používá formulaci o hráči a jeho přátelích a rozděluje práci mezi pilota a ostatní členy posádky. Z toho lze bezpečně vyvodit týmovou strukturu, nikoli pevné číslo. Dokud se číslo neobjeví u funkce Steamu nebo v přímém oznámení FLEXUS, zůstává neznámé.'
+        'V části Funkce na Steamu najdete režim pro jednoho hráče a online kooperaci. Počet míst v online hře upřesnilo studio FLEXUS v odpovědích z 2. října.',
+        'Ve dvojici může jeden hráč pilotovat a druhý se věnovat cestujícím. Ve čtyřech lze práci rozdělit i mezi obsluhu kabiny a zabezpečení nákladu. Jde o příklady rozdělení úkolů, nikoli povinné třídy postav.'
       ]},
       { id: 'solo', kicker: 'JEDEN HRÁČ', heading: 'Jak může fungovat Dear Passengers pro jednoho hráče?', paragraphs: [
         'Singleplayer je potvrzen, ale studio neukázalo, jak jediný člověk zvládne pilotování a kabinu. Možností je přepínání stanovišť, umělá inteligence, pauza nebo odlišně navržené mise. Žádnou z těchto variant však dnes nelze označit za oficiální.',
@@ -114,12 +114,12 @@ export const czechGuides: CzechGuide[] = [
       ]},
       { id: 'sit', kicker: 'ONLINE FUNKCE', heading: 'Je potvrzen cross-play nebo lokální kooperace?', paragraphs: [
         'Ne. Potvrzená je pouze online kooperace na Windows PC. PlayStation, Xbox a Switch zatím potvrzené nejsou, takže ani cross-play mezi platformami nelze očekávat jako jistotu. Steam Remote Play Together, split-screen a hraní na jednom počítači nejsou uvedeny.',
-        'Stejně chybí informace o veřejných lobby, pozvánkách, pozdním připojení, ukládání postupu hosta a hlasovém chatu. Tyto otázky mají vlastní síťový význam a neměly by být domýšleny z komediálního traileru.'
+        'FLEXUS popsal připojení přes pozvánku či kód a zmínil hlasovou komunikaci na krátkou vzdálenost. Zatím nevíme, jak bude fungovat vyhledávání veřejných her, připojení během letu nebo ukládání postupu hostů.'
       ]},
     ],
-    localContext: ['V češtině se přirozeně hledá „pro kolik hráčů“, „počet hráčů“ a „kolik lidí může hrát“. Stránka používá všechny tři formulace, ale nesnaží se chybějící číslo nahrazovat odhadem.', 'Termín „multiplayer“ je běžný, zatímco oficiální české rozhraní Steamu používá „online kooperace“. Právě tento výraz nejpřesněji popisuje potvrzenou funkci.'],
+    localContext: ['Pokud vás je pět, počítejte s tím, že se podle současných pravidel všichni do jedné místnosti nevejdete.', 'Chcete-li hrát ve dvou na jednom počítači, vyčkejte na další vyjádření studia. Online kooperace sama o sobě neznamená podporu rozdělené obrazovky.'],
     faqs: [
-      { question: 'Pro kolik hráčů je Dear Passengers?', answer: 'Přesný počet zatím nebyl oznámen.' },
+      { question: 'Pro kolik hráčů je Dear Passengers?', answer: 'Hrát můžete sami nebo online až ve čtyřech. FLEXUS výslovně zmínil i hru ve dvojici.' },
       { question: 'Lze Dear Passengers hrát sólo?', answer: 'Ano, Steam potvrzuje režim pro jednoho hráče.' },
       { question: 'Má Dear Passengers online kooperaci?', answer: 'Ano, online kooperace je uvedena jako oficiální funkce.' },
       { question: 'Bude split-screen?', answer: 'Lokální kooperace ani rozdělená obrazovka nejsou potvrzené.' },
@@ -128,21 +128,21 @@ export const czechGuides: CzechGuide[] = [
   },
   {
     slug: 'dear-passengers-datum-vydani', englishPath: '/dear-passengers-release-date/', keyword: 'Dear Passengers datum vydání',
-    title: 'Dear Passengers datum vydání: potvrzený rok 2026',
-    description: 'Dear Passengers datum vydání: Steam potvrzuje rok 2026, ale přesný den, cena, předběžný přístup ani konzolové verze oznámené nejsou.',
-    eyebrow: 'DATUM VYDÁNÍ · STAV 2026', h1: 'Kdy vyjde Dear Passengers?',
-    intro: 'Datum vydání Dear Passengers patří v Česku k nejsilnějším dotazům, ale oficiální odpověď je zatím širší než konkrétní den. Steam i vyjádření studia mluví o roce 2026. Jakýkoli přesný den bez odkazu na FLEXUS je spekulace nebo technická zástupná hodnota obchodu.',
-    answer: 'Dear Passengers má podle oficiální stránky ve službě Steam vyjít v roce 2026. Přesný den ani měsíc zveřejněn nebyl. Hra zatím není dostupná k zakoupení, cena není uvedena a předběžný přístup nebyl potvrzen. FLEXUS uvedl, že chce vydat kvalitně připravenou verzi a nechce datum uspěchat.',
-    note: 'Datum kontrolujeme přímo na české verzi karty Steam. Rok 2026 je potvrzený; konkrétní den se za potvrzený považuje až po oznámení studia nebo změně oficiálního pole vydání.',
-    heroImage: '/images/release-date.webp', heroAlt: 'Oficiální vizuál Dear Passengers k českému přehledu data vydání',
-    confirmed: ['Okno vydání: 2026', 'Windows PC ve službě Steam', 'Hru lze přidat do seznamu přání'], unknown: ['Přesný den a měsíc', 'Cena v eurech nebo korunách', 'Předběžný přístup', 'Datum případných konzolových verzí'],
+    title: 'Dear Passengers: datum vydání v prvním čtvrtletí 2027',
+    description: 'Steam posunul plánované vydání Dear Passengers na první čtvrtletí 2027. Co se ví o přesném datu, ceně, demu a verzích pro konzole?',
+    eyebrow: 'DATUM VYDÁNÍ · 1. ČTVRTLETÍ 2027', h1: 'Kdy vyjde Dear Passengers?',
+    intro: 'Původní termín pro rok 2026 už neplatí. Steam nyní uvádí první čtvrtletí roku 2027. Hra má tedy vyjít mezi lednem a březnem.',
+    answer: 'Dear Passengers má vyjít v prvním čtvrtletí roku 2027 na PC s Windows přes Steam. FLEXUS zatím neoznámil konkrétní měsíc, den ani cenu. Hru můžete přidat do seznamu přání, koupit ji zatím nelze.',
+    note: 'Údaj na Steamu jsme ověřili 27. prosince 2026. Jde o datum naší kontroly. Samotná stránka neuvádí, kdy se termín změnil ani proč.',
+    heroImage: '/images/hero-bg.webp', heroAlt: 'Ilustrace letadla a posádky ke hře Dear Passengers',
+    confirmed: ['První čtvrtletí 2027', 'Windows PC ve službě Steam', 'Hru lze přidat do seznamu přání'], unknown: ['Přesný den a měsíc', 'Cena v eurech nebo korunách', 'Předběžný přístup', 'Datum případných konzolových verzí'],
     sections: [
       { id: 'oficialni', kicker: 'STRUČNÁ ODPOVĚĎ', heading: 'Jaké je oficiální datum vydání Dear Passengers?', paragraphs: [
-        'Na kartě hry je uvedeno „Plánované datum vydání: 2026“. Stejné roční okno je v poli Datum vydání. Neexistuje veřejně potvrzený měsíc ani den. Zobrazení 31. prosince na jiné databázi bývá technická výplň a samo o sobě není oznámením studia.',
-        'V přímém rozhovoru FLEXUS uvedl jako orientaci tento rok, ale zároveň zdůraznil, že nechce vydat nedokončenou hru jen kvůli rychlosti. To potvrzuje záměr pro rok 2026, nikoli záruku konkrétního termínu. Pokud se plán změní, přednost má novější oficiální zdroj.'
+        'Anglická zkratka Q1 2027 označuje leden až březen. Poslední den čtvrtletí není automaticky datem vydání. Totéž platilo pro údaj 31. prosince v některých databázích.',
+        'V červencovém rozhovoru studio mluvilo o původním plánu. Pro dnešní odhad, kdy si hru budete moci zahrát, je rozhodující novější údaj přímo na Steamu.'
       ]},
       { id: 'pred-vydanim', kicker: 'CO BUDE PŘED VYDÁNÍM', heading: 'Vyjde před hrou demo nebo předběžný přístup?', paragraphs: [
-        'Studio veřejně mluvilo o demu, které má předcházet vydání. Veřejná verze však zatím není na Steamu dostupná. Plánované demo nelze zaměňovat s uzavřeným buildem pro akci, média nebo tvůrce obsahu.',
+        'FLEXUS v říjnu uvedl, že před vydáním plánuje uzavřené testy. Podrobnosti mají zájemci sledovat na Discordu. Na Steamu zatím není veřejné demo ani otevřená registrace do testu.',
         'Předběžný přístup není na kartě uveden. Dokud Steam nezobrazí označení Early Access nebo FLEXUS neoznámí konkrétní plán, není správné slibovat placený předčasný vstup. Aktuální kontrolu vede [[/cs/dear-passengers-demo/|česká stránka o demu]].'
       ]},
       { id: 'platformy', kicker: 'PLATFORMY A CENA', heading: 'Vyjde Dear Passengers na PS5, Xboxu nebo Switchi?', paragraphs: [
@@ -150,10 +150,10 @@ export const czechGuides: CzechGuide[] = [
         'Cena není zveřejněna. Komunitní značka Free to play není cenové rozhodnutí vydavatele a nelze z ní odvodit, že hra bude zdarma. Samostatná stránka [[/cs/cena-dear-passengers/|cena hry Dear Passengers]] kontroluje částku, koruny, edice a slevy podle oficiální karty Steam.'
       ]},
     ],
-    localContext: ['Čeština používá „datum vydání“ nebo neformální „kdy vyjde“. Anglické release date je mezi hráči srozumitelné, ale český dotaz bývá přesnější a má jasnou odpověď.', 'Datum zapisujeme jako 8. 8. 2026 s mezerami po tečkách, což odpovídá běžné české typografii. U zatím neznámého termínu však žádný umělý den nevytváříme.'],
+    localContext: ['Přidáte-li si hru do seznamu přání na Steamu, můžete dostat upozornění na vydání.', 'Čas odemčení hry pro české hráče zatím není znám. Termín vydání plné verze také neurčuje datum případného dema.'],
     faqs: [
-      { question: 'Kdy vyjde Dear Passengers?', answer: 'Oficiálně v roce 2026; měsíc a den zatím oznámené nejsou.' },
-      { question: 'Je datum 31. prosince 2026 potvrzené?', answer: 'Ne. Bez potvrzení FLEXUS jde pravděpodobně o zástupné datum.' },
+      { question: 'Kdy vyjde Dear Passengers?', answer: 'Podle Steamu v prvním čtvrtletí roku 2027. Přesný měsíc ani den zatím studio neoznámilo.' },
+      { question: 'Je datum 31. prosince 2026 potvrzené?', answer: 'Ne. Steam už uvádí první čtvrtletí roku 2027.' },
       { question: 'Kolik bude Dear Passengers stát?', answer: 'Cena zatím zveřejněna nebyla.' },
       { question: 'Vyjde hra v předběžném přístupu?', answer: 'Early Access potvrzen není.' },
       { question: 'Vyjde hra na PS5 nebo Xboxu?', answer: 'Konzolové verze zatím potvrzené nejsou.' },
@@ -161,19 +161,19 @@ export const czechGuides: CzechGuide[] = [
   },
   {
     slug: 'dear-passengers-demo', englishPath: '/dear-passengers-demo/', keyword: 'Dear Passengers demo',
-    modifiedDate: '2026-08-29', verifiedDate: '29. 8. 2026',
+    modifiedDate: '2026-12-27', verifiedDate: '27. 12. 2026',
     title: 'Dear Passengers demo: je už dostupné ke stažení?',
-    description: 'Dear Passengers demo zatím není veřejně ke stažení na Steamu. Zde je potvrzený plán dema, jak poznat oficiální build a čemu se vyhnout.',
+    description: 'Veřejné demo Dear Passengers zatím na Steamu není. FLEXUS plánuje uzavřené testy a doporučuje sledovat oznámení na Discordu.',
     eyebrow: 'DEMO · AKTUÁLNÍ DOSTUPNOST', h1: 'Je Dear Passengers demo už dostupné?',
-    intro: 'Hledání „Dear Passengers demo“ často vede k videím, neoficiálním souborům nebo stránkám, které zaměňují účast studia na akci za veřejné stažení. Účast FLEXUS na Gamescom 2026 je potvrzena, ale předvedení buildu Dear Passengers ani veřejný hands-on potvrzeny nejsou.',
-    answer: 'K 29. 8. 2026 není veřejné demo Dear Passengers ani Steam Playtest dostupný. FLEXUS se účastní Gamescom 2026 a dříve uvedl, že veřejné demo plánuje, ale přesný termín nezveřejnil. Primární zdroj nepotvrzuje, že byl na výstavě předveden build hry nebo že si jej mohli zahrát běžní návštěvníci.',
+    intro: 'Steam zatím nenabízí veřejné demo Dear Passengers ani otevřenou registraci do testu. Studio plánuje uzavřené testy před vydáním a doporučuje sledovat Discord.',
+    answer: 'Při kontrole 27. 12. 2026 bylo možné hru jen přidat do seznamu přání. První čtvrtletí roku 2027 se týká vydání plné verze. Datum veřejného dema studio nesdělilo.',
     note: 'Pravidelně kontrolujeme Steam App ID 4534960 a oznámení FLEXUS. Účast studia na akci, interní build nebo přístup pro tvůrce není automaticky veřejné demo ani potvrzený veřejný hands-on.',
     heroImage: '/images/dear-passengers-unity-flight.webp', heroAlt: 'Vývojový záběr Dear Passengers u českého přehledu dostupnosti dema',
-    confirmed: ['Účast FLEXUS na Gamescom 2026', 'Steam nenabízí veřejné demo ani Playtest', 'FLEXUS dříve uvedl, že veřejné demo plánuje'], unknown: ['Předvedení buildu Dear Passengers na Gamescom', 'Veřejný hands-on na výstavě', 'Datum, délka a obsah ukázky', 'Režimy a požadavky testovací verze'],
+    confirmed: ['Účast FLEXUS na Gamescom 2026', 'Steam nenabízí veřejné demo ani Playtest', 'FLEXUS plánuje uzavřené testy'], unknown: ['Předvedení buildu Dear Passengers na Gamescom', 'Veřejný hands-on na výstavě', 'Datum, délka a obsah ukázky', 'Režimy a požadavky testovací verze'],
     sections: [
       { id: 'stav', kicker: 'STAV NA STEAMU', heading: 'Kde bude oficiální Dear Passengers demo?', paragraphs: [
-        'Nejbezpečnější místo je oficiální karta Dear Passengers ve službě Steam. Veřejné demo se obvykle zobrazí jako samostatné tlačítko pro instalaci nebo propojená aplikace. Aktuální česká karta pouze oznamuje plánované vydání v roce 2026 a nabízí seznam přání.',
-        'Poslední samostatná zpráva o Dear Passengers na Steamu je stále z 31. července: FLEXUS v ní uvedl dva miliony přidání do seznamu přání a přípravu gameplay videa. Jde o údaj vývojáře o wishlistech, nikoli o prodeje. Veřejné demo, Playtest ani přístupový odkaz oznámeny nebyly. Účast FLEXUS na Gamescom je potvrzena, ale předvedení hry a přístup veřejnosti nikoli.'
+        'Nejbezpečnější místo je oficiální karta Dear Passengers ve službě Steam. Veřejné demo se obvykle zobrazí jako samostatné tlačítko pro instalaci nebo propojená aplikace. Aktuální česká karta pouze oznamuje plánované vydání v prvním čtvrtletí roku 2027 a nabízí seznam přání.',
+        'V odpovědích z 2. října FLEXUS popsal záměr uspořádat uzavřené testy. Zatím poslední zpráva na Steamu, halloweenský pozdrav z 30. října, neobsahuje odkaz k registraci. Gamescom skončil v srpnu. Samotná účast studia nezaručuje přístup k demu.'
       ]},
       { id: 'bezpecnost', kicker: 'BEZPEČNÉ OVĚŘENÍ', heading: 'Jak poznat pravé demo Dear Passengers?', paragraphs: [
         'Ověřte doménu store.steampowered.com, App ID 4534960 a vývojáře FLEXUS. Odkaz sdílený z oficiálního profilu studia může být další důkaz. Instalační archiv z úložiště, zkrácený odkaz nebo stránka požadující vypnutí antiviru důkazem není.',
@@ -187,7 +187,7 @@ export const czechGuides: CzechGuide[] = [
     localContext: ['Čeští hráči používají „demo“, „demoverze“ i „ukázka“. Steam běžně pracuje s výrazem demo, proto jej zachováváme jako hlavní termín.', 'Slovo „ke stažení“ neznamená, že soubor existuje. Na stránce vždy stojí aktuální dostupnost hned v první odpovědi, aby nadpis nevytvářel falešný příslib.'],
     faqs: [
       { question: 'Je Dear Passengers demo ke stažení?', answer: 'Ne, veřejné demo zatím není na oficiální kartě Steam dostupné.' },
-      { question: 'Bude demo vydáno?', answer: 'FLEXUS demo plánuje, ale přesný veřejný termín neuvedl.' },
+      { question: 'Bude demo vydáno?', answer: 'Studio mluvilo o veřejné ukázce a později také o uzavřených testech. Datum veřejného dema neoznámilo.' },
       { question: 'Bylo Dear Passengers hratelné na Gamescom?', answer: 'Účast FLEXUS je potvrzena, ale předvedení buildu Dear Passengers ani veřejný hands-on potvrzeny nejsou.' },
       { question: 'Bude demo zdarma?', answer: 'Cena ani podmínky ukázky nebyly oznámeny, takže u Dear Passengers není bezplatný přístup potvrzen.' },
       { question: 'Půjde demo hrát online?', answer: 'Obsah a režimy dema zatím nejsou popsané.' },
@@ -203,11 +203,11 @@ export const czechGuides: CzechGuide[] = [
     answer: 'Dear Passengers zatím nelze oficiálně stáhnout. Potvrzeným obchodem je Steam, kde lze hru pouze přidat do seznamu přání. Až bude vydána plná verze nebo veřejné demo, bezpečná instalace povede přes oficiální kartu App ID 4534960. Tento web žádné instalační soubory neposkytuje.',
     note: 'Stránka odpovídá na bezpečnostní záměr českého dotazu a nevytváří falešné tlačítko „Download“. Vždy odděluje budoucí oficiální cestu od dnešní dostupnosti.',
     heroImage: '/images/dear-passengers-download-safety.webp', heroAlt: 'Redakční ilustrace bezpečné cesty ke stažení Dear Passengers',
-    confirmed: ['Oficiální karta Steam App ID 4534960', 'Vývojář a vydavatel FLEXUS', 'Plánované vydání v roce 2026'], unknown: ['Datum zahájení stahování', 'Cena plné verze', 'Předběžné načtení', 'Další oficiální obchody'],
+    confirmed: ['Oficiální karta Steam App ID 4534960', 'Vývojář a vydavatel FLEXUS', 'Plánované vydání v prvním čtvrtletí roku 2027'], unknown: ['Datum zahájení stahování', 'Cena plné verze', 'Předběžné načtení', 'Další oficiální obchody'],
     sections: [
       { id: 'dnes', kicker: 'DOSTUPNOST DNES', heading: 'Lze Dear Passengers stáhnout už nyní?', paragraphs: [
         'Ne. Česká karta Steamu uvádí, že hra prozatím není dostupná, a nabízí přidání do seznamu přání. Neobsahuje tlačítko nákupu, instalace ani veřejného dema. To je rozhodující stav bez ohledu na to, co tvrdí neoficiální katalog.',
-        'FLEXUS plánuje vydání v roce 2026 a mluvil o demu. Dokud se na oficiálním zdroji neobjeví instalace, žádný web nemůže legitimně nabízet finální PC verzi. Časový stav dema sledujeme zvlášť, aby se plán nezaměnil za dostupný soubor.'
+        'Podle Steamu má hra vyjít v prvním čtvrtletí roku 2027. Do té doby sledujte přímo kartu hry a případné oznámení veřejné demoverze. Samotný plán testů není odkazem ke stažení.'
       ]},
       { id: 'postup', kicker: 'BEZPEČNÝ POSTUP', heading: 'Jak Dear Passengers stáhnout po vydání?', paragraphs: [
         'Otevřete Steam, zkontrolujte název Dear Passengers, studio FLEXUS a App ID 4534960. Po vydání použijte přímo tlačítko obchodu. U dema platí stejný postup: instalace musí být propojena s oficiální kartou nebo oznámením studia.',
@@ -276,7 +276,7 @@ export const czechGuides: CzechGuide[] = [
         'Sloupce pro plný zvuk a titulky nejsou u těchto jazyků označené. To neznamená, že hra neobsahuje žádný text nebo hlas; znamená to pouze, že Steam dnes potvrzuje rozhraní a neposkytuje další jazykovou specifikaci. U češtiny není potvrzena ani tato základní podpora.'
       ]},
       { id: 'zmena', kicker: 'MOŽNÁ ZMĚNA', heading: 'Může čeština do Dear Passengers ještě přibýt?', paragraphs: [
-        'Ano, tabulka se může během vývoje změnit. Hra má vyjít v roce 2026 a studio může přidat další jazyky. Zatím však neexistuje veřejný slib české lokalizace, takže budoucí možnost nelze psát jako oznámenou funkci.',
+        'Ano, tabulka se může během vývoje změnit. Hra má vyjít v prvním čtvrtletí roku 2027 a studio může přidat další jazyky. Zatím však neexistuje veřejný slib české lokalizace, takže budoucí možnost nelze psát jako oznámenou funkci.',
         'Nejspolehlivější je přidat hru do seznamu přání a po oznámení dema nebo data vydání zkontrolovat tabulku znovu. Pokud FLEXUS češtinu potvrdí, tato stránka doplní typ podpory — menu, titulky nebo zvuk — a datum ověření.'
       ]},
       { id: 'nazev', kicker: 'MÍSTNÍ VÝZNAM', heading: 'Překládá se název Dear Passengers do češtiny?', paragraphs: [
@@ -298,25 +298,25 @@ export const czechGuides: CzechGuide[] = [
 export const czechHomeGuide: CzechGuide = {
   slug: '', englishPath: '/', keyword: 'Dear Passengers',
   title: 'Dear Passengers česky: hra, vydání, demo a čeština',
-  description: 'Nezávislý český průvodce Dear Passengers: co je potvrzené o hratelnosti, vydání 2026, demu, kooperaci, požadavcích a podpoře češtiny.',
-  eyebrow: 'ČESKÝ PRŮVODCE · OVĚŘENO 8. 8. 2026', h1: 'Dear Passengers česky: ověřený průvodce hrou',
-  intro: 'Dear Passengers zaujal české hráče dříve, než má přesné datum vydání nebo veřejné demo. Místo překladu marketingových vět proto tento český rozcestník odpovídá na místní otázky: kdy hra vyjde, pro kolik je hráčů, zda půjde stáhnout demo, jaký počítač potřebuje a jestli bude podporovat češtinu.',
-  answer: 'Dear Passengers je připravovaná hra FLEXUS pro Windows PC, která kombinuje pilotování, práci palubní posádky, online kooperaci a fyzikální chaos v kabině. Steam uvádí vydání v roce 2026, singleplayer a online kooperaci. Přesné datum, cena, počet hráčů a česká lokalizace zatím oznámené nejsou; veřejné demo není ke stažení.',
+  description: 'Český průvodce Dear Passengers. Vydání na PC se plánuje na první čtvrtletí roku 2027. Ověřte si dostupnost dema, češtiny i kooperace až ve čtyřech.',
+  eyebrow: 'ČESKÝ PRŮVODCE · OVĚŘENO 27. 12. 2026', h1: 'Dear Passengers česky: ověřený průvodce hrou',
+  intro: 'V Dear Passengers se staráte o letadlo, cestující a neklidný náklad. Hrát půjde sólo i s přáteli. Steam posunul plánované vydání na první čtvrtletí roku 2027.',
+  answer: 'Dear Passengers od studia FLEXUS má vyjít na PC s Windows mezi lednem a březnem 2027. Online si mohou zahrát až čtyři lidé. Přesné datum, cena ani česká lokalizace zatím nejsou potvrzené.',
   note: 'DearPassengers.net není spojen se studiem FLEXUS, Valve ani Steamem. Časově citlivé údaje kontrolujeme proti české kartě Steam a přímým vyjádřením vývojáře; neověřené části označujeme jako neznámé.',
   heroImage: '/images/hero-bg.webp', heroAlt: 'Oficiální kabinová scéna Dear Passengers pro český herní průvodce',
-  confirmed: ['FLEXUS vyvíjí a vydává hru', 'Windows PC a Steam', 'Rok vydání 2026', 'Singleplayer a online kooperace'], unknown: sharedUnknown,
+  confirmed: ['FLEXUS vyvíjí a vydává hru', 'Windows PC a Steam', 'První čtvrtletí roku 2027', 'Singleplayer a online kooperace až ve čtyřech'], unknown: sharedUnknown,
   sections: [
     { id: 'rychly-prehled', kicker: 'RYCHLÝ PŘEHLED', heading: 'Co je Dear Passengers?', paragraphs: [
       'Dear Passengers je hra o posádce „nejhorší aerolinky na světě“. Jeden člověk řídí letadlo, ostatní udržují kabinu v chodu, obsluhují cestující a řeší problémový náklad. Počasí, turbulence, vzdušné kapsy a fyzika mohou proměnit běžný let v řetězec komediálních nehod.',
-      'Oficiální karta potvrzuje režim pro jednoho hráče a online kooperaci. Neuvádí však přesný limit týmu. Hra je z pohledu první osoby a kombinuje akční, dobrodružné a nezávislé prvky. Komunitní značky pomáhají s orientací, ale funkce a cenu potvrzuje pouze vývojářská část obchodu.'
+      'Na Steamu najdete režim pro jednoho hráče a online kooperaci. FLEXUS v říjnu potvrdil, že mohou hrát až čtyři lidé včetně zakladatele místnosti. Přátele lze pozvat nebo jim poslat kód.'
     ]},
     { id: 'nejhledanejsi', kicker: 'ČESKÉ VYHLEDÁVÁNÍ', heading: 'Co čeští hráči o Dear Passengers hledají?', paragraphs: [
-      'Data českého trhu ukazují zájem o datum vydání, demo, základní popis, počet hráčů i dotaz [[/cs/cena-dear-passengers/|cena hry Dear Passengers]]. Každá stránka má vlastní úkol a krátkou odpověď před podrobnostmi; není užitečné překládat desítky anglických článků, pokud by opakovaly stejný stav.',
+      'Než se s přáteli domluvíte na společném hraní, ověřte si [[/cs/dear-passengers-pocet-hracu/|počet hráčů]] a systémové požadavky. [[/cs/cena-dear-passengers/|Cena hry Dear Passengers]] zatím zveřejněna nebyla.',
       'Místní potřebu doplňuje otázka češtiny. Česká karta Steamu výslovně uvádí, že čeština není podporována, a samotný popis hry zůstává anglicky. Tento web nabízí české vysvětlení, ale nepředstírá, že tím vznikla lokalizace hry.'
     ]},
     { id: 'stav-vydani', kicker: 'VYDÁNÍ A DEMO', heading: 'Kdy vyjde Dear Passengers a bude demo?', paragraphs: [
-      'Potvrzené okno vydání je rok 2026. Přesný měsíc a den chybí. FLEXUS v rozhovoru uvedl, že nechce uspěchat nedokončenou verzi. Na Steamu zatím není cena, nákup ani Early Access. Hru lze pouze přidat do seznamu přání.',
-      'Studio veřejně počítá s demem, ale veřejná ukázka dnes není dostupná. Samostatný přehled [[/cs/dear-passengers-demo/|Dear Passengers demo]] vysvětluje rozdíl mezi plánem, verzí pro akci a skutečným tlačítkem ke stažení. [[/cs/dear-passengers-datum-vydani/|Datum vydání]] sledujeme bez zástupných termínů.'
+      'Steam uvádí první čtvrtletí roku 2027. Přesný měsíc a den chybí. Hru si můžete přidat do seznamu přání. Prodej ani předběžný přístup zatím nejsou otevřené.',
+      'FLEXUS plánuje uzavřené testy a doporučuje sledovat Discord. [[/cs/dear-passengers-demo/|Veřejné demo]] zatím není ke stažení. [[/cs/dear-passengers-datum-vydani/|Datum vydání]] platí pro plnou verzi.'
     ]},
     { id: 'bezpecny-start', kicker: 'PRAKTICKÁ KONTROLA', heading: 'Co udělat před vydáním?', paragraphs: [
       'Přidejte si správnou kartu Steam App ID 4534960 do seznamu přání. Pokud chcete posoudit počítač, porovnejte minimální požadavky: Windows 10 64-bit, Core i5 na 2,5 GHz nebo ekvivalent, 8 GB RAM, GTX 1060 či RX 6600 XT, DirectX 12 a 4 GB místa. Doporučená sestava zveřejněná není.',
@@ -326,9 +326,9 @@ export const czechHomeGuide: CzechGuide = {
   localContext: ['Brand Dear Passengers ponecháváme v angličtině. V češtině kolem něj přirozeně stavíme otázky „kdy vyjde“, „pro kolik hráčů“, „bude česky“ a „kde stáhnout demo“.', 'Tón je věcný a tyká pouze nepřímo. U technických a bezpečnostních odpovědí používáme jasné rozkazy, u neoznámených funkcí podmiňovací způsob a viditelné označení nejistoty.'],
   faqs: [
     { question: 'Co je Dear Passengers?', answer: 'Připravovaná PC hra FLEXUS o pilotovi a palubní posádce, kteří společně zvládají cestující, náklad, počasí a fyzikální chaos.' },
-    { question: 'Kdy Dear Passengers vyjde?', answer: 'Steam uvádí rok 2026; přesný termín nebyl oznámen.' },
+    { question: 'Kdy Dear Passengers vyjde?', answer: 'Steam uvádí první čtvrtletí roku 2027. Přesný termín nebyl oznámen.' },
     { question: 'Je k dispozici demo?', answer: 'Veřejné demo zatím na Steamu dostupné není, i když jej studio plánuje.' },
-    { question: 'Pro kolik hráčů hra je?', answer: 'Singleplayer a online kooperace jsou potvrzené, přesný limit hráčů ne.' },
+    { question: 'Pro kolik hráčů hra je?', answer: 'Hrát můžete sami nebo online až ve čtyřech.' },
     { question: 'Bude hra v češtině?', answer: 'Aktuálně ne: Steam označuje češtinu jako nepodporovanou.' },
     { question: 'Kde lze Dear Passengers stáhnout?', answer: 'Zatím nikde. Po vydání používejte pouze oficiální kartu ve službě Steam.' },
   ], related: ['hra-dear-passengers', 'dear-passengers-datum-vydani', 'dear-passengers-demo', 'dear-passengers-cestina'],

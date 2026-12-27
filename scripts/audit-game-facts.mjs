@@ -113,6 +113,14 @@ requireDate(board?.revision, 'statusBoard.revision');
 requireDate(board?.lastVerifiedAt, 'statusBoard.lastVerifiedAt');
 if (board?.revision > board?.lastVerifiedAt) fail('statusBoard.revision cannot be later than lastVerifiedAt');
 
+const releaseCard = board?.cards?.find((card) => card.factIds?.includes('release.window'));
+if (releaseCard?.value !== facts['release.window']?.shortValue) {
+  fail('The homepage release card must match the verified Steam release window');
+}
+if (board?.lastVerifiedAt < facts['release.window']?.verifiedAt) {
+  fail('The homepage briefing predates the latest Steam window check');
+}
+
 const cardCodes = new Set();
 for (const [index, card] of (board?.cards ?? []).entries()) {
   if (cardCodes.has(card.code)) fail(`statusBoard card code ${card.code} is duplicated`);

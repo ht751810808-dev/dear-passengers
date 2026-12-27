@@ -15,7 +15,7 @@ export const metadata: Metadata = {
   title: { absolute: 'Dear Passengers Player Count: Multiplayer & Solo Guide' },
   description:
     'Check the Dear Passengers player count, online co-op and solo support, plus split screen, crossplay, controllers, voice chat, VR, and lobby status today.',
-  alternates: { canonical: '/dear-passengers-player-count', languages: { en: '/dear-passengers-player-count/', ar: '/ar/dear-passengers-player-count/', de: '/de/dear-passengers-spielerzahl/', tr: '/tr/dear-passengers-kac-kisilik/', 'pt-BR': '/pt-br/dear-passengers-quantos-jogadores/', es: '/es/dear-passengers-cuantos-jugadores/', 'my-MM': '/my/dear-passengers-player-count/', ru: '/ru/dear-passengers-skolko-igrokov/', cs: '/cs/dear-passengers-pocet-hracu/', 'zh-CN': '/zh-cn/dear-passengers-player-count/', 'x-default': '/dear-passengers-player-count/' } },
+  alternates: { canonical: '/dear-passengers-player-count/', languages: { en: '/dear-passengers-player-count/', ar: '/ar/dear-passengers-player-count/', de: '/de/dear-passengers-spielerzahl/', tr: '/tr/dear-passengers-kac-kisilik/', 'pt-BR': '/pt-br/dear-passengers-quantos-jogadores/', es: '/es/dear-passengers-cuantos-jugadores/', 'my-MM': '/my/dear-passengers-player-count/', ru: '/ru/dear-passengers-skolko-igrokov/', cs: '/cs/dear-passengers-pocet-hracu/', 'zh-CN': '/zh-cn/dear-passengers-player-count/', 'x-default': '/dear-passengers-player-count/' } },
   openGraph: {
     title: 'Dear Passengers Player Count and Multiplayer Status',
     description:
@@ -43,7 +43,7 @@ const faqs: FaqItem[] = [
   {
     question: 'What is the Dear Passengers player count?',
     answer:
-      'FLEXUS has not published an official maximum Dear Passengers player count. Steam confirms online co-op and single-player, while the announcement footage shows several crew members. Any precise lobby limit should remain labeled unconfirmed until it appears in a first-party specification.',
+      'FLEXUS confirms that the current Dear Passengers player count maximum is four in its October 2 Q&A. It is exploring larger lobbies but cannot promise them at release. Steam also lists single-player.',
   },
   {
     question: 'Is Dear Passengers multiplayer?',
@@ -68,12 +68,12 @@ const faqs: FaqItem[] = [
   {
     question: 'Does Dear Passengers have proximity voice chat?',
     answer:
-      'Some editorial coverage describes proximity voice chat, but the official Steam page does not currently list or explain an in-game voice system. This guide therefore keeps Dear Passengers voice chat marked as unconfirmed.',
+      'The October 2 FLEXUS Q&A mentions proximity chat and plans additional communication options. It does not explain voice range, channels, moderation or push-to-talk settings.',
   },
   {
     question: 'Does Dear Passengers support controllers, Steam Deck, or VR?',
     answer:
-      'Controller support, Steam Deck compatibility, and VR support have not been confirmed in the current Steam feature panel. Community requests show interest, but requests are not product announcements.',
+      'Controller support is planned in the October 2 FLEXUS Q&A, and keybinds can be remapped. Full HOTAS support has no current plan. Steam Deck compatibility and VR support remain unconfirmed.',
   },
 ];
 
@@ -85,7 +85,7 @@ const articleSchema = {
     'A sourced guide to the confirmed Dear Passengers play modes and unannounced multiplayer features.',
   mainEntityOfPage: PAGE_URL,
   datePublished: '2026-07-15',
-  dateModified: '2026-07-17',
+  dateModified: '2026-12-27',
   author: { '@type': 'Organization', name: 'DearPassengers.net Editorial Team', url: 'https://dearpassengers.net/about/' },
   publisher: {
     '@type': 'Organization',
@@ -141,19 +141,18 @@ export default function PlayerCountPage() {
               <div className="eyebrow"><span>●</span> CREW MANIFEST · VERIFIED AGAINST STEAM</div>
               <h1>Dear Passengers Player Count:<br /><em>Co-op and Solo Guide</em></h1>
               <p>
-                The official <strong>Dear Passengers player count</strong> does not yet include a published maximum.
-                Steam confirms that Dear Passengers supports online co-op and single-player, while FLEXUS has not
-                specified the lobby limit, split screen, crossplay, controller support, Steam Deck status, VR, or an
-                in-game voice system. This guide keeps those answers separate from trailer guesses.
+                The current <strong>Dear Passengers player count</strong> maximum is four, confirmed by FLEXUS
+                in its October 2 Q&amp;A. Larger lobbies are being explored but are not promised for release.
+                Steam lists solo play too. Split screen, crossplay, Steam Deck compatibility and VR remain unannounced.
               </p>
               <div className="hero-actions">
-                <a className="button" href={STEAM_URL} target="_blank" rel="noopener noreferrer">Check Steam ↗</a>
+                <a className="button" href={STEAM_URL} target="_blank" rel="noopener noreferrer">Check Steam</a>
                 <Link className="button button-ghost" href="/dear-passengers-release-date">Check the release date →</Link>
               </div>
               <div className="status-strip" aria-label="Dear Passengers multiplayer summary">
                 <div><small>ONLINE CO-OP</small><strong>CONFIRMED</strong></div>
                 <div><small>SINGLE-PLAYER</small><strong>CONFIRMED</strong></div>
-                <div><small>MAXIMUM PLAYERS</small><strong>NOT STATED</strong></div>
+                <div><small>MAXIMUM PLAYERS</small><strong>4 CURRENTLY</strong></div>
                 <div><small>SPLIT SCREEN</small><strong>NOT LISTED</strong></div>
               </div>
             </div>
@@ -169,38 +168,29 @@ export default function PlayerCountPage() {
               <a href="#voice">Voice, lobbies and VR</a>
               <a href="#questions">Player questions</a>
               <a href="#player-faq">FAQ</a>
-              <a className="toc-cta" href={STEAM_URL} target="_blank" rel="noopener noreferrer">Steam page ↗</a>
+              <a className="toc-cta" href={STEAM_URL} target="_blank" rel="noopener noreferrer">Steam page</a>
             </aside>
 
             <div className="article-prose prose">
-              <EditorialNote note="Player-count claims use Steam as the baseline; trailer footage and community requests are labeled separately." />
+              <EditorialNote checked="December 27, 2026" note="The October 2 official FLEXUS Q&A supersedes earlier unknown player-count and controller statuses. Plans are not playable features until release." />
 
               <section id="answer">
                 <span className="kicker">DIRECT ANSWER</span>
                 <h2>How Many Players Can Play Dear Passengers?</h2>
                 <p className="snippet-answer">
-                  The maximum <strong>Dear Passengers player count</strong> is not officially stated. Steam lists
-                  single-player and online co-op, and the Dear Passengers trailer shows multiple crew members sharing
-                  duties. Until FLEXUS publishes a lobby limit in an official store field, announcement, or FAQ, a
-                  precise number should be treated as an observation rather than a confirmed specification.
+                  The current <strong>Dear Passengers player count</strong> maximum is four. This is a direct
+                  developer statement, rather than a count of characters in a trailer. The{' '}
+                  <a href="https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1845383656386526" target="_blank" rel="noopener noreferrer">October 2 FLEXUS Q&amp;A</a>
+                  {' '}also says two-player sessions are intended to be as enjoyable as four-player sessions.
                 </p>
                 <p>
-                  That distinction matters because reveal footage is edited to communicate a concept, not to document
-                  every networking rule. A scene may show several Dear Passengers characters without proving the minimum
-                  crew size, maximum lobby capacity, or whether every visible character is controlled by a different
-                  player. Media coverage sometimes describes the footage as a four-person session, but FLEXUS has not
-                  placed that number in the official Dear Passengers feature list.
+                  A current limit is not a promise that it will never change. FLEXUS is trying to accommodate more
+                  than four players but cannot confirm that for launch. Groups larger than four should wait for
+                  another official announcement before assuming everyone can join one flight.
                 </p>
-                <p>
-                  The safest current answer is therefore simple: Dear Passengers is a multiplayer co-op game that also
-                  lists solo support, but the final Dear Passengers player count remains open. This page will replace
-                  “not stated” with a number only when a first-party source provides one.
-                </p>
-
                 <div className="fact-callout">
-                  <span>CURRENT STATUS</span>
-                  <strong>Online co-op confirmed · maximum open</strong>
-                  <p>Steam is authoritative for the current play-mode fields; trailer interpretation is secondary.</p>
+                  <span>CURRENT STATUS</span><strong>Four-player maximum · larger lobbies unconfirmed</strong>
+                  <p>Friends join through invites or lobby codes. Public matchmaking is being considered.</p>
                 </div>
               </section>
 
@@ -216,16 +206,16 @@ export default function PlayerCountPage() {
                 <p>
                   Online co-op is central to the premise. One Dear Passengers crew member can focus on the cockpit while
                   other players work in the cabin, serve passengers, manage cargo, and respond to emergencies. The
-                  official description emphasizes playing with friends, but it does not state whether Dear Passengers
-                  includes public matchmaking, invite-only rooms, a server browser, quick play, or join-in-progress.
+                  October Q&A confirms friend invites and lobby codes. Public matchmaking is under consideration,
+                  but its launch availability, a server browser, quick play and join-in-progress remain unconfirmed.
                 </p>
 
                 <div className="platform-table player-table" role="table" aria-label="Dear Passengers player mode status">
                   <div className="platform-head" role="row"><span role="columnheader">Feature</span><span role="columnheader">Status</span><span role="columnheader">Evidence</span></div>
                   <div role="row"><strong role="cell">Single-player</strong><span className="status-confirmed" role="cell">Confirmed</span><span role="cell">Steam feature panel</span></div>
                   <div role="row"><strong role="cell">Online co-op</strong><span className="status-confirmed" role="cell">Confirmed</span><span role="cell">Steam feature panel</span></div>
-                  <div role="row"><strong role="cell">Maximum players</strong><span className="status-open" role="cell">Not stated</span><span role="cell">No official number</span></div>
-                  <div role="row"><strong role="cell">Public matchmaking</strong><span className="status-open" role="cell">Not announced</span><span role="cell">No official lobby details</span></div>
+                  <div role="row"><strong role="cell">Maximum players</strong><span className="status-confirmed" role="cell">Four currently</span><span role="cell">October 2 official Q&amp;A</span></div>
+                  <div role="row"><strong role="cell">Public matchmaking</strong><span className="status-open" role="cell">Not announced</span><span role="cell">Under consideration; no launch promise</span></div>
                   <div role="row"><strong role="cell">Server browser</strong><span className="status-open" role="cell">Not announced</span><span role="cell">Community request only</span></div>
                 </div>
 
@@ -273,7 +263,7 @@ export default function PlayerCountPage() {
                   The cabin side of Dear Passengers includes passenger service, cargo protection, loose-object control,
                   and emergency response. Official footage also shows exaggerated situations such as exterior repairs
                   and dangerous cargo. These scenes explain why additional Dear Passengers crew members are useful, but
-                  they still do not establish the maximum supported player count.
+                  the current four-player limit comes from the October Q&amp;A, not these scenes.
                 </p>
                 <p>
                   For a broader explanation of hazards, requirements, and the overall loop, visit the{' '}
@@ -320,20 +310,16 @@ export default function PlayerCountPage() {
                 <span className="kicker">OPEN COMMUNICATION QUESTIONS</span>
                 <h2>Voice Chat, Controllers, Steam Deck and VR</h2>
                 <p>
-                  Some news coverage describes Dear Passengers as having proximity voice chat. The current Steam page,
-                  however, does not list or explain an integrated voice system. Until FLEXUS confirms the feature, this
-                  site treats Dear Passengers proximity chat as a reported interpretation rather than an official
-                  specification. Players can still use external voice tools, but that is different from built-in audio.
+                  FLEXUS mentions proximity chat in the October 2 Q&amp;A and plans additional communication tools.
+                  The voice range, channel controls and push-to-talk options are not detailed. This confirms the
+                  feature context without supporting a specific settings guide before release.
                 </p>
-
                 <h3>Controller and Steam Deck Status</h3>
                 <p>
-                  Dear Passengers controller support has not been added to the visible Steam feature panel. The page also
-                  has no Steam Deck compatibility rating. Keyboard-and-mouse PC requirements do not prove controller
-                  exclusion, just as controller-looking gameplay does not prove complete support. Dear Passengers input
-                  details should remain open until Steam lists them or FLEXUS demonstrates the controls directly.
+                  Controller support is planned, and keybind remapping is confirmed, including non-QWERTY layouts.
+                  Full HOTAS support is not currently planned. These statements do not establish a Steam Deck
+                  compatibility rating, controller-only menu navigation or a final input-device list.
                 </p>
-
                 <h3>VR Support and Server Browser</h3>
                 <p>
                   Dear Passengers VR support is not announced, and the store page does not list a VR-only or VR-supported
@@ -389,7 +375,7 @@ export default function PlayerCountPage() {
                   requirements, language status, and the verified feature overview. Use the{' '}
                   <Link href="/dear-passengers-release-date">Dear Passengers release-date guide</Link> for timing,
                   price and platforms. The <Link href="/dear-passengers-demo">Dear Passengers demo guide</Link> tracks
-                  the confirmed Gamescom build and later public demo, which may provide the first direct crew-size evidence.
+                  planned closed tests and any future public demo access; no registration window is announced.
                 </p>
                 <div className="related-actions">
                   <Link className="button" href="/">Full game guide →</Link>

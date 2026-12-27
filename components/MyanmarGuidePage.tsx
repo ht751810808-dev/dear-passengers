@@ -37,7 +37,7 @@ function RichText({ text }: { text: string }) {
 export default function MyanmarGuidePage({ guide, canonicalPath }: { guide: MyanmarGuide; canonicalPath: string }) {
   const pageUrl = `https://dearpassengers.net${canonicalPath}`;
   const isDemo = guide.slug === 'dear-passengers-demo';
-  const modifiedDate = isDemo ? '2026-09-18' : guide.modifiedDate ?? '2026-07-30';
+  const modifiedDate = guide.modifiedDate ?? '2026-07-30';
   const verifiedDate = guide.verifiedDate ?? '2026 ဇူလိုင် 30 ရက်';
   const articleSchema = {
     '@context': 'https://schema.org',
@@ -106,7 +106,7 @@ export default function MyanmarGuidePage({ guide, canonicalPath }: { guide: Myan
               <div className="article-meta">
                 <span>{verifiedDate} စစ်ဆေးပြီး</span>
                 <span>Primary source: Steam နှင့် FLEXUS</span>
-                <span>ဝဘ်ဆိုက်ဘာသာ: မြန်မာ</span>
+                <span>PC ထွက်ရှိရန် လျာထားချိန် — ၂၀၂၇ ပထမသုံးလပတ်</span>
               </div>
             </div>
           </header>
@@ -117,7 +117,7 @@ export default function MyanmarGuidePage({ guide, canonicalPath }: { guide: Myan
               {guide.sections.map((section) => <a href={`#${section.id}`} key={section.id}>{section.heading}</a>)}
               <a href="#myanmar-search">မြန်မာ search context</a>
               <a href="#faq">မေးလေ့ရှိသောမေးခွန်း</a>
-              <a className="toc-cta" href={STEAM_URL} target="_blank" rel="noopener noreferrer">Steam Wishlist ထည့်ရန် ↗</a>
+              <a className="toc-cta" href={STEAM_URL} target="_blank" rel="noopener noreferrer">Steam Wishlist ထည့်ရန်</a>
             </aside>
             <div className="article-prose prose">
               <EditorialNote checked={verifiedDate} locale="my-MM" note={guide.note} />
@@ -162,7 +162,7 @@ export default function MyanmarGuidePage({ guide, canonicalPath }: { guide: Myan
                 <span className="kicker">အချက်အလက်စစ်ဆေးနည်း</span>
                 <h2>{guide.keyword} အချက်အလက်ကို ဘယ်လိုစစ်ဆေးသလဲ</h2>
                 <p>Platform၊ release window၊ play mode၊ language နှင့် hardware အတွက် Steam ကို ဦးစားပေးစစ်ဆေးသည်။ FLEXUS တိုက်ရိုက်အင်တာဗျူးသည် အနာဂတ်အစီအစဉ်ကို context ပေးသော်လည်း “စီစဉ်ထားသည်” ကို “ရရှိနိုင်ပြီ” ဟု မပြောင်းပါ။ Source မသိရသောစာသားကို ဝဘ်ဆိုက်များစွာက ပြန်ရေးရုံဖြင့် အတည်ပြုချက် မဖြစ်ပါ။</p>
-                <p>“အတည်ပြုပြီး” သည် primary source က တိုက်ရိုက်ပြောထားသည့်အချက်ဖြစ်သည်။ “မြင်ရသည်” သည် တရားဝင်ပုံ သို့မဟုတ် ဗီဒီယိုထဲတွင် မြင်ရသည့်အရာကိုသာ ဆိုသည်။ “စီစဉ်ထားသည်” သည် ပြောင်းနိုင်သည့် developer intention ဖြစ်ပြီး “မကြေညာသေး” သည် price၊ exact date၊ player cap နှင့် console ကဲ့သို့ အချက်အလက်မရှိသေးသည့်အခါ မှန်ကန်သောအဖြေဖြစ်သည်။</p>
+                <p>“အတည်ပြုပြီး” သည် primary source က တိုက်ရိုက်ပြောထားသည့်အချက်ဖြစ်သည်။ “မြင်ရသည်” သည် တရားဝင်ပုံ သို့မဟုတ် ဗီဒီယိုထဲတွင် မြင်ရသည့်အရာကိုသာ ဆိုသည်။ “စီစဉ်ထားသည်” သည် ပြောင်းနိုင်သည့် developer intention ဖြစ်ပြီး “မကြေညာသေး” သည် price၊ exact date နှင့် console ကဲ့သို့ အချက်အလက်မရှိသေးသည့်အခါ မှန်ကန်သောအဖြေဖြစ်သည်။</p>
                 <p><RichText text="DearPassengers.net သည် FLEXUS၊ Valve သို့မဟုတ် Steam နှင့် မသက်ဆိုင်သော independent guide ဖြစ်သည်။ Official image များကို editorial purpose ဖြင့် source ဖော်ပြပြီး အသုံးပြုသည်။ Source ပါသောပြင်ဆင်ချက်ကို [[/my/contact/|ဆက်သွယ်ရန်စာမျက်နှာ]] မှ ပေးပို့နိုင်သည်။" /></p>
               </section>
               <section id="faq">
@@ -175,10 +175,10 @@ export default function MyanmarGuidePage({ guide, canonicalPath }: { guide: Myan
                 <span className="kicker">PRIMARY SOURCES</span>
                 <h2>မူရင်း source တွင် အချက်အလက်ကို ပြန်စစ်ပါ</h2>
                 <p>
-                  <a href={STEAM_URL} target="_blank" rel="noopener noreferrer">Dear Passengers တရားဝင် Steam စာမျက်နှာ ↗</a> တွင် platform၊ play mode၊ language table နှင့် minimum requirements ရှိသည်။{' '}
-                  <a href={FLEXUS_INTERVIEW} target="_blank" rel="noopener noreferrer">FLEXUS တိုက်ရိုက်အင်တာဗျူး ↗</a> က demo plan ကို context ပေးသည်။ Third-party file သို့မဟုတ် installer ကို မချိတ်ပါ။
+                  <a href={STEAM_URL} target="_blank" rel="noopener noreferrer">Dear Passengers တရားဝင် Steam စာမျက်နှာ</a> တွင် platform၊ play mode၊ language table နှင့် minimum requirements ရှိသည်။{' '}
+                  <a href={FLEXUS_INTERVIEW} target="_blank" rel="noopener noreferrer">FLEXUS တိုက်ရိုက်အင်တာဗျူး</a> က demo plan ကို context ပေးသည်။ ကစားသမားအရေအတွက်နှင့် အစမ်းကစားခွင့်အစီအစဉ်ကို <a href={STEAM_NEWS_URL} target="_blank" rel="noopener noreferrer">အောက်တိုဘာ 2 ရက် FLEXUS အမေးအဖြေ</a> တွင် ဖတ်နိုင်သည်။
                 </p>
-                {['dear-passengers-news', 'dear-passengers-demo'].includes(guide.slug) && <p><a href={STEAM_NEWS_URL} target="_blank" rel="noopener noreferrer">Dear Passengers Steam news history ↗</a> တွင် နောက်ဆုံး game-specific post ရက်ကို စစ်နိုင်ပြီး <a href={GAMES_FROM_UKRAINE_URL} target="_blank" rel="noopener noreferrer">Games From Ukraine ↗</a> တွင် FLEXUS ၏ Gamescom ပါဝင်မှု context ကို ပြန်စစ်နိုင်သည်။</p>}
+                {['dear-passengers-news', 'dear-passengers-demo'].includes(guide.slug) && <p><a href={STEAM_NEWS_URL} target="_blank" rel="noopener noreferrer">Dear Passengers Steam news history</a> တွင် နောက်ဆုံး game-specific post ရက်ကို စစ်နိုင်ပြီး <a href={GAMES_FROM_UKRAINE_URL} target="_blank" rel="noopener noreferrer">Games From Ukraine</a> တွင် FLEXUS ၏ Gamescom ပါဝင်မှု context ကို ပြန်စစ်နိုင်သည်။</p>}
               </section>
               <section className="related-guide">
                 <span className="kicker">မြန်မာဘာသာလမ်းညွှန်</span>

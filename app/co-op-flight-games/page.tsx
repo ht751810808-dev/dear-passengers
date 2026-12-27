@@ -71,7 +71,7 @@ const faqs: FaqItem[] = [
   {
     question: 'Can I play Dear Passengers online now?',
     answer:
-      'No. Its official Steam page confirms online co-op and a 2026 release window, but the game is not currently available to install. Wishlisting is available; a public demo date and download method have not been announced.',
+      'No. Its official Steam page confirms online co-op and a Q1 2027 release window, but the game is not currently available to install. Wishlisting is available; a public demo date and download method have not been announced.',
   },
 ];
 
@@ -92,7 +92,7 @@ const articleSchema = {
   description: 'A source-checked comparison of co-op flight and crew games by setting, shared roles, vehicle control, and current availability.',
   mainEntityOfPage: PAGE_URL,
   datePublished: '2026-09-08',
-  dateModified: '2026-09-08',
+  dateModified: '2026-12-27',
   inLanguage: 'en',
   author: { '@type': 'Organization', name: 'DearPassengers.net Editorial Team', url: 'https://dearpassengers.net/about/' },
   publisher: {
@@ -143,7 +143,7 @@ export default function CoopFlightGamesPage() {
               <nav className="breadcrumbs" aria-label="Breadcrumb">
                 <Link href="/">Dear Passengers Game</Link><span>/</span><span>Co-op Flight Games</span>
               </nav>
-              <div className="eyebrow"><span>●</span> FLIGHT OPS DIRECTORY · VERIFIED SEPTEMBER 8, 2026</div>
+              <div className="eyebrow"><span>●</span> FLIGHT OPS DIRECTORY · VERIFIED DECEMBER 27, 2026</div>
               <h1>Co-op Flight Games:<br /><em>Find Your Crew Station</em></h1>
               <p>
                 The best <strong>co-op flight games</strong> do not all solve the same fantasy. Some split pilot and
@@ -151,14 +151,14 @@ export default function CoopFlightGamesPage() {
                 vehicle. This guide separates those experiences before recommending seven PC games.
               </p>
               <div className="hero-actions">
-                <a className="button" href={STEAM_URL} target="_blank" rel="noopener noreferrer">Wishlist Dear Passengers ↗</a>
+                <a className="button" href={STEAM_URL} target="_blank" rel="noopener noreferrer">Wishlist Dear Passengers</a>
                 <a className="button button-ghost" href="#comparison">Compare all seven ↓</a>
               </div>
               <div className="flight-index-board" aria-label="Co-op flight games guide summary">
                 <div><span>01</span><small>AIRLINE CREW</small><strong>2 PICKS</strong></div>
                 <div><span>02</span><small>COCKPIT / AIRCRAFT</small><strong>3 PICKS</strong></div>
                 <div><span>03</span><small>SPACE CREW</small><strong>2 PICKS</strong></div>
-                <div><span>↗</span><small>PRIMARY SOURCES</small><strong>STEAM CHECKED</strong></div>
+                <div><span>→</span><small>PRIMARY SOURCES</small><strong>STEAM CHECKED</strong></div>
               </div>
             </div>
           </header>
@@ -174,12 +174,12 @@ export default function CoopFlightGamesPage() {
               <a href="#space">Spaceship crews</a>
               <a href="#method">How we ranked</a>
               <a href="#flight-faq">FAQ</a>
-              <a className="toc-cta" href={STEAM_URL} target="_blank" rel="noopener noreferrer">Official game ↗</a>
+              <a className="toc-cta" href={STEAM_URL} target="_blank" rel="noopener noreferrer">Official game</a>
             </aside>
 
             <div className="article-prose prose">
               <EditorialNote
-                checked="September 8, 2026"
+                checked="December 27, 2026"
                 note="Every mode and availability claim below was rechecked against the linked official Steam listing. Store features, platform support, player counts, prices, and release states can change. Dear Passengers remains unreleased, so it is compared from confirmed product information rather than a review build."
               />
 
@@ -245,13 +245,13 @@ export default function CoopFlightGamesPage() {
                     <caption>Seven flight and crew games compared by co-op structure and current state</caption>
                     <thead><tr><th scope="col">Game</th><th scope="col">Crew model</th><th scope="col">Flight style</th><th scope="col">Official co-op field</th><th scope="col">Best fit</th></tr></thead>
                     <tbody>
-                      <tr><th scope="row"><a href={STEAM_URL} target="_blank" rel="noopener noreferrer">Dear Passengers ↗</a></th><td>Pilot plus cabin crew</td><td>First-person comedy airline</td><td><span className="role-status role-suggested">Unreleased · online</span></td><td>Passenger and cabin chaos</td></tr>
-                      <tr><th scope="row"><a href={SPACELINES_URL} target="_blank" rel="noopener noreferrer">Spacelines ↗</a></th><td>Shared airline tasks</td><td>Space-airline management</td><td><span className="role-status role-strong">Online + shared screen</span></td><td>Released airline co-op</td></tr>
-                      <tr><th scope="row"><a href={DCS_URL} target="_blank" rel="noopener noreferrer">DCS World ↗</a></th><td>Multicrew in supported aircraft</td><td>Realistic military simulation</td><td><span className="role-status role-strong">Online + LAN co-op</span></td><td>Deep shared cockpit</td></tr>
-                      <tr><th scope="row"><a href={VTOL_URL} target="_blank" rel="noopener noreferrer">VTOL VR ↗</a></th><td>Pilots in cooperative missions</td><td>Interactive VR combat</td><td><span className="role-status role-strong">Online co-op · VR only</span></td><td>Accessible VR cockpit</td></tr>
-                      <tr><th scope="row"><a href={STORMWORKS_URL} target="_blank" rel="noopener noreferrer">Stormworks ↗</a></th><td>Build and operate vehicles</td><td>Air-sea rescue sandbox</td><td><span className="role-status role-strong">Online co-op</span></td><td>Creative multi-crew rescue</td></tr>
-                      <tr><th scope="row"><a href={VOID_CREW_URL} target="_blank" rel="noopener noreferrer">Void Crew ↗</a></th><td>Flexible spaceship stations</td><td>First-person space roguelite</td><td><span className="role-status role-strong">1–6 online co-op</span></td><td>Chaotic space missions</td></tr>
-                      <tr><th scope="row"><a href={PULSAR_URL} target="_blank" rel="noopener noreferrer">PULSAR ↗</a></th><td>Five named ship roles</td><td>Open-world space simulation</td><td><span className="role-status role-strong">Online co-op</span></td><td>Persistent specialist roles</td></tr>
+                      <tr><th scope="row"><a href={STEAM_URL} target="_blank" rel="noopener noreferrer">Dear Passengers</a></th><td>Pilot plus cabin crew</td><td>First-person comedy airline</td><td><span className="role-status role-suggested">Unreleased · online</span></td><td>Passenger and cabin chaos</td></tr>
+                      <tr><th scope="row"><a href={SPACELINES_URL} target="_blank" rel="noopener noreferrer">Spacelines</a></th><td>Shared airline tasks</td><td>Space-airline management</td><td><span className="role-status role-strong">Online + shared screen</span></td><td>Released airline co-op</td></tr>
+                      <tr><th scope="row"><a href={DCS_URL} target="_blank" rel="noopener noreferrer">DCS World</a></th><td>Multicrew in supported aircraft</td><td>Realistic military simulation</td><td><span className="role-status role-strong">Online + LAN co-op</span></td><td>Deep shared cockpit</td></tr>
+                      <tr><th scope="row"><a href={VTOL_URL} target="_blank" rel="noopener noreferrer">VTOL VR</a></th><td>Pilots in cooperative missions</td><td>Interactive VR combat</td><td><span className="role-status role-strong">Online co-op · VR only</span></td><td>Accessible VR cockpit</td></tr>
+                      <tr><th scope="row"><a href={STORMWORKS_URL} target="_blank" rel="noopener noreferrer">Stormworks</a></th><td>Build and operate vehicles</td><td>Air-sea rescue sandbox</td><td><span className="role-status role-strong">Online co-op</span></td><td>Creative multi-crew rescue</td></tr>
+                      <tr><th scope="row"><a href={VOID_CREW_URL} target="_blank" rel="noopener noreferrer">Void Crew</a></th><td>Flexible spaceship stations</td><td>First-person space roguelite</td><td><span className="role-status role-strong">1–6 online co-op</span></td><td>Chaotic space missions</td></tr>
+                      <tr><th scope="row"><a href={PULSAR_URL} target="_blank" rel="noopener noreferrer">PULSAR</a></th><td>Five named ship roles</td><td>Open-world space simulation</td><td><span className="role-status role-strong">Online co-op</span></td><td>Persistent specialist roles</td></tr>
                     </tbody>
                   </table>
                 </div>
@@ -268,12 +268,12 @@ export default function CoopFlightGamesPage() {
                 <h2>Airline Co-op Games With Passenger Work</h2>
                 <div className="flight-pick-grid">
                   <article>
-                    <div className="flight-pick-code">DP<br /><span>2026</span></div>
+                    <div className="flight-pick-code">DP<br /><span>Q1 2027</span></div>
                     <div><h3>Dear Passengers</h3><p>
                       Dear Passengers is the only entry here built around a first-person split between someone flying
                       the aircraft and friends working inside its cabin. FLEXUS confirms passenger and cargo selection,
                       food and drink service, physical emergencies, dynamic weather, turbulence, single-player, and
-                      online co-op. The official Steam page names Windows PC and a broad 2026 window.
+                      online co-op. The official Steam page names Windows PC and a Q1 2027 window.
                     </p><p>
                       It is an upcoming recommendation, not something to buy or install today. The maximum player count,
                       local co-op, exact controls, price, public demo date, and final progression remain open. Use our{' '}

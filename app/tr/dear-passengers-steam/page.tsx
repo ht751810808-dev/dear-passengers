@@ -13,7 +13,7 @@ const STEAM_NEWS_URL = 'https://store.steampowered.com/news/app/4534960?l=turkis
 export const metadata: Metadata = {
   title: { absolute: 'Dear Passengers Steam: Resmî Sayfa, App ID ve Durum' },
   description:
-    'Dear Passengers Steam sayfasını, App ID 4534960 bilgisini, istek listesi durumunu, 2026 çıkış aralığını ve Türkçe dil desteğini doğrulayın.',
+    'Dear Passengers Steam sayfasını, App ID 4534960 bilgisini, istek listesi durumunu, 2027’nin ilk çeyreğine planlanan çıkışı ve Türkçe dil desteğini doğrulayın.',
   alternates: {
     canonical: '/tr/dear-passengers-steam/',
     languages: {
@@ -26,7 +26,7 @@ export const metadata: Metadata = {
   },
   openGraph: {
     title: 'Dear Passengers Steam: Resmî App ID ve Mağaza Durumu',
-    description: 'App ID 4534960, FLEXUS, istek listesi, 2026 aralığı ve henüz açıklanmayan alanlar.',
+    description: 'App ID 4534960, FLEXUS, istek listesi, 2027’nin ilk çeyreği ve henüz açıklanmayan alanlar.',
     url: PAGE_URL,
     locale: 'tr_TR',
     type: 'article',
@@ -54,7 +54,7 @@ const faqs: FaqItem[] = [
   {
     question: 'Dear Passengers Steam ne zaman çıkacak?',
     answer:
-      'Dear Passengers Steam için yalnızca 2026 doğrulandı. Ay, gün, ön yükleme ve Erken Erişim tarihi açıklanmadı.',
+      'Dear Passengers Steam için planlanan çıkış 2027’nin ilk çeyreği. Ay, gün, ön yükleme ve Erken Erişim tarihi açıklanmadı.',
   },
   {
     question: 'Dear Passengers Steam istek listesine nasıl eklenir?',
@@ -75,7 +75,7 @@ const articleSchema = {
   description: 'Dear Passengers Steam mağaza kaydını ve mevcut erişim durumunu birincil kaynakla doğrulayan Türkçe rehber.',
   mainEntityOfPage: PAGE_URL,
   datePublished: '2026-08-20',
-  dateModified: '2026-08-20',
+  dateModified: '2026-12-27',
   inLanguage: 'tr-TR',
   author: { '@type': 'Organization', name: 'DearPassengers.net Editör Ekibi', url: 'https://dearpassengers.net/tr/hakkimizda/' },
   publisher: {
@@ -142,9 +142,9 @@ export default function TurkishDearPassengersSteamPage() {
                     sürümü istek listesine eklenebilir; satış, kurulum, fiyat, kesin tarih ve resmî demo bağlantısı henüz yoktur.
                   </p>
                   <a className="button" href={STEAM_URL} target="_blank" rel="noopener noreferrer">
-                    Resmî Steam sayfasını aç ↗
+                    Resmî Steam sayfasını aç
                   </a>
-                  <div className="article-meta"><span>20 Ağustos 2026</span><span>Birincil kaynak: Steam</span><span>Mevcut işlem: İstek listesi</span></div>
+                  <div className="article-meta"><span>27 Aralık 2026</span><span>Birincil kaynak: Steam</span><span>Mevcut işlem: İstek listesi</span></div>
                 </div>
 
                 <dl className="steam-identity-board" aria-label="Resmî Steam ürün kimliği">
@@ -165,12 +165,12 @@ export default function TurkishDearPassengersSteamPage() {
               <a href="#durum">Erişim ve dil</a>
               <a href="#sss">SSS</a>
               <a href="#kaynaklar">Kaynaklar</a>
-              <a className="toc-cta" href={STEAM_URL} target="_blank" rel="noopener noreferrer">Steam’de doğrula ↗</a>
+              <a className="toc-cta" href={STEAM_URL} target="_blank" rel="noopener noreferrer">Steam’de doğrula</a>
             </aside>
 
             <div className="article-prose prose">
               <EditorialNote
-                checked="20 Ağustos 2026"
+                checked="27 Aralık 2026"
                 locale="tr"
                 note="Bu sayfa mağaza kimliğiyle sınırlıdır. Tarih, demo, indirme ve donanım ayrı rehberlerdedir."
               />
@@ -179,9 +179,9 @@ export default function TurkishDearPassengersSteamPage() {
                 <span className="kicker">DOĞRUDAN YANIT</span>
                 <h2>Dear Passengers Steam’de var mı?</h2>
                 <p className="snippet-answer">
-                  <strong>Evet. Dear Passengers Steam, App ID 4534960 ile Valve mağazasında resmî olarak listeleniyor.</strong>{' '}
-                  Kayıtta geliştirici ve yayıncı FLEXUS’tur. Mağaza Windows PC ve 2026 aralığını gösterir. Satın alma ve
-                  kurulum yoktur; istek listesiyle takip kullanılabilir.
+                  <strong>Evet. Dear Passengers Steam sayfasının App ID’si 4534960.</strong>{' '}
+                  FLEXUS, Windows sürümünü 2027’nin ilk çeyreği için planlıyor. Oyun istek listesine
+                  eklenebilir, ancak henüz satın alınamaz veya kurulamaz.
                 </p>
                 <p>
                   Dear Passengers Steam sayfası açık olsa da oyun henüz indirilemez. Steam ya da FLEXUS’un doğrulanabilir
@@ -194,7 +194,7 @@ export default function TurkishDearPassengersSteamPage() {
                     <ul>
                       <li>Steam App ID: 4534960</li>
                       <li>FLEXUS: geliştirici ve yayıncı</li>
-                      <li>Windows PC ve 2026 çıkış aralığı</li>
+                      <li>Windows PC · 2027’nin ilk çeyreği</li>
                       <li>Tek oyunculu ve çevrimiçi eşli oyun</li>
                     </ul>
                   </div>
@@ -204,7 +204,7 @@ export default function TurkishDearPassengersSteamPage() {
                       <li>Kesin gün, fiyat ve sürümler</li>
                       <li>Ön sipariş, kurulum veya ön yükleme</li>
                       <li>Açık demo veya Playtest erişimi</li>
-                      <li>Steam Deck ve kontrolcü doğrulaması</li>
+                      <li>Steam Deck uyumluluğu ve nihai kontrolcü düzeni</li>
                     </ul>
                   </div>
                 </div>
@@ -228,7 +228,7 @@ export default function TurkishDearPassengersSteamPage() {
                 <span className="kicker">ERİŞİM VE DİL</span>
                 <h2>Dear Passengers Steam ne zaman çıkacak?</h2>
                 <p>
-                  Dear Passengers Steam için yalnız 2026 aralığı doğrulandı; gün açıklanmadı. Güncel durum için{' '}
+                  Dear Passengers Steam için hedef 2026’dan 2027’nin ilk çeyreğine alındı. Kesin gün açıklanmadı. Güncel durum için{' '}
                   <Link href="/tr/dear-passengers-cikis-tarihi/">çıkış</Link>, <Link href="/tr/dear-passengers-demo/">demo</Link>{' '}
                   <Link href="/tr/dear-passengers-parali-mi/">fiyat ve ücret durumu</Link> ve <Link href="/tr/dear-passengers-indir/">indirme</Link>{' '}
                   rehberlerini izleyin.
@@ -243,7 +243,7 @@ export default function TurkishDearPassengersSteamPage() {
               <section id="sss">
                 <span className="kicker">OYUNCU SORULARI</span>
                 <h2>Steam mağazası SSS</h2>
-                <p>Yanıtlar 20 Ağustos 2026’da Steam ve FLEXUS ile kontrol edildi.</p>
+                <p>Yanıtlar 27 Aralık 2026’da Steam ve FLEXUS ile kontrol edildi.</p>
                 <FAQ items={faqs} />
               </section>
 
@@ -254,8 +254,8 @@ export default function TurkishDearPassengersSteamPage() {
                   Dear Passengers Steam mağazası birincil kaynaktır; topluluk yorumu onay değildir.
                 </p>
                 <ul>
-                  <li><a href={STEAM_URL} target="_blank" rel="noopener noreferrer">Resmî Dear Passengers Steam App 4534960 ↗</a></li>
-                  <li><a href={STEAM_NEWS_URL} target="_blank" rel="noopener noreferrer">Steam üzerindeki resmî FLEXUS haberleri ↗</a></li>
+                  <li><a href={STEAM_URL} target="_blank" rel="noopener noreferrer">Resmî Dear Passengers Steam App 4534960</a></li>
+                  <li><a href={STEAM_NEWS_URL} target="_blank" rel="noopener noreferrer">Steam üzerindeki resmî FLEXUS haberleri</a></li>
                 </ul>
               </section>
 

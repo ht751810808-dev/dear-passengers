@@ -32,8 +32,8 @@ function RichText({ text }: { text: string }) {
 export default function CzechGuidePage({ guide, canonicalPath }: { guide: CzechGuide; canonicalPath: string }) {
   const pageUrl = `https://dearpassengers.net${canonicalPath}`;
   const isDemo = guide.slug === 'dear-passengers-demo';
-  const modifiedDate = isDemo ? '2026-09-18' : guide.modifiedDate ?? '2026-08-08';
-  const verifiedDate = guide.verifiedDate ?? '8. 8. 2026';
+  const modifiedDate = guide.modifiedDate ?? '2026-12-27';
+  const verifiedDate = guide.verifiedDate ?? '27. 12. 2026';
   const articleSchema = {
     '@context': 'https://schema.org', '@type': guide.slug ? 'Article' : 'WebPage',
     headline: guide.title, description: guide.description, mainEntityOfPage: pageUrl,
@@ -78,7 +78,7 @@ export default function CzechGuidePage({ guide, canonicalPath }: { guide: CzechG
             <p>NA TÉTO STRÁNCE</p><a href="#answer">Stručná odpověď</a>
             {guide.sections.map((section) => <a href={`#${section.id}`} key={section.id}>{section.heading}</a>)}
             <a href="#czech-search">Česká vyhledávací sémantika</a><a href="#faq">Časté otázky</a>
-            <a className="toc-cta" href={STEAM_URL} target="_blank" rel="noopener noreferrer">Přidat do seznamu přání ↗</a>
+            <a className="toc-cta" href={STEAM_URL} target="_blank" rel="noopener noreferrer">Přidat do seznamu přání</a>
           </aside>
           <div className="article-prose prose">
             <aside className="editorial-note" aria-label="Redakční kontrola">
@@ -117,7 +117,19 @@ export default function CzechGuidePage({ guide, canonicalPath }: { guide: CzechG
               <p>DearPassengers.net je nezávislý neoficiální průvodce bez spojení s FLEXUS, Valve nebo Steamem. Oficiální obrázky citujeme v redakčním kontextu a patří jejich vlastníkům. Opravu doloženou zdrojem lze poslat přes <Link href="/contact" hrefLang="en">kontaktní stránku</Link>.</p>
             </section>
             <section id="faq"><span className="kicker">ČASTÉ OTÁZKY</span><h2>Otázky k tématu {guide.keyword}</h2><p>Odpovědi používají přirozenou češtinu a nevyplňují neznámé údaje dohady.</p><FAQ items={guide.faqs} /></section>
-            <section id="sources"><span className="kicker">PRIMÁRNÍ ZDROJE</span><h2>Kde si údaje ověřit?</h2><p><a href={STEAM_URL} target="_blank" rel="noopener noreferrer">Oficiální česká karta Dear Passengers ve službě Steam ↗</a> uvádí platformu, režimy, jazyky a minimální požadavky. <a href={FLEXUS_INTERVIEW} target="_blank" rel="noopener noreferrer">Přímý rozhovor s FLEXUS ↗</a> vysvětluje vydání a plán dema. Neoficiální instalátory nepoužíváme jako zdroje.</p>{guide.slug === 'dear-passengers-demo' && <p>Datum poslední samostatné zprávy lze ověřit v <a href={STEAM_NEWS_URL} target="_blank" rel="noopener noreferrer">historii Dear Passengers na Steamu ↗</a> a kontext účasti FLEXUS na stránce <a href={GAMES_FROM_UKRAINE_URL} target="_blank" rel="noopener noreferrer">Games From Ukraine ↗</a>.</p>}</section>
+            <section id="sources">
+              <span className="kicker">PRIMÁRNÍ ZDROJE</span>
+              <h2>Kde si údaje ověřit?</h2>
+              <p>
+                <a href={STEAM_URL} target="_blank" rel="noopener noreferrer">Oficiální česká karta Dear Passengers na Steamu</a> uvádí platformu, režimy, jazyky a minimální požadavky.
+                {guide.englishPath !== '/dear-passengers-release-date/' && <> Podle Steamu má hra <Link href="/cs/dear-passengers-datum-vydani/">vyjít v prvním čtvrtletí roku 2027</Link>.</>}
+              </p>
+              <p>
+                V <a href={STEAM_NEWS_URL} target="_blank" rel="noopener noreferrer">odpovědích z 2. října</a> studio upřesnilo počet hráčů i plány uzavřených testů.
+                <a href={FLEXUS_INTERVIEW} target="_blank" rel="noopener noreferrer"> Červencový rozhovor s FLEXUS</a> popisuje původní plány s demem.
+              </p>
+              {isDemo && <p>Účast FLEXUS na veletrhu dokládá seznam <a href={GAMES_FROM_UKRAINE_URL} target="_blank" rel="noopener noreferrer">Games From Ukraine</a>. Záznam o účasti studia nepotvrzuje veřejný přístup ke hře.</p>}
+            </section>
             <section className="related-guide"><span className="kicker">ČESKÝ PRŮVODCE</span><h2>Další témata k Dear Passengers</h2><p>Každá stránka odpovídá na samostatnou vyhledávací otázku. Kontextové odkazy pomáhají pokračovat bez opakování stejného článku.</p><div className="related-actions"><Link className="button" href="/cs/">Česká hlavní stránka →</Link>{guide.related.map((slug) => <Link className="button button-ghost" href={`/cs/${slug}/`} key={slug}>{labels[slug] || slug} →</Link>)}</div></section>
           </div>
         </div>

@@ -21,7 +21,7 @@ const PAGE_URL = 'https://dearpassengers.net/games-like-dear-passengers/';
 export const metadata: Metadata = {
   title: { absolute: 'Games Like Dear Passengers: 8 Co-op Games Compared' },
   description:
-    'Compare eight games like Dear Passengers across teamwork, physics, service pressure, horror, flying, and social chaos while waiting for the 2026 release.',
+    'Compare eight games like Dear Passengers across teamwork, physics, service pressure, horror, flying, and social chaos while waiting for the Q1 2027 release.',
   alternates: { canonical: '/games-like-dear-passengers/', languages: { en: '/games-like-dear-passengers/', ar: '/ar/games-like-dear-passengers/', de: '/de/spiele-wie-dear-passengers/', tr: '/tr/dear-passengers-benzeri-oyunlar/', 'pt-BR': '/pt-br/jogos-parecidos-com-dear-passengers/', es: '/es/juegos-parecidos-a-dear-passengers/', 'my-MM': '/my/games-like-dear-passengers/', 'x-default': '/games-like-dear-passengers/' } },
   openGraph: {
     title: 'Games Like Dear Passengers: Co-op Physics and Crew Games',
@@ -70,7 +70,7 @@ const faqs: FaqItem[] = [
   {
     question: 'Does Dear Passengers have proximity voice chat like other friendslop games?',
     answer:
-      'Proximity voice chat is not officially confirmed for Dear Passengers. Some coverage assumes it from the style of the reveal, but Steam and FLEXUS have not documented spatial voice range, channels, push-to-talk, or moderation.',
+      'FLEXUS referenced proximity chat in its October 2 Q&A and said it plans additional ways to communicate. Voice range, channels, push-to-talk defaults and moderation remain undocumented in that announcement.',
   },
   {
     question: 'Can I play these alternatives alone?',
@@ -86,7 +86,7 @@ const articleSchema = {
   description: 'A source-led comparison of eight cooperative games to play while waiting for Dear Passengers.',
   mainEntityOfPage: PAGE_URL,
   datePublished: '2026-07-20',
-  dateModified: '2026-07-20',
+  dateModified: '2026-12-27',
   author: {
     '@type': 'Organization',
     name: 'DearPassengers.net Editorial Team',
@@ -169,14 +169,14 @@ export default function GamesLikePage() {
                 comparison shows what each game shares and where the airline experience remains different.
               </p>
               <div className="hero-actions">
-                <a className="button" href={STEAM_URL} target="_blank" rel="noopener noreferrer">Wishlist Dear Passengers ↗</a>
+                <a className="button" href={STEAM_URL} target="_blank" rel="noopener noreferrer">Wishlist Dear Passengers</a>
                 <Link className="button button-ghost" href="/dear-passengers-gameplay">Understand the gameplay →</Link>
               </div>
               <div className="status-strip" aria-label="Games like Dear Passengers comparison summary">
                 <div><small>GAMES COMPARED</small><strong>8</strong></div>
                 <div><small>CLOSEST THEME</small><strong>SPACELINES</strong></div>
                 <div><small>PHYSICS PICKS</small><strong>4</strong></div>
-                <div><small>DEAR PASSENGERS</small><strong>COMING 2026</strong></div>
+                <div><small>DEAR PASSENGERS</small><strong>COMING Q1 2027</strong></div>
               </div>
             </div>
           </header>
@@ -193,11 +193,11 @@ export default function GamesLikePage() {
               <a href="#horror">Horror and risk</a>
               <a href="#choose">Choose your next game</a>
               <a href="#similar-faq">FAQ</a>
-              <a className="toc-cta" href={STEAM_URL} target="_blank" rel="noopener noreferrer">Official game ↗</a>
+              <a className="toc-cta" href={STEAM_URL} target="_blank" rel="noopener noreferrer">Official game</a>
             </aside>
 
             <div className="article-prose prose">
-              <EditorialNote note="This is an editorial comparison, not a claim that another developer copied Dear Passengers or that every listed game has identical features. Prices, discounts, platforms, player limits, and store features can change; use each linked Steam page for current purchasing information." />
+              <EditorialNote checked="December 27, 2026" note="This is an editorial comparison, not a claim that another developer copied Dear Passengers or that every listed game has identical features. Prices, discounts, platforms, player limits, and store features can change; use each linked Steam page for current purchasing information." />
 
               <section id="answer">
                 <span className="kicker">THE SHORTLIST</span>
@@ -214,8 +214,8 @@ export default function GamesLikePage() {
                   Dear Passengers is still unreleased, so this list compares its official premise rather than a final
                   review build. Steam confirms single-player and online co-op, a pilot working alongside cabin crew,
                   passenger and cargo choices, service work, dynamic weather, turbulence, air pockets, and physical
-                  emergencies. Features such as proximity voice chat, maximum player count, progression, exact controls,
-                  and route structure remain unannounced.
+                  emergencies. The October 2 developer Q&A identifies four players as the current maximum, references proximity
+                  chat, and confirms progression between flights. Exact controls and route structure remain unspecified.
                 </p>
                 <p>
                   That makes “similar” a question of priority. Some players want more games like Dear Passengers because
@@ -250,8 +250,8 @@ export default function GamesLikePage() {
                 <p>
                   We do not use an assumed price as a filter because Dear Passengers does not have an announced price
                   and other Steam prices can change by country or promotion. We also do not require proximity chat.
-                  Several friendslop comparisons rely on that phrase, but Dear Passengers voice features are not
-                  confirmed by FLEXUS.
+                  FLEXUS mentions proximity chat in the October Q&amp;A. Its range and settings still need
+                  confirmation, so this comparison focuses on the tasks friends share.
                 </p>
               </section>
 
@@ -272,56 +272,56 @@ export default function GamesLikePage() {
                     </thead>
                     <tbody>
                       <tr>
-                        <th scope="row"><a href={SPACELINES_URL} target="_blank" rel="noopener noreferrer">Spacelines from the Far Out ↗</a></th>
+                        <th scope="row"><a href={SPACELINES_URL} target="_blank" rel="noopener noreferrer">Spacelines from the Far Out</a></th>
                         <td>Run a commercial space flight and handle service problems together.</td>
                         <td><span className="role-status role-strong">Airline service</span></td>
                         <td>Top-down roguelite presentation rather than first-person cabin physics.</td>
                         <td>Players who want the closest workplace theme.</td>
                       </tr>
                       <tr>
-                        <th scope="row"><a href={PEAK_URL} target="_blank" rel="noopener noreferrer">PEAK ↗</a></th>
+                        <th scope="row"><a href={PEAK_URL} target="_blank" rel="noopener noreferrer">PEAK</a></th>
                         <td>Coordinate movement and recovery while a group climbs dangerous terrain.</td>
                         <td><span className="role-status role-strong">Physical teamwork</span></td>
                         <td>Expedition climbing instead of airline operations.</td>
                         <td>Friends who enjoy visible, funny movement failure.</td>
                       </tr>
                       <tr>
-                        <th scope="row"><a href={REPO_URL} target="_blank" rel="noopener noreferrer">R.E.P.O. ↗</a></th>
+                        <th scope="row"><a href={REPO_URL} target="_blank" rel="noopener noreferrer">R.E.P.O.</a></th>
                         <td>Transport valuable objects while threats and physics disrupt the job.</td>
                         <td><span className="role-status role-strong">Cargo physics</span></td>
                         <td>Horror extraction structure rather than passenger service.</td>
                         <td>Groups that want unstable objects and risk.</td>
                       </tr>
                       <tr>
-                        <th scope="row"><a href={LETHAL_URL} target="_blank" rel="noopener noreferrer">Lethal Company ↗</a></th>
+                        <th scope="row"><a href={LETHAL_URL} target="_blank" rel="noopener noreferrer">Lethal Company</a></th>
                         <td>Collect quota items while the crew shares information and survives hazards.</td>
                         <td><span className="role-status role-suggested">Crew stories</span></td>
                         <td>Darker scavenging horror with separate expeditions.</td>
                         <td>Players who value communication and emergent stories.</td>
                       </tr>
                       <tr>
-                        <th scope="row"><a href={CONTENT_WARNING_URL} target="_blank" rel="noopener noreferrer">Content Warning ↗</a></th>
+                        <th scope="row"><a href={CONTENT_WARNING_URL} target="_blank" rel="noopener noreferrer">Content Warning</a></th>
                         <td>Film dangerous encounters and bring the footage home as a team.</td>
                         <td><span className="role-status role-suggested">Clip-friendly chaos</span></td>
                         <td>Camera-and-creature objective instead of crew operations.</td>
                         <td>Groups that want short social comedy sessions.</td>
                       </tr>
                       <tr>
-                        <th scope="row"><a href={OVERCOOKED_URL} target="_blank" rel="noopener noreferrer">Overcooked 2 ↗</a></th>
+                        <th scope="row"><a href={OVERCOOKED_URL} target="_blank" rel="noopener noreferrer">Overcooked 2</a></th>
                         <td>Divide service tasks while layouts and deadlines break the plan.</td>
                         <td><span className="role-status role-strong">Service pressure</span></td>
                         <td>Arcade kitchens with fixed recipes rather than a moving aircraft.</td>
                         <td>Teams that enjoy clear roles and frantic priorities.</td>
                       </tr>
                       <tr>
-                        <th scope="row"><a href={CHAINED_URL} target="_blank" rel="noopener noreferrer">Chained Together ↗</a></th>
+                        <th scope="row"><a href={CHAINED_URL} target="_blank" rel="noopener noreferrer">Chained Together</a></th>
                         <td>Move as a connected group where one mistake affects everyone.</td>
                         <td><span className="role-status role-suggested">Shared consequence</span></td>
                         <td>Traversal challenge without passengers, service, or cargo.</td>
                         <td>Friends who laugh when coordination collapses.</td>
                       </tr>
                       <tr>
-                        <th scope="row"><a href={HUMAN_URL} target="_blank" rel="noopener noreferrer">Human Fall Flat ↗</a></th>
+                        <th scope="row"><a href={HUMAN_URL} target="_blank" rel="noopener noreferrer">Human Fall Flat</a></th>
                         <td>Solve environmental problems through deliberately loose physical interaction.</td>
                         <td><span className="role-status role-strong">Physics comedy</span></td>
                         <td>Open puzzle spaces rather than a persistent crew job.</td>
@@ -333,7 +333,7 @@ export default function GamesLikePage() {
                 <p>
                   This comparison avoids calling any entry a replacement. Dear Passengers combines an unusual moving
                   workplace with both cockpit and cabin responsibilities. The useful question is which part of that
-                  promise your group wants to practice while waiting for the 2026 release.
+                  promise your group wants to practice while waiting for the Q1 2027 release.
                 </p>
               </section>
 
@@ -359,7 +359,7 @@ export default function GamesLikePage() {
                   <div role="row"><strong role="cell">Dear Passengers shared consequence</strong><span role="cell">Chained Together</span><span role="cell">One mistake affects everyone</span></div>
                   <div role="row"><strong role="cell">Dear Passengers horror alternative</strong><span role="cell">R.E.P.O.</span><span role="cell">More fear and extraction</span></div>
                   <div role="row"><strong role="cell">Dear Passengers solo comparison</strong><span role="cell">Wait for demo</span><span role="cell">Solo workflow is unexplained</span></div>
-                  <div role="row"><strong role="cell">Dear Passengers voice comparison</strong><span role="cell">Do not assume</span><span role="cell">Proximity chat is unconfirmed</span></div>
+                  <div role="row"><strong role="cell">Dear Passengers voice comparison</strong><span role="cell">Check the details</span><span role="cell">Proximity chat referenced; range unspecified</span></div>
                   <div role="row"><strong role="cell">Dear Passengers local co-op</strong><span role="cell">Overcooked 2</span><span role="cell">Alternative need, not feature match</span></div>
                   <div role="row"><strong role="cell">Dear Passengers public demo</strong><span role="cell">Wait for FLEXUS</span><span role="cell">No public download yet</span></div>
                 </div>
@@ -440,8 +440,9 @@ export default function GamesLikePage() {
                 </p>
                 <p>
                   Voice is another difference to treat carefully. Other cooperative games may make voice distance part
-                  of their identity, but Dear Passengers proximity voice chat is unconfirmed. Friends can plan to use an
-                  external channel until FLEXUS publishes an in-game voice specification.
+                  of their identity. FLEXUS references proximity chat in its <a href="https://steamcommunity.com/app/4534960/allnews/">October 2 Q&A</a>,
+                  but does not explain its range or controls. That supports a comparison of communication concepts,
+                  not a claim that their audio systems work identically.
                 </p>
               </section>
 
@@ -465,8 +466,8 @@ export default function GamesLikePage() {
                 <span className="kicker">CONNECTION QUESTIONS</span>
                 <h2>Games Like Dear Passengers FAQ</h2>
                 <p>
-                  Recommendations reflect the games and official Dear Passengers information available on July 20,
-                  2026. Always recheck store pages for current mode, platform, accessibility, and purchasing details.
+                  We reviewed the Dear Passengers release window on December 27, 2026. Check individual store pages
+                  for the latest modes, platforms, accessibility features and prices.
                 </p>
                 <FAQ items={faqs} />
               </section>
@@ -484,7 +485,7 @@ export default function GamesLikePage() {
                   <Link className="button button-ghost" href="/dear-passengers-roles">Crew roles →</Link>
                   <Link className="button button-ghost" href="/dear-passengers-player-count">Player count →</Link>
                   <Link className="button button-ghost" href="/dear-passengers-demo">Demo status →</Link>
-                  <a className="button button-ghost" href={STEAM_URL} target="_blank" rel="noopener noreferrer">Official Steam ↗</a>
+                  <a className="button button-ghost" href={STEAM_URL} target="_blank" rel="noopener noreferrer">Official Steam</a>
                 </div>
               </section>
             </div>

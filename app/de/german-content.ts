@@ -44,11 +44,11 @@ export const germanGuides: GermanGuide[] = [
     keyword: 'Dear Passengers Gameplay',
     title: 'Dear Passengers Gameplay: So funktioniert das Koop-Spiel',
     description: 'Dear Passengers Gameplay auf Deutsch: Flugzeug steuern, Kabine versorgen, riskante Fracht wählen und bestätigte Mechaniken von offenen Fragen trennen.',
-    eyebrow: 'DEUTSCHER GAMEPLAY-CHECK · STAND 24.07.2026',
+    eyebrow: 'DEUTSCHER GAMEPLAY-CHECK · STAND 27.12.2026',
     h1: 'Dear Passengers Gameplay:',
     h1Accent: 'Fliegen, bedienen und Chaos überleben',
     intro: 'Das Dear Passengers Gameplay verbindet das Steuern eines Passagierflugzeugs mit Kabinenservice, riskanter Fracht und physikbasierten Zwischenfällen. Dieser deutsche Guide erklärt den bestätigten Ablauf, ohne aus kurzen Trailerszenen ein fertiges Handbuch zu erfinden.',
-    answer: 'Beim Dear Passengers Gameplay wählt die Crew vor dem Start Passagiere und Fracht, teilt Cockpit- und Kabinenaufgaben auf und reagiert während des Flugs auf Wetter, Turbulenzen und eskalierende Probleme. Steam bestätigt Einzelspieler und Online-Koop; Missionen, Fortschritt, Steuerungsdetails und die maximale Spielerzahl sind noch nicht veröffentlicht.',
+    answer: 'Beim Dear Passengers Gameplay teilt die Crew Cockpit- und Kabinenaufgaben auf, wählt vor dem Start Passagiere und Fracht aus und reagiert auf Turbulenzen. Das Spiel unterstützt den Einzelspielermodus und Online-Koop mit derzeit bis zu vier Personen. Der Fortschritt bleibt zwischen den Flügen erhalten.',
     note: 'Als bestätigt gelten Steam-Angaben und direkte FLEXUS-Aussagen. Sichtbare Trailerszenen werden als Beobachtung gekennzeichnet; ein gezeigter Gegenstand beweist weder eine fertige Mechanik noch den Umfang der Vollversion.',
     heroImage: '/images/hero-bg.webp',
     heroAlt: 'Offizielle Dear Passengers Kabinenszene als Hintergrund für den deutschen Gameplay-Guide',
@@ -88,8 +88,8 @@ export const germanGuides: GermanGuide[] = [
       {
         id: 'solo-koop', kicker: 'SPIELMODI', heading: 'Solo und Online-Koop im Dear Passengers Gameplay',
         paragraphs: [
-          'Steam bestätigt sowohl Einzelspieler als auch Online-Koop. Das ist die belastbare Aussage. Nicht bekannt ist, wie eine einzelne Person gleichzeitig Cockpit und Kabine bewältigt. Möglich wären Rollenwechsel, KI-Unterstützung, vereinfachte Aufgaben oder ein anderer Ablauf, doch keine dieser Lösungen ist angekündigt. Der Solo-Modus sollte deshalb nicht mit erfundenen Bots oder automatischer Kabinencrew erklärt werden.',
-          'Auch im Online-Koop fehlt eine maximale Spielerzahl. Mehrere Figuren im Trailer sind kein Lobbywert. Lokaler Koop, Splitscreen, Crossplay, öffentliche Lobbys, Serverbrowser, Join-in-Progress und integrierter Voice-Chat sind ebenfalls offen. Der [[/de/dear-passengers-spielerzahl/|deutsche Spielerzahl-Guide]] verfolgt genau diese Fragen und aktualisiert sie erst, wenn Steam oder FLEXUS eine technische Angabe liefert.',
+          'Steam führt Einzelspieler und Online-Koop auf. Laut FLEXUS darf der Pilot das Steuer kurz verlassen. Wie lange das möglich ist und welche Hilfen eine Person beim Wechsel zwischen Cockpit und Kabine bekommt, ist noch nicht vollständig beschrieben.',
+          'Im Online-Koop können derzeit bis zu vier Personen per Einladung oder Raumcode zusammenspielen. FLEXUS erwähnte auch einen entfernungsabhängigen Sprachchat. Der [[/de/dear-passengers-spielerzahl/|deutsche Spielerzahl-Guide]] erklärt die Gruppenbildung und die offenen Fragen zu lokalem Koop und Crossplay.',
           'Das Dear Passengers Gameplay ist klar auf geteilte Verantwortung ausgelegt, aber nicht jede Kommunikationsfunktion ist dadurch automatisch bestätigt. Freunde können externe Sprachdienste verwenden; das beweist keinen Ingame-Chat. Ebenso sagt Online-Koop nichts über dedizierte Server oder Peer-to-Peer aus. Diese Trennung verhindert, dass Erwartungen später wie gebrochene Zusagen wirken.'
         ]
       },
@@ -111,7 +111,7 @@ export const germanGuides: GermanGuide[] = [
       }
     ],
     faqs: [
-      { question: 'Wie funktioniert das Dear Passengers Gameplay?', answer: 'Die Crew wählt Passagiere und Fracht, teilt Pilot- und Kabinenaufgaben auf und versucht, trotz Wetter, Turbulenzen und physikbasiertem Chaos das Ziel zu erreichen. Details zu Missionen und Fortschritt sind noch offen.' },
+      { question: 'Wie funktioniert das Dear Passengers Gameplay?', answer: 'Die Crew wählt Passagiere und Fracht, teilt Pilot- und Kabinenaufgaben auf und versucht, trotz Wetter, Turbulenzen und physikbasiertem Chaos das Ziel zu erreichen. FLEXUS zufolge bleibt der Fortschritt über mehrere Flüge erhalten.' },
       { question: 'Kann man im Dear Passengers Gameplay selbst fliegen?', answer: 'Ja. Das Steuern des Flugzeugs ist eine bestätigte Aufgabe. Wie realistisch Flugmodell, Instrumente und Steuerung ausfallen, hat FLEXUS noch nicht erklärt.' },
       { question: 'Was macht die Kabinencrew?', answer: 'Sie versorgt Passagiere, schützt Fracht und reagiert auf Probleme im Innenraum. Konkrete Werkzeuge, Werte und Passagierklassen sind noch nicht vollständig bekannt.' },
       { question: 'Gibt es Dear Passengers Gameplay für Einzelspieler?', answer: 'Ja, Steam listet Einzelspieler. Wie eine Person mehrere Rollen organisiert oder ob Unterstützungssysteme existieren, ist nicht veröffentlicht.' },
@@ -126,12 +126,12 @@ export const germanGuides: GermanGuide[] = [
     chinesePath: '/zh-cn/dear-passengers-player-count/',
     keyword: 'Dear Passengers Spielerzahl',
     title: 'Dear Passengers Spielerzahl: Wie viele Spieler im Koop?',
-    description: 'Die Dear Passengers Spielerzahl ist noch nicht bestätigt. Fakten zu Online-Koop, Einzelspieler, lokalem Koop, Crossplay, Voice-Chat und offenen Lobbyfragen.',
-    eyebrow: 'DEUTSCHER KOOP-CHECK · STAND 24.07.2026',
+    description: 'Dear Passengers Spielerzahl: Laut FLEXUS spielen derzeit bis zu vier Personen online zusammen. So funktionieren Zweierteams, Einladungen und Raumcodes.',
+    eyebrow: 'DEUTSCHER KOOP-CHECK · STAND 27.12.2026',
     h1: 'Dear Passengers Spielerzahl:',
     h1Accent: 'Wie viele Spieler können zusammen spielen?',
-    intro: 'Zur Dear Passengers Spielerzahl gibt es eine klare Grenze zwischen sicherem Wissen und Vermutung: Steam bestätigt Einzelspieler und Online-Koop, nennt aber keine maximale Lobbygröße. Dieser Guide beantwortet die deutschen Fragen zu Koop, Solo, Splitscreen, Crossplay und Voice-Chat ohne Zahlen aus dem Trailer zu erraten.',
-    answer: 'Die maximale Dear Passengers Spielerzahl ist noch unbekannt. Offiziell bestätigt sind nur Einzelspieler und Online-Koop. Mehrere Crewfiguren im Trailer belegen keine feste Lobbygröße; lokaler Koop, Splitscreen, Crossplay, öffentliche Lobbys und integrierter Voice-Chat sind bislang nicht angekündigt.',
+    intro: 'Laut FLEXUS können derzeit bis zu vier Personen gemeinsam fliegen. Ein Zweierteam reicht aus. Wer lieber allein spielt, kann den auf Steam gelisteten Einzelspielermodus nutzen.',
+    answer: 'Die aktuelle Dear Passengers Spielerzahl liegt im Online-Koop bei höchstens vier Personen. FLEXUS bestätigte in der Fragerunde vom 2. Oktober 2026 auch das Spielen zu zweit und den Beitritt per Einladung oder Raumcode.',
     note: 'Die Dear Passengers Spielerzahl wird nur aus einem offiziellen Steam-Funktionsfeld, einer eindeutigen FLEXUS-Antwort oder einer veröffentlichten Testbeschreibung übernommen. Figuren im Trailer und Zahlen anderer Koop-Spiele gelten nicht als Nachweis.',
     heroImage: '/images/hero-bg.webp',
     heroAlt: 'Dear Passengers Crew in einer Flugzeugkabine als Motiv für den deutschen Spielerzahl-Guide',
@@ -139,23 +139,23 @@ export const germanGuides: GermanGuide[] = [
       {
         id: 'anzahl', kicker: 'KURZ ERKLÄRT', heading: 'Wie hoch ist die Dear Passengers Spielerzahl?',
         paragraphs: [
-          'FLEXUS hat noch keine maximale Zahl veröffentlicht. Auf Steam stehen die Merkmale Einzelspieler und Online-Koop, aber kein Feld wie „Online-Koop für 2–4 Spieler“. Damit ist sicher, dass gemeinsames Spielen vorgesehen ist, nicht aber, wie groß eine Lobby wird. Jede feste Dear Passengers Spielerzahl auf Händlerseiten, Wikis oder Fanportalen ist derzeit unbelegt, sofern keine Primärquelle verlinkt wird.',
-          'Der Ankündigungstrailer zeigt mehrere Personen in Cockpit und Kabine. Solche Szenen erklären die Rollenfantasie, ersetzen aber keine technische Grenze. Trailer können für Kamerafahrten zusätzliche Figuren nutzen, aus verschiedenen Sitzungen geschnitten sein oder einen Entwicklungsstand zeigen. Eine Zählung sichtbarer Crewmitglieder beantwortet daher nicht, wie viele Konten gleichzeitig verbunden werden können.',
-          'Auch Vergleiche mit R.E.P.O., Lethal Company oder anderen Koop-Hits helfen nicht. Jedes Spiel besitzt eigene Netzwerk-, Level- und Balancegrenzen. Die Dear Passengers Spielerzahl muss für dieses Produkt bestätigt werden. [[/de/dear-passengers-news/|Der deutsche News-Tracker]] protokolliert eine spätere Angabe mit Datum und Quelle.'
+          'Steam listet Einzelspieler und Online-Koop. Die Zahl für den Online-Modus stammt aus der [[https://store.steampowered.com/news/app/4534960/|Fragerunde von FLEXUS]] vom 2. Oktober. Vier ist die derzeitige Obergrenze, keine Mindestbesetzung.',
+          'Zu zweit kann eine Person den Flug überwachen und die andere den Kabinendienst übernehmen. Falls Fracht verrutscht oder die Passagiere gleichzeitig Hilfe brauchen, kann das Team die dringendste Aufgabe zuerst erledigen.',
+          'In einer Vierergruppe lässt sich die Arbeit weiter aufteilen. FLEXUS plant derzeit keine festen Klassen. Änderungen am aktuellen Stand hält der [[/de/dear-passengers-news/|deutsche News-Tracker]] fest.'
         ]
       },
       {
         id: 'koop', kicker: 'ONLINE-KOOP', heading: 'Was über den Dear Passengers Koop bestätigt ist',
         paragraphs: [
           'Online-Koop mit Freunden gehört zu den offiziellen Hauptmerkmalen. Die Steam-Beschreibung nennt das Aufteilen der Besatzung: Eine Person kann das Flugzeug steuern, während andere in der Kabine arbeiten. Passagiere versorgen, Fracht schützen und Zwischenfälle kontrollieren sind miteinander verbundene Aufgaben. Diese Rollenverteilung erklärt, warum die Frage nach der Dear Passengers Spielerzahl für deutsche Suchende wichtig ist.',
-          '„Mit Freunden“ bestätigt jedoch weder private Einladungen noch öffentliche Spielsuche. Steam zeigt aktuell keine genaueren Netzwerkfelder. Es ist unbekannt, ob Partys über Steam-Einladungen, Raumcodes, offene Lobbys oder Matchmaking entstehen. Ebenso offen sind Join-in-Progress, Host-Migration und die Frage, ob eine begonnene Runde nach einem Verbindungsabbruch fortgesetzt werden kann.',
-          'Die praktische Teamgröße hängt außerdem vom finalen Aufgabendesign ab. Cockpit, Service, Passagiere und Fracht lassen mehrere Verantwortungsbereiche erkennen, aber FLEXUS hat keine Pflichtbesetzung genannt. Eine kleine Gruppe könnte Aufgaben kombinieren; eine größere Gruppe könnte sie spezialisieren. Solange die Dear Passengers Spielerzahl fehlt, beschreibt [[/de/dear-passengers-rollen/|der Rollen-Guide]] nur bestätigte Tätigkeiten, keine erfundene Klassenverteilung.'
+          'FLEXUS nennt Einladungen und Raumcodes als Wege in eine gemeinsame Partie. Eine öffentliche Spielsuche, ein Serverbrowser, der Beitritt zu einem bereits laufenden Flug und die Übertragung der Gastgeberrolle sind bisher nicht im Detail beschrieben.',
+          'Die Crewgröße beeinflusst, wer sich um Service und Fracht kümmert. In einer kleinen Gruppe kann eine Person beide Aufgaben übernehmen. Der [[/de/dear-passengers-rollen/|Rollen-Guide]] zeigt, wie sich die Aufgaben im Cockpit und in der Kabine ergänzen.'
         ]
       },
       {
         id: 'solo', kicker: 'EINZELSPIELER', heading: 'Kann man Dear Passengers allein spielen?',
         paragraphs: [
-          'Ja. Steam listet Einzelspieler ausdrücklich auf. Das ist unabhängig von der offenen Dear Passengers Spielerzahl eine bestätigte Spielart. Nicht erklärt ist, wie eine Person die Aufgaben an beiden Enden des Flugzeugs bewältigt. Rollenwechsel, KI-Helfer, vereinfachte Kabinenarbeit oder Pausenfunktionen wären denkbar, sind aber nicht angekündigt und werden hier nicht als Feature dargestellt.',
+          'Ja. Steam listet Einzelspieler ausdrücklich auf. Zum Solospiel ist keine zweite Person erforderlich. Nicht erklärt ist, wie eine Person die Aufgaben an beiden Enden des Flugzeugs bewältigt. Rollenwechsel, KI-Helfer, vereinfachte Kabinenarbeit oder Pausenfunktionen wären denkbar, sind aber nicht angekündigt und werden hier nicht als Feature dargestellt.',
           'Der Solo-Eintrag beweist auch nicht, dass der Ablauf identisch zum Online-Koop ist. Entwickler können Missionen, Tempo oder Aufgabenmenge anpassen. FLEXUS hat weder eine Solo-Kampagne noch Bots beschrieben. Wer gezielt ohne Freunde spielen möchte, sollte deshalb auf Demo, Gameplay-Video oder eine offizielle FAQ warten, bevor er Erwartungen an Begleiter und Balance festlegt.',
           'Eine öffentliche Demo könnte diese Frage erstmals praktisch beantworten. Aktuell gibt es jedoch keinen Steam-Download. [[/de/dear-passengers-demo/|Der deutsche Demo-Status]] trennt die bestätigte Planung von einem tatsächlich verfügbaren Test. Erst eine spielbare Fassung zeigt, wie sich die Dear Passengers Spielerzahl auf Solo-Abläufe und die Aufgabenverteilung auswirkt.'
         ]
@@ -165,57 +165,57 @@ export const germanGuides: GermanGuide[] = [
         paragraphs: [
           'Lokaler Koop ist nicht bestätigt. Steam markiert Online-Koop, aber kein Shared-/Split-Screen-Feld. Das bedeutet nicht, dass eine lokale Funktion technisch unmöglich ist; es bedeutet nur, dass sie derzeit nicht beworben wird. Für die Dear Passengers Spielerzahl darf ein Online-Limit außerdem nicht automatisch als Zahl lokaler Personen übernommen werden.',
           'Ein Trailer mit mehreren Figuren sagt nichts darüber aus, wie viele Eingabegeräte an einem PC unterstützt werden oder ob die Kamera geteilt werden kann. Couch-Koop benötigt eigene Benutzeroberflächen, Controllerverwaltung und oft eine andere Darstellung. Ohne ein Steam-Merkmal, eine FLEXUS-Aussage oder eine spielbare Version bleibt Splitscreen „nicht angekündigt“ statt „ausgeschlossen“.',
-          'Die Formulierung ist bewusst präzise: „nicht angekündigt“ lässt eine spätere Ergänzung offen, „wird es nicht geben“ wäre zu stark. Wenn FLEXUS die Dear Passengers Spielerzahl veröffentlicht, muss zusätzlich geprüft werden, ob sie nur Online-Verbindungen oder auch lokale Personen umfasst. Bis dahin sollten Gruppen mit einem gemeinsamen Bildschirm keine Unterstützung einplanen.'
+          'Wer zusammen an einem Bildschirm spielen will, sollte auf eine gesonderte Ankündigung warten. Die aktuelle Obergrenze von vier Personen bezieht sich auf den Online-Koop.'
         ]
       },
       {
         id: 'crossplay', kicker: 'PLATTFORMEN', heading: 'Crossplay, Konsolen und Steam Deck',
         paragraphs: [
           'Crossplay ist nicht angekündigt. Der wichtigste Grund ist einfach: Windows-PC über Steam ist derzeit die einzige bestätigte Plattform. Es gibt keinen offiziellen Store-Eintrag für PlayStation, Xbox oder Nintendo Switch. Ohne eine zweite Plattform existiert noch keine bestätigte plattformübergreifende Verbindung, die eine Dear Passengers Spielerzahl beeinflussen könnte.',
-          'Steam Deck ist ebenfalls kein separates Crossplay-System, sondern nutzt die PC-Bibliothek. Trotzdem fehlt eine Deck-Kompatibilitätsbewertung. Controller-Unterstützung, Lesbarkeit und Leistung wurden nicht bestätigt. Sichtbare Controller-ähnliche Bewegungen im Trailer reichen nicht aus, weil Gameplay-Aufnahmen keine vollständige Eingabematrix zeigen.',
+          'Steam Deck verwendet die PC-Bibliothek von Steam. FLEXUS plant Controller-Unterstützung, doch eine eigene Deck-Einstufung liegt noch nicht vor. Auch Lesbarkeit, Bedienung und Geschwindigkeit auf dem Handheld bleiben zu prüfen.',
           'Sollte FLEXUS später Konsolen ankündigen, müssen Port, Crossplay, Cross-Save und Lobbygrenze getrennt geprüft werden. Ein PS5-Release würde Crossplay nicht automatisch garantieren. Der [[/de/dear-passengers-release/|deutsche Release-Guide]] führt den aktuellen Plattformstatus und verhindert, dass Wunschlisten oder Platzhalterseiten wie offizielle Ankündigungen behandelt werden.'
         ]
       },
       {
         id: 'voice', kicker: 'KOMMUNIKATION', heading: 'Voice-Chat und öffentliche Lobbys',
         paragraphs: [
-          'Integrierter Voice-Chat ist nicht bestätigt. Zusammenarbeit wirkt für das Konzept wichtig, doch eine notwendige Kommunikation kann über Steam, Discord oder andere Dienste erfolgen. Der Begriff Online-Koop beweist keine räumliche Sprachübertragung, keinen Funkkanal und keine Push-to-Talk-Funktion. Solche Behauptungen tauchen bei Koop-Spielen schnell auf, benötigen aber eine eigene Quelle.',
-          'Auch öffentliche Lobbys und ein Serverbrowser fehlen in den offiziellen Angaben. Die Dear Passengers Spielerzahl beantwortet später nur die Kapazität; sie sagt nicht automatisch, wie fremde Personen zusammenfinden. Matchmaking, private Räume, Passwortschutz, Moderation und Meldefunktionen sind getrennte Produktentscheidungen. Ein vollständiger Multiplayer-Check muss alle Felder einzeln bewerten.',
-          'Bis zu einer offiziellen Antwort ist die sichere Planung: Online-Koop ist vorhanden, die Gruppe sollte aber keine bestimmte Lobbytechnik voraussetzen. Wer mit Freunden spielen möchte, kann das Spiel auf Steam vormerken und die Store-Funktionsliste beobachten. Änderungen an der Dear Passengers Spielerzahl werden hier erst nach sichtbarer Bestätigung übernommen.'
+          'In der Fragerunde vom 2. Oktober erwähnte FLEXUS einen entfernungsabhängigen Sprachchat. Dabei kann die Entfernung zwischen den Spielfiguren beeinflussen, wie gut sich die Crew hört. Reichweite, Funkkanäle und Push-to-Talk sind noch nicht im Detail beschrieben.',
+          'Einladung und Raumcode dienen dazu, Freunde zusammenzubringen. Ob es auch einen öffentlichen Serverbrowser gibt und welche Möglichkeiten zum Moderieren eines Raums vorgesehen sind, bleibt offen.',
+          'Für die spätere Teilnahme an einem geschlossenen Test empfiehlt FLEXUS, den offiziellen Discord-Server im Blick zu behalten. Ein Raumcode ist kein Testzugang.'
         ]
       },
       {
         id: 'pruefung', kicker: 'VERIFIKATION', heading: 'Welche Quelle eine Spielerzahl bestätigt',
         paragraphs: [
-          'Am stärksten wäre ein Steam-Feld mit einer konkreten Zahl, weil es direkt am Produkt steht. Ebenfalls belastbar sind eine offizielle FLEXUS-FAQ, eine Entwicklerantwort mit eindeutigem Kontext oder eine Demo-Seite, die ihre Gruppengröße nennt. Ein Medienbericht kann die Information zusammenfassen, sollte aber zur Originalaussage führen. So lässt sich die Dear Passengers Spielerzahl unabhängig nachvollziehen.',
+          'Für die derzeitige Obergrenze ist die Antwort des Studios vom 2. Oktober maßgeblich. Eine eventuelle Demo kann eigene Einschränkungen haben. Die Zahl der Plätze an einem Messestand wäre kein Beleg für die Größe einer Online-Partie.',
           'Schwächer sind Händler-Metadaten, automatisch erzeugte Datenbanken, Such-Snippets und Fan-Wikis. Sie können korrekt sein, aber ohne Ursprungslink ist nicht erkennbar, ob eine Zahl geraten, aus einem Trailer gezählt oder aus einem anderen Spiel kopiert wurde. Ein Reddit-Wunsch zeigt Nachfrage, nicht den finalen Funktionsumfang. Diese Quellenstufen gelten auf allen Sprachversionen gleich.',
           'DearPassengers.net trennt bestätigt, beobachtet und unbekannt. Der deutsche Wortlaut orientiert sich an tatsächlichen Suchfragen wie „wie viele Spieler“ und „Spielerzahl“, nicht an einer wörtlichen Übersetzung von „player count“. Korrekturen können über [[/de/kontakt/|Kontakt und Korrekturen]] mit Originalquelle eingereicht werden.'
         ]
       }
     ],
     faqs: [
-      { question: 'Wie hoch ist die Dear Passengers Spielerzahl?', answer: 'Eine maximale Zahl ist noch nicht offiziell genannt. Steam bestätigt Einzelspieler und Online-Koop, aber keine Lobbygröße.' },
-      { question: 'Ist Dear Passengers Multiplayer?', answer: 'Ja. Online-Koop ist auf Steam bestätigt. Wie Partys erstellt werden und ob es Matchmaking gibt, ist noch offen.' },
-      { question: 'Kann man Dear Passengers zu zweit spielen?', answer: 'Koop mit Freunden ist bestätigt, eine konkrete Mindest- oder Maximalzahl aber nicht. Eine sichere Zusage für exakt zwei Personen liegt noch nicht vor.' },
+      { question: 'Wie hoch ist die Dear Passengers Spielerzahl?', answer: 'Laut FLEXUS können derzeit bis zu vier Personen online zusammenspielen. Einzelspieler ist ebenfalls vorgesehen.' },
+      { question: 'Ist Dear Passengers Multiplayer?', answer: 'Ja. Online-Koop ist auf Steam bestätigt. Freunde können per Einladung oder Raumcode beitreten.' },
+      { question: 'Kann man Dear Passengers zu zweit spielen?', answer: 'Ja. FLEXUS hat das Spielen zu zweit in der Fragerunde vom 2. Oktober ausdrücklich bestätigt.' },
       { question: 'Gibt es Splitscreen oder lokalen Koop?', answer: 'Nicht angekündigt. Steam markiert Online-Koop, aber derzeit kein Shared-/Split-Screen-Merkmal.' },
       { question: 'Hat Dear Passengers Crossplay?', answer: 'Crossplay ist nicht bestätigt. Windows-PC über Steam ist bislang die einzige offiziell genannte Plattform.' },
-      { question: 'Hat Dear Passengers Voice-Chat?', answer: 'Ein integrierter Voice-Chat ist nicht angekündigt. Online-Koop allein beweist keine Sprachfunktion.' }
+      { question: 'Hat Dear Passengers Voice-Chat?', answer: 'FLEXUS erwähnte in der Fragerunde einen entfernungsabhängigen Sprachchat.' }
     ],
     related: ['dear-passengers-gameplay', 'dear-passengers-rollen', 'dear-passengers-demo', 'dear-passengers-release'],
   },
   {
     slug: 'dear-passengers-demo',
     englishPath: '/dear-passengers-demo/',
-    modifiedDate: '2026-08-29',
-    verifiedDate: '29.08.2026',
+    modifiedDate: '2026-12-27',
+    verifiedDate: '27.12.2026',
     keyword: 'Dear Passengers Demo',
     title: 'Dear Passengers Demo: Download, Playtest und Gamescom',
     description: 'Die Dear Passengers Demo ist geplant, aber noch nicht öffentlich. Fakten zu Gamescom, Steam Playtest, Download, Beta und sicheren Zugangswegen.',
-    eyebrow: 'DEUTSCHER DEMO-CHECK · STAND 29.08.2026',
+    eyebrow: 'DEUTSCHER DEMO-CHECK · STAND 27.12.2026',
     h1: 'Dear Passengers Demo:',
     h1Accent: 'Was zu Download und Test bestätigt ist',
-    intro: 'Eine Dear Passengers Demo ist als früherer Entwicklungsplan bestätigt, steht aber weiterhin nicht öffentlich zum Download bereit. FLEXUS nimmt nachweislich an der Gamescom 2026 teil. Ob dort tatsächlich ein Dear-Passengers-Build gezeigt wird oder Besucher ihn selbst spielen können, ist jedoch nicht bestätigt.',
-    answer: 'Die Dear Passengers Demo ist am 29.08.2026 nicht öffentlich verfügbar. Steam zeigt weder einen Demo-Button noch eine Playtest-Anmeldung. Die Gamescom-Teilnahme von FLEXUS ist bestätigt; eine Vorführung des Dear-Passengers-Builds, öffentlicher Hands-on-Zugang und ein Demo-Termin sind dagegen nicht bestätigt.',
+    intro: 'FLEXUS war auf der Gamescom 2026 vertreten. Ob Besucher dort Dear Passengers selbst spielen konnten, ist nicht bestätigt. Eine öffentliche Demo ist geplant, aber noch nicht zum Download verfügbar.',
+    answer: 'Am 27.12.2026 gibt es auf Steam weder eine öffentliche Dear Passengers Demo noch eine Playtest-Anmeldung. FLEXUS hat geschlossene Tests in Aussicht gestellt und empfiehlt, für weitere Informationen den offiziellen Discord-Server zu verfolgen.',
     note: 'Eine Entwicklerabsicht bestätigt die Demo-Planung, aber noch keinen veröffentlichten Build. Als verfügbar gilt die Dear Passengers Demo erst, wenn FLEXUS oder die offizielle Steam-Seite einen erreichbaren Zugang anbietet.',
     heroImage: '/images/hero-bg.webp',
     heroAlt: 'Dear Passengers Flugzeugkabine als Hintergrund für den deutschen Demo- und Playtest-Guide',
@@ -231,7 +231,7 @@ export const germanGuides: GermanGuide[] = [
       {
         id: 'gamescom', kicker: 'MESSEVERSION', heading: 'Was die Gamescom-Aussage bedeutet',
         paragraphs: [
-          'Die Gamescom-Teilnahme von FLEXUS ist bestätigt. Für Dear Passengers selbst fehlt weiterhin eine belastbare Bestätigung, dass der geplante Build tatsächlich gezeigt wird oder wurde. Ebenso fehlen ein ausdrücklich dem Spiel zugeordneter öffentlicher Hands-on-Termin und bestätigte Spielstationen. Ein Studioauftritt ist daher nicht automatisch eine spielbare Präsentation dieses Titels.',
+          'Die Gamescom-Teilnahme von FLEXUS ist bestätigt. Für Dear Passengers selbst fehlt weiterhin eine belastbare Bestätigung, dass der geplante Build tatsächlich gezeigt wurde. Ebenso fehlen ein ausdrücklich dem Spiel zugeordneter öffentlicher Hands-on-Termin und bestätigte Spielstationen. Ein Studioauftritt ist daher nicht automatisch eine spielbare Präsentation dieses Titels.',
           'Eine Messe-Demo kann außerdem speziell vorbereitet sein. Entwickler begrenzen häufig Mission, Zeit, Hardware und Netzwerk, um einen stabilen Eindruck zu zeigen. Daraus folgt nicht, dass der gleiche Build zuhause verteilt wird. Die spätere öffentliche Dear Passengers Demo kann andere Inhalte, Fehlerbehebungen oder Zugangsvoraussetzungen haben. Beide Versionen brauchen daher eigene Belege.',
           'Dieser Guide trennt deshalb drei Ebenen: bestätigt ist die Teilnahme des Studios; als früherer Plan dokumentiert ist eine Gamescom-Fassung; unbekannt bleiben tatsächliche Vorführung und öffentlicher Zugang. Bis eine offizielle Quelle Dear Passengers ausdrücklich einem spielbaren Angebot zuordnet, lautet der Status nicht „für Besucher spielbar“.'
         ]
@@ -247,8 +247,8 @@ export const germanGuides: GermanGuide[] = [
       {
         id: 'playtest', kicker: 'BEGRIFFE', heading: 'Demo, Beta, Playtest und Early Access',
         paragraphs: [
-          'Diese Begriffe sind nicht austauschbar. Eine Demo ist normalerweise eine begrenzte öffentliche Probe des Spiels. Ein Steam Playtest ist ein separates Zugangssystem, bei dem Entwickler Teilnehmer freischalten können. Beta bezeichnet einen Entwicklungsstand oder Test, während Early Access eine kaufbare Vorabversion sein kann. Für Dear Passengers ist derzeit nur eine geplante Demo direkt erwähnt.',
-          'Auf Steam ist kein Playtest-Formular sichtbar. FLEXUS hat keine geschlossene Beta, keinen offenen Betatest und keinen Early-Access-Start angekündigt. Wer „Dear Passengers Beta Key“ liest, sollte daher eine Primärquelle verlangen. Ein Community-Gewinnspiel oder Händlerangebot ohne offiziellen Zusammenhang ist keine Bestätigung und sollte nicht mit Kontodaten bezahlt werden.',
+          'Eine Demo ist eine begrenzte Probe des Spiels. Über Steam Playtest können Entwickler einzelne Teilnehmer freischalten. Ein geschlossener Test lässt nur einen ausgewählten Kreis zu. Auf welchem Weg die geplanten Tests stattfinden, ist noch offen.',
+          'FLEXUS sprach am 2. Oktober über geplante geschlossene Tests. Auf Steam gibt es noch keine öffentliche Anmeldung. Ein Early-Access-Start wurde ebenfalls nicht angekündigt. Verlässlich sind Hinweise des Studios auf seinen offiziellen Kanälen.',
           'Die Dear Passengers Demo könnte später über Steam Playtest verteilt werden, muss es aber nicht. Erst die veröffentlichte Zugangsart entscheidet, welcher Begriff richtig ist. Dieser Guide übernimmt dann die offizielle Bezeichnung, statt Suchbegriffe zu vermischen. So bleiben Erwartungen zu Dauer, Fortschritt und Verfügbarkeit nachvollziehbar.'
         ]
       },
@@ -281,8 +281,8 @@ export const germanGuides: GermanGuide[] = [
       { question: 'Ist die Dear Passengers Demo schon verfügbar?', answer: 'Nein. Auf Steam gibt es aktuell weder einen Demo-Download noch eine Playtest-Anmeldung.' },
       { question: 'Hat FLEXUS eine Dear Passengers Demo bestätigt?', answer: 'Ja, als früheren Plan. Die Gamescom-Teilnahme des Studios ist bestätigt; eine Vorführung des Dear-Passengers-Builds, öffentlicher Hands-on-Zugang und ein Termin der späteren Demo sind nicht bestätigt.' },
       { question: 'Wo kann man die Dear Passengers Demo herunterladen?', answer: 'Noch nirgends offiziell. Wenn sie erscheint, sollte der Zugang direkt über Steam oder einen eindeutig offiziellen FLEXUS-Link erfolgen.' },
-      { question: 'Gibt es einen Dear Passengers Playtest?', answer: 'Derzeit ist auf Steam kein Playtest sichtbar. Eine spätere Nutzung dieses Systems ist möglich, aber nicht bestätigt.' },
-      { question: 'Ist Dear Passengers auf der Gamescom öffentlich spielbar?', answer: 'Das ist nicht bestätigt. Bestätigt ist die Gamescom-Teilnahme von FLEXUS, nicht eine öffentliche Hands-on-Station für Dear Passengers.' },
+      { question: 'Gibt es einen Dear Passengers Playtest?', answer: 'FLEXUS plant geschlossene Tests und verweist dafür auf Discord. Eine öffentliche Playtest-Anmeldung gibt es auf Steam noch nicht.' },
+      { question: 'War Dear Passengers auf der Gamescom öffentlich spielbar?', answer: 'Das ist nicht bestätigt. Bestätigt ist die Gamescom-Teilnahme von FLEXUS, nicht eine öffentliche Hands-on-Station für Dear Passengers.' },
       { question: 'Welche Inhalte hat die Dear Passengers Demo?', answer: 'Der Umfang ist unbekannt. Aussagen zu Mission, Spielerzahl, Fortschritt oder Dauer wären derzeit Vermutungen.' }
     ],
     related: ['dear-passengers-download', 'dear-passengers-gameplay', 'dear-passengers-release', 'dear-passengers-news'],
@@ -294,7 +294,7 @@ export const germanGuides: GermanGuide[] = [
     keyword: 'Dear Passengers Download',
     title: 'Dear Passengers Download: Steam, Demo und APK sicher prüfen',
     description: 'Der Dear Passengers Download ist noch nicht verfügbar. So prüfen Sie Steam, Demo, APK, Android-Angebote und vermeintliche Keys anhand offizieller Quellen.',
-    eyebrow: 'DEUTSCHER DOWNLOAD-CHECK · STAND 24.07.2026',
+    eyebrow: 'DEUTSCHER DOWNLOAD-CHECK · STAND 27.12.2026',
     h1: 'Dear Passengers Download:',
     h1Accent: 'Offizieller Zugang statt falscher Dateien',
     intro: 'Ein offizieller Dear Passengers Download ist noch nicht verfügbar. Das Spiel kann auf Steam vorgemerkt, aber weder gekauft noch installiert werden. Dieser deutsche Sicherheitsguide erklärt, wo die Vollversion oder Demo später erscheinen kann und warum APK-, Key- und Direktdownload-Angebote derzeit nicht als offiziell gelten.',
@@ -304,7 +304,7 @@ export const germanGuides: GermanGuide[] = [
     heroAlt: 'Redaktionelle Sicherheitsgrafik zum offiziellen Dear Passengers Download über Steam',
     sections: [
       { id: 'verfuegbar', kicker: 'VERFÜGBARKEIT', heading: 'Kann man Dear Passengers herunterladen?', paragraphs: [
-        'Noch nicht. Steam nennt 2026 als Veröffentlichungsfenster, zeigt aber keinen Kaufen-, Installieren- oder Demo-Button. Der aktuelle Dear Passengers Download besteht deshalb nur als zukünftige Möglichkeit. Die Wunschliste speichert Interesse und kann über Updates informieren; sie lädt keine spielbare Datei herunter und ist keine Vorbestellung.',
+        'Noch nicht. Steam nennt das erste Quartal 2027 als Veröffentlichungsfenster, zeigt aber keinen Kaufen-, Installieren- oder Demo-Button. Der aktuelle Dear Passengers Download besteht deshalb nur als zukünftige Möglichkeit. Die Wunschliste speichert Interesse und kann über Updates informieren; sie lädt keine spielbare Datei herunter und ist keine Vorbestellung.',
         'FLEXUS hat eine spätere öffentliche Demo als Plan erwähnt. Auch diese Fassung steht noch nicht bereit. Ein angekündigter Test und ein veröffentlichter Download sind unterschiedliche Zustände. Erst wenn die offizielle Produktseite oder ein eindeutig zugeordneter Entwicklerkanal einen Zugang anbietet, kann von einem echten Dear Passengers Download gesprochen werden.',
         'Automatisch erzeugte Händlerseiten können Platzhalterpreise oder Kalenderdaten zeigen. Solche Einträge belegen weder Bestand noch Zugriff. [[/de/dear-passengers-release/|Der deutsche Release-Check]] dokumentiert den verbindlichen Store-Status; [[/de/dear-passengers-demo/|der Demo-Guide]] verfolgt den Testzugang separat.'
       ]},
@@ -356,7 +356,7 @@ export const germanGuides: GermanGuide[] = [
     keyword: 'Dear Passengers Systemanforderungen',
     title: 'Dear Passengers Systemanforderungen: Offizielle PC-Specs',
     description: 'Offizielle Dear Passengers Systemanforderungen: Windows 10, CPU, 8 GB RAM, GTX 1060 oder RX 6600 XT, DirectX 12, Speicher und offene Empfehlungen.',
-    eyebrow: 'DEUTSCHER PC-CHECK · STAND 24.07.2026',
+    eyebrow: 'DEUTSCHER PC-CHECK · STAND 27.12.2026',
     h1: 'Dear Passengers Systemanforderungen:',
     h1Accent: 'Mindestwerte für Windows-PC',
     intro: 'Die Dear Passengers Systemanforderungen nennen bereits Mindestwerte für Windows-PC, aber noch keine empfohlenen Specs oder Leistungsziele. Dieser deutsche Hardware-Guide übernimmt die Steam-Tabelle exakt, erklärt ihre Grenzen und trennt offizielle Angaben von vorsichtiger Einordnung.',
@@ -417,7 +417,7 @@ export const germanGuides: GermanGuide[] = [
     keyword: 'Dear Passengers Trailer',
     title: 'Dear Passengers Trailer: Szenen und Gameplay erklärt',
     description: 'Der Dear Passengers Trailer im deutschen Faktencheck: Cockpit, Kabinenservice, Passagiere, Fracht, Wetter und sichtbare Szenen ohne Spekulation.',
-    eyebrow: 'DEUTSCHE TRAILERANALYSE · STAND 24.07.2026',
+    eyebrow: 'DEUTSCHE TRAILERANALYSE · STAND 27.12.2026',
     h1: 'Dear Passengers Trailer:',
     h1Accent: 'Was wirklich zu sehen ist',
     intro: 'Der Dear Passengers Trailer zeigt Cockpit, Kabinenservice, riskante Fracht und eskalierende Zwischenfälle. Er vermittelt den Ton des Koop-Spiels, beantwortet aber nicht jede Frage zu Steuerung, Umfang oder Spielerzahl. Diese deutsche Analyse trennt sichtbare Beobachtung von bestätigter Produktfunktion.',
@@ -465,7 +465,7 @@ export const germanGuides: GermanGuide[] = [
     faqs: [
       { question: 'Wo kann man den offiziellen Dear Passengers Trailer sehen?', answer: 'Über die offizielle Steam-Seite und den eindeutig zugeordneten FLEXUS-Kontext. Medien-Reuploads sind keine neue Produktankündigung.' },
       { question: 'Zeigt der Dear Passengers Trailer echtes Gameplay?', answer: 'Er zeigt spielnahe Szenen aus Cockpit und Kabine. Ohne Entwicklerangabe lässt sich jedoch nicht jede Sequenz als unveränderte Echtzeitaufnahme oder finales UI bestätigen.' },
-      { question: 'Bestätigt der Trailer die Spielerzahl?', answer: 'Nein. Sichtbare Figuren sind keine technische Lobbyangabe.' },
+      { question: 'Bestätigt der Trailer die Spielerzahl?', answer: 'Nein. Die aktuelle Obergrenze von vier Personen nannte FLEXUS in der Fragerunde vom 2. Oktober.' },
       { question: 'Sieht man Pilot und Kabinencrew?', answer: 'Ja. Cockpitsteuerung und Kabinenarbeit werden gezeigt und stimmen mit der Steam-Beschreibung überein.' },
       { question: 'Bestätigt der Trailer PS5 oder Xbox?', answer: 'Nein. Windows-PC über Steam ist weiterhin die einzige offiziell genannte Plattform.' },
       { question: 'Ist der Dear Passengers Trailer ein Release-Trailer?', answer: 'Nein. Er kündigt das Spiel an, bestätigt aber keinen genauen Veröffentlichungstag und keine verfügbare Vollversion.' }
@@ -475,38 +475,43 @@ export const germanGuides: GermanGuide[] = [
   {
     slug: 'dear-passengers-news',
     englishPath: '/dear-passengers-news/',
-    modifiedDate: '2026-09-18',
-    verifiedDate: '02.09.2026',
+    modifiedDate: '2026-12-27',
+    verifiedDate: '27.12.2026',
     keyword: 'Dear Passengers News',
     title: 'Dear Passengers News: Release, Demo und Wunschlisten-Updates',
-    description: "FLEXUS meldet Steam-Wunschlisten Top 3. FLEXUS meldete am 5.",
-    eyebrow: 'DEUTSCHER NEWS-TRACKER · AKTUALISIERT 02.09.2026',
+    description: 'Dear Passengers News: Steam nennt das erste Quartal 2027. Die Oktober-Meldungen von FLEXUS zu Koop für bis zu vier Personen und geschlossenen Tests.',
+    eyebrow: 'DEUTSCHER NEWS-TRACKER · AKTUALISIERT 27.12.2026',
     h1: 'Dear Passengers News:',
     h1Accent: 'Bestätigte Meldungen im Zeitverlauf',
-    intro: "FLEXUS meldete am 5. September 2026 UTC (6. September in Peking), dass Dear Passengers die Top 3 der Steam-Wunschlisten erreicht habe. Die Originalmeldung wurde hier am 18. September geprüft. Das ist eine datierte Entwicklerangabe, kein heutiger Live-Rang. Der Beitrag nennt weder eine neue Wunschlistenzahl noch einen Preis, Demo-Termin oder Veröffentlichungstag.",
-    answer: "FLEXUS meldete am 5. September 2026 UTC (6. September in Peking), dass Dear Passengers die Top 3 der Steam-Wunschlisten erreicht habe. Die Originalmeldung wurde hier am 18. September geprüft. Das ist eine datierte Entwicklerangabe, kein heutiger Live-Rang. Der Beitrag nennt weder eine neue Wunschlistenzahl noch einen Preis, Demo-Termin oder Veröffentlichungstag.",
+    intro: 'Steam nennt für die Windows-Version jetzt das erste Quartal 2027. Zuvor war 2026 angegeben. Ein genauer Tag, der Preis und ein öffentlicher Demo-Download stehen noch aus.',
+    answer: 'Bei der Prüfung am 27. Dezember 2026 stand auf Steam das erste Quartal 2027. Die jüngste Steam-Meldung ist der Halloween-Beitrag vom 30. Oktober. In der Fragerunde vom 2. Oktober nannte FLEXUS eine Obergrenze von vier Personen im Online-Koop und kündigte Pläne für geschlossene Tests an.',
     note: 'Ranglistenstände werden mit Datum gespeichert, weil sie sich ändern können. Wunschlistenzahlen sind als Entwicklerangabe gekennzeichnet und nicht als unabhängig auditierte Steam-Kontodaten dargestellt.',
-    heroImage: '/images/release-date.webp',
-    heroAlt: 'Redaktionelle Dear Passengers Terminalszene für den deutschen News-Tracker',
+    heroImage: '/images/hero-bg.webp',
+    heroAlt: 'Flugzeug und Crew aus Dear Passengers für den deutschen News-Tracker',
     sections: [
+      { id: 'steam-check', kicker: '27.12.2026 · STORE-CHECK', heading: 'Steam nennt das erste Quartal 2027', paragraphs: [
+        'Der [[https://store.steampowered.com/app/4534960/Dear_Passengers/|Steam-Eintrag für Dear Passengers]] nennt jetzt Januar bis März 2027 als Zeitfenster. Der 27. Dezember ist unser Prüfdatum. Wann FLEXUS den Eintrag geändert hat, ist nicht bekannt.',
+        'Im [[https://store.steampowered.com/news/app/4534960/|Steam-Newsfeed]] ist der Halloween-Beitrag vom 30. Oktober die jüngste Meldung. Am 2. Oktober bestätigte FLEXUS in einer Fragerunde, dass zwei Personen gemeinsam spielen können und die aktuelle Obergrenze bei vier liegt. Der Beitritt ist per Einladung oder Raumcode möglich.',
+        'Für Informationen zu geschlossenen Tests verweist FLEXUS auf Discord. Bei der Prüfung gab es auf Steam keine öffentliche Anmeldung und keinen Demo-Download.'
+      ]},
       { id: 'flexus-top-three', kicker: 'FLEXUS · 2026-09-05 UTC', heading: "FLEXUS meldet Steam-Wunschlisten Top 3", paragraphs: ["FLEXUS meldete am 5. September 2026 UTC (6. September in Peking), dass Dear Passengers die Top 3 der Steam-Wunschlisten erreicht habe. Die Originalmeldung wurde hier am 18. September geprüft. Das ist eine datierte Entwicklerangabe, kein heutiger Live-Rang. Der Beitrag nennt weder eine neue Wunschlistenzahl noch einen Preis, Demo-Termin oder Veröffentlichungstag.", "[[https://x.com/Flexus_Games/status/2096355416355533302|Originalmeldung von FLEXUS]]"] },
-      { id: 'aktuell', kicker: 'AKTUELL', heading: 'Die neuesten Dear Passengers News', paragraphs: [
+      { id: 'aktuell', kicker: 'RÜCKBLICK', heading: 'Wunschlisten im Juli und September', paragraphs: [
         'Am 02.09.2026 stand Dear Passengers in einer ohne persönliche Präferenzfilter geprüften Momentaufnahme der öffentlich sichtbaren Steam-Liste „Top Wishlists“ auf Platz 4. Diese Position kann sich ändern und ist weder Verkaufsrang noch Qualitätswertung. Sie wird deshalb immer mit Prüfdatum und Listenart genannt.',
-        'FLEXUS meldete am 31.07.2026 offiziell zwei Millionen Steam-Wunschlisten. Das ist eine datierte Entwicklerangabe, keine öffentlich auditierbare Valve-Livezahl. Daraus lassen sich weder aktive Spieler noch Verkäufe oder Umsatz berechnen. Der Beitrag vom 31.07. bleibt am 02.09.2026 die jüngste Dear-Passengers-spezifische Meldung im Steam-Newsfeed.',
-        'Trotz der Reichweite änderte sich der Store-Status nicht: 2026, Windows-PC, Einzelspieler und Online-Koop. Kein genauer Tag, kein Preis und kein Kaufbutton. [[/de/dear-passengers-release/|Der Release-Guide]] hält diese Felder getrennt von kurzfristigen Ranglistenmeldungen.'
+        'FLEXUS meldete am 31.07.2026 offiziell zwei Millionen Steam-Wunschlisten. Das ist eine datierte Entwicklerangabe, keine öffentlich auditierbare Valve-Livezahl. Daraus lassen sich weder aktive Spieler noch Verkäufe oder Umsatz berechnen. Im Oktober folgten zwei weitere Beiträge auf Steam.',
+        'Die damalige Store-Seite führte noch 2026 als Ziel. Heute gilt das erste Quartal 2027. Der [[/de/dear-passengers-release/|Release-Guide]] erklärt das Zeitfenster für Windows-PC.'
       ]},
       { id: 'timeline', kicker: 'ZEITLEISTE', heading: 'Dear Passengers News seit der Ankündigung', paragraphs: [
-        'Nach der öffentlichen Vorstellung meldete FLEXUS zunächst 700.000 Einträge innerhalb von 36 Stunden, danach eine Million, am 19.07. 1,5 Millionen und am 31.07. zwei Millionen. Jede Zahl ist ein datierter Studiobericht. Der Stand vom 31.07. ersetzt ältere Werte als jüngste Meldung, ist aber kein unabhängiger Live-Zähler.',
+        'Nach der öffentlichen Vorstellung meldete FLEXUS zunächst 700.000 Einträge innerhalb von 36 Stunden, danach eine Million, am 19.07. 1,5 Millionen und am 31.07. zwei Millionen. Jede Zahl ist ein datierter Studiobericht. Der Stand vom 31.07. ist die jüngste dieser Zahlen und kein unabhängiger Live-Zähler.',
         'Die öffentliche Rangfolge wurde ebenfalls nur als Momentaufnahme gespeichert: Platz 12 am 22.07., Platz 9 am 24.07., Platz 4 am 29.08. und erneut Platz 4 am 02.09.2026 bei Prüfungen ohne persönliche Präferenzfilter. Diese historischen Punkte zeigen Bewegung, garantieren aber keine dauerhafte Position.',
-        'Der jüngste produktspezifische Steam-Newsbeitrag vom 31.07. kündigte außerdem ein Gameplay-Video in Vorbereitung an. Bis zur Prüfung am 02.09. erschien im Steam-Newsfeed keine neuere Dear-Passengers-Meldung und kein entsprechendes neues Gameplay-Video. Eine angekündigte Vorbereitung wird nicht als Veröffentlichung dargestellt.'
+        'Am 31. Juli sprach FLEXUS über ein geplantes Gameplay-Video. Im Oktober folgten die Fragerunde zum Spiel und die Halloween-Meldung. Der genaue Veröffentlichungstag der Vollversion ist weiterhin offen.'
       ]},
       { id: 'demo', kicker: 'DEMO', heading: 'Neuigkeiten zur geplanten Demo', paragraphs: [
         'FLEXUS hatte eine Gamescom-Fassung und eine spätere öffentliche Demo als Plan beschrieben. Die Messe endete am 30.08.2026; in der offiziellen Nachlese vom 31.08. nennt Games Gathering FLEXUS als B2B-Teilnehmer. Diese Bestätigung der Studioteilnahme belegt jedoch weder, dass ein Dear-Passengers-Build gezeigt wurde, noch dass Besucher ihn öffentlich ausprobieren konnten.',
         'Auf Steam gibt es weiterhin keinen Demo-Button, keinen Playtest und keinen Termin. Auch Umfang, Spielerzahl und Systemanforderungen eines Testbuilds fehlen. [[/de/dear-passengers-demo/|Der deutsche Demo-Guide]] trennt Studioauftritt, mögliche Messeversion und öffentlichen Heimzugang.',
         'Gamescom-Berichte können Beobachtungen erst dann belegen, wenn Dear Passengers, Build und Zugang eindeutig zugeordnet sind. Ein Studioauftritt allein ist keine Produktvorführung; ein Messeeindruck wäre außerdem keine automatische Rezension der Vollversion und kein Beweis für einen Heimdownload.'
       ]},
-      { id: 'release', kicker: 'RELEASE', heading: 'Was sich beim Release nicht geändert hat', paragraphs: [
-        'Steam zeigt weiter das breite Fenster 2026. Ein früheres Entwicklerinterview nannte ungefähr den Herbst als Ziel, während eine spätere Aussage betonte, dass kein genauer Termin feststeht. Die aktuelle Store-Angabe ist verbindlicher als ein ungefähres Entwicklungsziel. Einen Monat oder Tag aus „Herbst“ abzuleiten wäre nicht korrekt.',
+      { id: 'release', kicker: 'RELEASE', heading: 'Welchen Zeitraum nennt Steam jetzt?', paragraphs: [
+        'Steam hat die frühere Angabe 2026 durch das erste Quartal 2027 ersetzt. Auch das zeitweise genannte Herbstziel aus einem Interview ist damit überholt. Das aktuelle Zeitfenster lässt noch offen, in welchem Monat das Spiel erscheinen soll.',
         'Windows-PC über Steam bleibt die einzige bestätigte Plattform. Es gibt keine offiziellen Store-Einträge für PS5, Xbox oder Nintendo Switch. Auch Preis, Editionen und Vorbestellung fehlen. Platzhalterdaten von Händlern sind keine Dear Passengers News des Studios.',
         'Die News-Seite wird aktualisiert, wenn Steam oder FLEXUS eines dieser Felder ändert. Dann werden Originalquelle, Veröffentlichungszeit und betroffene Seite gemeinsam angepasst. Dadurch bleiben deutsche Release-, Download- und Plattformtexte konsistent.'
       ]},
@@ -516,7 +521,7 @@ export const germanGuides: GermanGuide[] = [
         'Neue Belege werden nach Herkunft bewertet. Direkte Dateien, nachvollziehbare Credits oder detaillierte Entwicklerdokumentation wären stärker als erneut geteilte Behauptungen. Dieser Guide vermeidet sowohl pauschale Entlastung als auch unbelegte Anschuldigung.'
       ]},
       { id: 'offen', kicker: 'WEITERHIN OFFEN', heading: 'Welche Meldungen noch fehlen', paragraphs: [
-        'Nicht bekannt sind genauer Release-Tag, Euro-Preis, Demo-Zugang, maximale Spielerzahl, empfohlene Hardware, Controller-Support, Steam-Deck-Einstufung und weitere Plattformen. Auch Kampagnenumfang, Flugzeuganzahl, Routen und Fortschritt sind unbeschrieben. Suchergebnisse können dafür Seiten anzeigen, aber keine Seite erzeugt dadurch eine Tatsache.',
+        'Noch offen sind der genaue Release-Tag, der Euro-Preis, der Demo-Zugang, die empfohlene Hardware, die Steam-Deck-Einstufung und weitere Plattformen. Controller-Unterstützung ist geplant. Der Fortschritt soll über einzelne Flüge hinaus erhalten bleiben.',
         'Die englische und deutsche Berichterstattung erhält erst bei unabhängiger Suchabsicht eigene Fachseiten. Bestehende Guides übernehmen eine Änderung, wenn sie inhaltlich zu ihrem Thema passt. Dadurch vermeiden wir viele dünne Dear Passengers News-Seiten, die nur denselben Absatz mit neuem Datum wiederholen.',
         'Der aktuelle Überblick ist bewusst ein rollender Tracker. Kleine Social-Media-Aktivitäten ohne Produktinformation werden nicht als große Meldung aufgeblasen. Wichtige Änderungen erhalten sichtbares Datum, Quellenlink, Schema-Aktualisierung und interne Verweise.'
       ]},
@@ -527,8 +532,8 @@ export const germanGuides: GermanGuide[] = [
       ]}
     ],
     faqs: [
-      { question: 'Was sind die neuesten Dear Passengers News?', answer: "FLEXUS meldete am 5. September 2026 UTC (6. September in Peking), dass Dear Passengers die Top 3 der Steam-Wunschlisten erreicht habe. Die Originalmeldung wurde hier am 18. September geprüft. Das ist eine datierte Entwicklerangabe, kein heutiger Live-Rang. Der Beitrag nennt weder eine neue Wunschlistenzahl noch einen Preis, Demo-Termin oder Veröffentlichungstag." },
-      { question: 'Gibt es einen neuen Release-Termin?', answer: 'Nein. Steam nennt weiterhin nur 2026 und keinen genauen Tag oder Monat.' },
+      { question: 'Was sind die neuesten Dear Passengers News?', answer: 'Steam nennt für Windows jetzt das erste Quartal 2027. Der letzte Steam-Beitrag war die Halloween-Meldung vom 30. Oktober.' },
+      { question: 'Gibt es einen neuen Release-Termin?', answer: 'Das Zeitfenster hat sich von 2026 auf das erste Quartal 2027 verschoben. Einen konkreten Tag hat FLEXUS noch nicht genannt.' },
       { question: 'Ist die Dear Passengers Demo erschienen?', answer: 'Nein. Sie ist geplant, aber auf Steam noch nicht öffentlich verfügbar.' },
       { question: 'Wie viele Wunschlisten hat Dear Passengers?', answer: 'FLEXUS meldete am 31.07.2026 zwei Millionen. Das ist eine Entwicklerangabe und keine öffentlich auditierbare Live-, Verkaufs- oder Spielerzahl.' },
       { question: 'Kommt Dear Passengers für Konsole?', answer: 'Nicht angekündigt. Windows-PC über Steam ist weiterhin die einzige bestätigte Plattform.' },
@@ -542,13 +547,13 @@ export const germanGuides: GermanGuide[] = [
     keyword: 'Dear Passengers Features',
     title: 'Dear Passengers Features: Bestätigt, gezeigt oder unbekannt',
     description: 'Bestätigte Dear Passengers Features auf Deutsch: Koop, Solo, Pilot, Kabine, Physik, Wetter, Fracht, Plattformen, Demo und offene Gerüchte.',
-    eyebrow: 'DEUTSCHER FEATURE-CHECK · STAND 24.07.2026',
+    eyebrow: 'DEUTSCHER FEATURE-CHECK · STAND 27.12.2026',
     h1: 'Dear Passengers Features:',
     h1Accent: 'Fakten statt Gerüchte',
     intro: 'Die bestätigten Dear Passengers Features umfassen Einzelspieler, Online-Koop, Pilot- und Kabinenarbeit, physikbasierte Passagiere und Fracht sowie dynamisches Wetter. Viele häufig genannte Details sind dagegen nur im Trailer beobachtet oder noch unbekannt. Dieser deutsche Faktencheck hält die Kategorien auseinander.',
-    answer: 'Bestätigte Dear Passengers Features sind Einzelspieler, Online-Koop mit Freunden, das Steuern des Flugzeugs, Arbeit in der Kabine, physikbasierte Passagiere und Fracht, dynamisches Wetter, Turbulenzen, Luftlöcher und eine Risiko-Auszahlungs-Entscheidung vor dem Start. Lobbygröße, Crossplay, lokaler Koop, Voice-Chat, Fortschritt und Konsolen sind nicht bestätigt.',
+    answer: 'Bestätigte Dear Passengers Features sind Einzelspieler, Online-Koop mit Freunden, das Steuern des Flugzeugs, Arbeit in der Kabine, physikbasierte Passagiere und Fracht, dynamisches Wetter, Turbulenzen, Luftlöcher und eine Risiko-Auszahlungs-Entscheidung vor dem Start. FLEXUS nennt bis zu vier Personen im Koop, entfernungsabhängigen Sprachchat und Fortschritt über mehrere Flüge hinweg.',
     note: '„Bestätigt“ verlangt eine direkte Steam- oder FLEXUS-Aussage. „Beobachtet“ beschreibt sichtbares Material ohne Funktionszusage. „Unbekannt“ bedeutet, dass keine belastbare öffentliche Antwort vorliegt.',
-    heroImage: '/images/release-date.webp',
+    heroImage: '/images/hero-bg.webp',
     heroAlt: 'Dear Passengers Flugzeugmotiv für den deutschen Check bestätigter Features',
     sections: [
       { id: 'klassen', kicker: 'FAKTENKLASSEN', heading: 'Wie Dear Passengers Features bewertet werden', paragraphs: [
@@ -558,7 +563,7 @@ export const germanGuides: GermanGuide[] = [
       ]},
       { id: 'modi', kicker: 'SPIELMODI', heading: 'Solo und Online-Koop sind bestätigt', paragraphs: [
         'Steam führt Einzelspieler und Online-Koop. Das sind zwei bestätigte Dear Passengers Features. Online-Koop wird ausdrücklich mit Freunden beschrieben, und die Grundidee verteilt Arbeit zwischen Cockpit und Kabine. Eine maximale Spielerzahl wird nicht genannt. Sichtbare Figuren im Trailer dürfen nicht zu einer Zahl addiert werden.',
-        'Lokaler Koop und Splitscreen sind nicht markiert. Crossplay ist nicht angekündigt, weil nur Windows-PC bestätigt ist. Integrierter Voice-Chat, öffentliche Lobbys, Matchmaking, Serverbrowser und Join-in-Progress fehlen. Jedes dieser Felder benötigt eine eigene Bestätigung und wird nicht aus dem Begriff Online-Koop abgeleitet.',
+        'Für den Online-Koop nennt FLEXUS bis zu vier Personen, Einladungen, Raumcodes und einen entfernungsabhängigen Sprachchat. Lokaler Koop, Splitscreen, Crossplay, öffentliche Lobbys und ein Serverbrowser sind noch nicht bestätigt.',
         'Beim Einzelspieler ist offen, wie mehrere Rollen funktionieren. KI-Crew, Rollenwechsel und vereinfachte Aufgaben wären mögliche Lösungen, aber keine bestätigten Dear Passengers Features. [[/de/dear-passengers-spielerzahl/|Der Spielerzahl-Guide]] verfolgt Multiplayerdetails separat.'
       ]},
       { id: 'crew', kicker: 'BESATZUNG', heading: 'Pilot und Kabinencrew', paragraphs: [
@@ -577,19 +582,19 @@ export const germanGuides: GermanGuide[] = [
         'Das Wetter wirkt auf beide Crewbereiche. Der Pilot muss das Flugzeug kontrollieren, während die Kabine Folgen abfängt. Diese Abhängigkeit ist eine begründete Zusammenfassung offizieller Aussagen. Taktiken und optimale Rollen können erst nach einer spielbaren Demo verlässlich getestet werden.'
       ]},
       { id: 'plattform', kicker: 'PLATTFORM UND TECHNIK', heading: 'Welche technischen Features offen sind', paragraphs: [
-        'Windows-PC über Steam ist bestätigt. Controller-Unterstützung, Steam Deck, Mac, Linux und Konsolen sind nicht angekündigt. Ebenso fehlen Cross-Save, Cloud-Speicherung und Workshop-Support. Steam kann einzelne Standardfunktionen später anzeigen; bis dahin sind sie keine Dear Passengers Features.',
+        'Windows-PC über Steam ist angekündigt. FLEXUS plant Controller-Unterstützung und hat eine freie Tastenbelegung beschrieben. Eine vollständige HOTAS-Unterstützung ist derzeit nicht vorgesehen. Eine offizielle Steam-Deck-Einstufung sowie Versionen für Mac, Linux und Konsolen stehen noch aus.',
         'Die Mindestanforderungen nennen Windows 10, 8 GB RAM, GTX 1060 oder RX 6600 XT, DirectX 12 und 4 GB Speicher. Empfohlene Specs und Leistungsziele fehlen. [[/de/dear-passengers-systemanforderungen/|Der deutsche PC-Guide]] ordnet diese Werte ein, ohne FPS zu erfinden.',
         'Deutsch wird auf Steam derzeit als nicht unterstützt angezeigt. Gelistet sind Englisch, Arabisch, vereinfachtes Chinesisch, Türkisch, Ukrainisch und Japanisch für die Benutzeroberfläche. Diese deutschsprachige Website ist kein Beleg für eine deutsche Spiellokalisierung.'
       ]},
       { id: 'offen', kicker: 'OFFENE LISTE', heading: 'Noch nicht bestätigte Dear Passengers Features', paragraphs: [
-        'Unbekannt sind Kampagne, Missionszahl, Flugzeug- und Flughafenanzahl, Fortschritt, Schwierigkeitsmodi, Speichersystem und Barrierefreiheit. Auch Mods, Workshop, Roadmap, DLC und Post-Launch-Pläne fehlen. Bei einem frühen Entwicklungsstand ist das normal; es sollte nur nicht durch Genreannahmen ersetzt werden.',
+        'Der Fortschritt bleibt laut FLEXUS zwischen Flügen erhalten. Einzelheiten zu Speicherständen, Missionszahl, Flugzeugen, Flughäfen und Barrierefreiheit sind noch offen.',
         'Preis, exakter Release-Tag und öffentliche Demo sind ebenfalls nicht verfügbar. Die Demo ist geplant, aber ohne Zugang. Eine Händlerseite mit Platzhalterdatum oder Preisalarm ist keine Featurebestätigung. [[/de/dear-passengers-download/|Der Download-Guide]] schützt vor falscher Verfügbarkeit.',
         'Dieser Faktencheck wird als Register gepflegt. Eine neue Quelle ändert nur die betroffene Zeile und die verknüpften Fachseiten. Hinweise können über [[/de/kontakt/|Kontakt]] eingereicht werden. Screenshots ohne Originalkontext erhalten keinen bestätigten Status.'
       ]}
     ],
     faqs: [
       { question: 'Welche Dear Passengers Features sind bestätigt?', answer: 'Solo, Online-Koop, Pilot- und Kabinenarbeit, physikbasierte Passagiere und Fracht, Wetter, Turbulenzen, Luftlöcher und Risiko gegen Auszahlung.' },
-      { question: 'Ist Voice-Chat bestätigt?', answer: 'Nein. Online-Koop beweist keinen integrierten Sprachchat.' },
+      { question: 'Ist Voice-Chat bestätigt?', answer: 'FLEXUS hat entfernungsabhängigen Sprachchat in der Fragerunde vom 2. Oktober erwähnt.' },
       { question: 'Gibt es Crossplay?', answer: 'Nicht angekündigt. Nur Windows-PC über Steam ist bestätigt.' },
       { question: 'Hat Dear Passengers eine Kampagne?', answer: 'Eine Kampagnenstruktur oder Länge ist noch nicht beschrieben.' },
       { question: 'Ist eine Demo ein bestätigtes Feature?', answer: 'Die Demo ist als Plan bestätigt, aber noch nicht öffentlich verfügbar und ohne Termin.' },
@@ -603,7 +608,7 @@ export const germanGuides: GermanGuide[] = [
     keyword: 'Dear Passengers Rollen',
     title: 'Dear Passengers Rollen: Pilot und Kabinencrew erklärt',
     description: 'Dear Passengers Rollen auf Deutsch: bestätigte Aufgaben für Pilot und Kabinencrew, Fracht, Service, Notfälle, Solo und Koop ohne erfundene Klassen.',
-    eyebrow: 'DEUTSCHER ROLLEN-GUIDE · STAND 24.07.2026',
+    eyebrow: 'DEUTSCHER ROLLEN-GUIDE · STAND 27.12.2026',
     h1: 'Dear Passengers Rollen:',
     h1Accent: 'Pilot und Kabinencrew im Vergleich',
     intro: 'Die Dear Passengers Rollen verteilen Verantwortung zwischen Cockpit und Kabine. Offiziell bestätigt sind das Steuern des Flugzeugs sowie Service, Passagierkontrolle und Frachtschutz. Eine feste Klassenliste mit Co-Pilot, Mechaniker oder Cargo-Spezialist hat FLEXUS dagegen noch nicht veröffentlicht.',
@@ -615,11 +620,11 @@ export const germanGuides: GermanGuide[] = [
       { id: 'vergleich', kicker: 'ROLLENVERGLEICH', heading: 'Welche Dear Passengers Rollen sind bestätigt?', paragraphs: [
         'Steam sagt, dass Spieler das Flugzeug steuern oder in der Kabine arbeiten. Damit sind Pilot und Kabinencrew als Aufgabenbereiche bestätigt. Die Dear Passengers Rollen werden nicht als klassische RPG-Klassen mit Werten, Talenten oder Leveln beschrieben. Eine Person kann möglicherweise Aufgaben wechseln; ob und wann das geschieht, ist offen.',
         'Die Kabinenarbeit umfasst Passagierservice, Schutz der Fracht und Reaktion auf Probleme. Im Cockpit steht die Kontrolle des Flugzeugs bei Wetter und Turbulenzen im Mittelpunkt. Beide Bereiche beeinflussen einander. Eine schlechte Flugbewegung kann die Kabine destabilisieren, während ein ungelöstes Problem die gesamte Crew bindet.',
-        'Eine feste Mindestbesetzung ist unbekannt, weil die maximale Spielerzahl fehlt. [[/de/dear-passengers-spielerzahl/|Der Koop-Guide]] erklärt die technische Lücke. Dieser Rollenvergleich beschreibt deshalb Verantwortung, nicht die Anzahl benötigter Personen.'
+        'Die Crew kann zu zweit starten und umfasst online derzeit höchstens vier Personen. Der [[/de/dear-passengers-spielerzahl/|Koop-Guide]] erklärt Einladungen und Raumcodes. Welche Aufgabe wer übernimmt, kann die Gruppe untereinander abstimmen.'
       ]},
       { id: 'pilot', kicker: 'COCKPIT', heading: 'Was macht der Pilot?', paragraphs: [
         'Der Pilot steuert das Flugzeug. Dynamisches Wetter, Turbulenzen und Luftlöcher sind bestätigt und können die Kabine beeinflussen. Der Trailer zeigt eine Ego-Perspektive im Cockpit. Nicht bekannt sind Instrumententiefe, Navigation, Treibstoff, Start- und Landeabläufe oder ein realistischer Simulationsmodus.',
-        'Im Koop liegt die wichtigste bestätigte Wechselwirkung in der Bewegung: Der Pilot muss den Flug kontrollieren, während andere Personen lose Gegenstände und Passagiere sichern. Kommunikation ist daher eine plausible Teamnotwendigkeit, aber ein integrierter Voice-Chat ist nicht bestätigt. Die Dear Passengers Rollen erklären Zusammenarbeit, nicht automatisch Kommunikationssoftware.',
+        'Der Pilot kontrolliert den Flug, während die übrige Crew lose Gegenstände und Passagiere sichert. FLEXUS erwähnte entfernungsabhängigen Sprachchat und erklärte, dass der Pilot das Steuer gelegentlich kurz verlassen kann. Wie das Flugzeug dabei stabil bleibt, ist noch nicht im Detail beschrieben.',
         'Ob mehrere Personen im Cockpit Aufgaben teilen können, ist offen. Ein Co-Pilot ist keine offiziell benannte Klasse. Falls FLEXUS später Instrumente oder Mehrplatzsteuerung zeigt, wird diese Rolle neu bewertet. Bis dahin bleibt „Pilot“ die belastbare Bezeichnung.'
       ]},
       { id: 'kabine', kicker: 'KABINENSERVICE', heading: 'Aufgaben der Kabinencrew', paragraphs: [
@@ -633,8 +638,8 @@ export const germanGuides: GermanGuide[] = [
         'Die Auswahl am Boden und die Folgen in der Luft bilden einen gemeinsamen Ablauf. [[/de/dear-passengers-gameplay/|Der Gameplay-Guide]] erklärt diese Risiko-Auszahlungs-Verbindung. Rollenempfehlungen werden erst nach einer Demo zu praktischen Strategien.'
       ]},
       { id: 'notfall', kicker: 'NOTFÄLLE', heading: 'Reparaturen und spontane Verantwortung', paragraphs: [
-        'Trailer und Beschreibung zeigen eskalierende Probleme. Crewmitglieder reagieren auf Schäden und Chaos. Ob es eine feste Mechanikerklasse gibt, ist nicht bestätigt. Werkzeuge in einer Szene können interaktiv sein, verraten aber keine dauerhafte Rolle oder Fähigkeitstabelle.',
-        'In einem flexiblen Team kann die nächste verfügbare Person einen Notfall übernehmen. In einem Klassensystem könnten Aufgaben gebunden sein. FLEXUS hat diese Designentscheidung noch nicht erklärt. Der Guide nennt daher „Notfallverantwortung“ als Arbeit, nicht „Mechaniker“ als bestätigte Dear Passengers Rolle.',
+        'Trailer und Beschreibung zeigen eskalierende Probleme. Crewmitglieder reagieren auf Schäden und Chaos. Feste Klassen sind derzeit nicht geplant. Werkzeuge in einer Szene können interaktiv sein, verraten aber keine dauerhafte Rolle oder Fähigkeitstabelle.',
+        'Wenn sich Fracht löst, kann die Gruppe vorher absprechen, wer den Zwischenfall übernimmt. Das Studio plant aktuell keine festen Klassen. Die Bezeichnung „Mechaniker“ beschreibt hier lediglich eine mögliche Aufgabe.',
         'Auch Wiederbelebung, Gesundheit, Tod und Respawn sind nicht öffentlich beschrieben. Spektakuläre Trailerbilder sollten nicht als genaue Regel gelesen werden. Praktische Notfalltipps wären vor einer spielbaren Version verfrüht.'
       ]},
       { id: 'solo', kicker: 'SOLO', heading: 'Wie funktionieren Rollen im Einzelspieler?', paragraphs: [
@@ -644,12 +649,12 @@ export const germanGuides: GermanGuide[] = [
       ]},
       { id: 'team', kicker: 'TEAMPLAN', heading: 'Sinnvolle Aufteilung ohne erfundene Klassen', paragraphs: [
         'Ein Team kann vor dem Start Verantwortung besprechen: eine Person hält das Flugzeug stabil, eine beobachtet Passagiere, eine achtet auf Fracht und alle reagieren auf Notfälle. Das ist eine taktische Interpretation der bestätigten Aufgaben. Es wird nicht als Menü, Bonus oder vorgeschriebene Besetzung verkauft.',
-        'Die beste Aufteilung hängt von der tatsächlichen Spielerzahl, Mission und Schwierigkeit ab. Da alle drei unbekannt sind, bleiben Empfehlungen vorläufig. Die Dear Passengers Rollen sollen Kommunikation erleichtern, nicht Erwartungen an ein noch nicht erklärtes Klassensystem festschreiben.',
+        'Zu zweit kann eine Person den Kabinendienst mit der Ladungssicherung kombinieren. Mit vier Personen lässt sich beides trennen. FLEXUS plant derzeit keine festen Klassen. Diese Aufteilung ist daher ein Vorschlag für die Gruppe.',
         'Neue offizielle Rollen, Fähigkeiten oder Auswahlbildschirme werden mit Quelle und Datum ergänzt. Hinweise können über [[/de/kontakt/|die Kontaktseite]] eingereicht werden. Trailerzählungen und Fanbegriffe erhalten ohne Entwicklerbeleg keinen bestätigten Status.'
       ]}
     ],
     faqs: [
-      { question: 'Welche Dear Passengers Rollen gibt es?', answer: 'Bestätigt sind Pilot und Kabinencrew als Tätigkeitsbereiche. Eine feste Klassenliste ist noch nicht veröffentlicht.' },
+      { question: 'Welche Dear Passengers Rollen gibt es?', answer: 'Bestätigt sind Pilot und Kabinencrew als Tätigkeitsbereiche. FLEXUS plant derzeit keine festen Klassen.' },
       { question: 'Was macht der Pilot?', answer: 'Er steuert das Flugzeug und reagiert auf Wetter, Turbulenzen und Luftlöcher. Die Tiefe des Flugmodells ist offen.' },
       { question: 'Was macht die Kabinencrew?', answer: 'Sie bedient Passagiere, schützt Fracht und kontrolliert Probleme in der Kabine.' },
       { question: 'Gibt es einen Co-Piloten?', answer: 'Nicht als offizielle Klasse bestätigt. Mehrere Cockpitaufgaben oder Mehrplatzsteuerung sind noch unbekannt.' },
@@ -664,7 +669,7 @@ export const germanGuides: GermanGuide[] = [
     keyword: 'Dear Passengers Entwickler',
     title: 'Dear Passengers Entwickler: Wer ist FLEXUS Games?',
     description: 'Der Dear Passengers Entwickler FLEXUS im deutschen Studio-Profil: Herkunft, frühere Spiele, Entwicklung, Wunschlisten, Demo und Release-Aussagen.',
-    eyebrow: 'DEUTSCHES STUDIO-PROFIL · STAND 24.07.2026',
+    eyebrow: 'DEUTSCHES STUDIO-PROFIL · STAND 27.12.2026',
     h1: 'Dear Passengers Entwickler:',
     h1Accent: 'Wer hinter FLEXUS Games steht',
     intro: 'Der Dear Passengers Entwickler und Publisher ist FLEXUS. Das Studio wurde 2020 gegründet, arbeitete zuvor vor allem an Mobile-Spielen und entwickelt mit Dear Passengers ein PC-Koop-Spiel für Steam. Dieses deutsche Profil trennt Store-Fakten, direkte Interviewaussagen und nicht unabhängig überprüfbare Erfolgsangaben.',
@@ -685,7 +690,7 @@ export const germanGuides: GermanGuide[] = [
       ]},
       { id: 'entwicklung', kicker: 'PRODUKTION', heading: 'Wie lange wird Dear Passengers entwickelt?', paragraphs: [
         'Direkte Studiointerviews beschreiben einen längeren Entwicklungsprozess und die Bedingungen, unter denen das Team arbeitete. Ein Interviewdatum ist eine Momentaufnahme; Teamgröße, Budget und Zeitplan können sich ändern. Exakte Produktionszahlen werden nur mit Zuschreibung wiedergegeben.',
-        'FLEXUS nennt 2026 als Zieljahr, während Steam ebenfalls 2026 anzeigt. Eine frühere Aussage sprach ungefähr vom Herbst, eine spätere betonte, dass kein genauer Termin feststeht und Qualität Vorrang hat. Der Dear Passengers Entwickler hat damit ein Ziel, aber keinen verbindlichen Tag veröffentlicht.',
+        'Steam nennt inzwischen das erste Quartal 2027. Die früheren Interviewaussagen zum Herbst 2026 beschreiben den damaligen Entwicklungsstand. Ein genauer Veröffentlichungstag ist weiterhin offen.',
         'Entwicklungsdauer erlaubt keine sichere Aussage über Umfang oder Qualität. Ein langer Prozess kann viele Gründe haben. Eine Rezension der fertigen Arbeit ist erst nach Veröffentlichung möglich. [[/de/dear-passengers-release/|Der Release-Guide]] hält Zeitfenster und feste Ankündigung auseinander.'
       ]},
       { id: 'erfolg', kicker: 'WUNSCHLISTEN', heading: 'Wie FLEXUS den schnellen Wunschlistenanstieg beschreibt', paragraphs: [
@@ -694,8 +699,8 @@ export const germanGuides: GermanGuide[] = [
         'Der [[/de/dear-passengers-news/|deutsche News-Tracker]] speichert Rangstände mit Datum. So bleibt eine spätere Bewegung nachvollziehbar, ohne ältere Werte als falsch zu löschen. Erfolgsangaben werden nicht mit erfundenen Echtzeit-Zählern dargestellt.'
       ]},
       { id: 'demo-release', kicker: 'AUSSAGEN', heading: 'Was FLEXUS zu Demo und Release sagt', paragraphs: [
-        'FLEXUS plant eine Gamescom-Fassung und eine spätere öffentliche Demo. Termin, Zugang und Umfang fehlen. Der Dear Passengers Entwickler bestätigt damit Absicht, nicht Verfügbarkeit. Steam besitzt aktuell keinen Demo- oder Playtest-Button.',
-        'Beim Release bleibt 2026 der bestätigte Store-Rahmen. Ein ungefähres Herbstziel aus einem früheren Interview ist nicht gleichbedeutend mit einem fixen Datum. Medien dürfen dieses Ziel zitieren, sollten es aber nicht als garantierten Monat darstellen.',
+        'FLEXUS nahm an der Gamescom 2026 teil und hatte eine spätere öffentliche Demo in Aussicht gestellt. In der Fragerunde vom 2. Oktober erwähnte das Studio zusätzlich geschlossene Tests. Auf Steam ist noch kein öffentlicher Download oder Testzugang verfügbar.',
+        'Für die Windows-Version ist das erste Quartal 2027 angegeben. Das Studio bestätigte in seiner Fragerunde außerdem, dass es das Spiel mit Unity entwickelt.',
         '[[/de/dear-passengers-demo/|Der Demo-Guide]] und [[/de/dear-passengers-release/|der Release-Guide]] aktualisieren getrennt. Ein Demo-Termin verändert nicht automatisch den Vollversionstermin, und eine Messeversion beweist keinen öffentlichen Heimdownload.'
       ]},
       { id: 'ki', kicker: 'ÖFFENTLICHE DEBATTE', heading: 'Wie Studioaussagen zur KI-Diskussion einzuordnen sind', paragraphs: [
@@ -714,7 +719,7 @@ export const germanGuides: GermanGuide[] = [
       { question: 'Woher kommt FLEXUS Games?', answer: 'Das Studio beschreibt einen 2020 gegründeten Kontext in Kyiv. Diese Historie stammt aus direkten Studiointerviews.' },
       { question: 'Welche Spiele hat FLEXUS vorher gemacht?', answer: 'Genannt werden Mobile-Titel wie Train Miner, Tower Craft und Dye Hard.' },
       { question: 'Wie viele Wunschlisten meldet FLEXUS?', answer: 'Das Studio berichtete über 1,5 Millionen Wunschlisten. Die Zahl ist eine Entwicklerangabe.' },
-      { question: 'Hat FLEXUS eine Demo bestätigt?', answer: 'Ja, als Plan für Gamescom und später öffentlich. Termin und Zugang fehlen.' },
+      { question: 'Hat FLEXUS eine Demo bestätigt?', answer: 'FLEXUS hatte eine öffentliche Demo nach der Gamescom in Aussicht gestellt. Ein Termin und ein Download stehen noch aus.' },
       { question: 'Ist FLEXUS mit Steam verbunden?', answer: 'FLEXUS ist Entwickler und Publisher des Produkts; Steam ist die Vertriebsplattform von Valve. Es handelt sich nicht um dasselbe Unternehmen.' }
     ],
     related: ['dear-passengers-news', 'dear-passengers-release', 'dear-passengers-demo', 'dear-passengers-bestaetigte-features'],
@@ -725,7 +730,7 @@ export const germanGuides: GermanGuide[] = [
     keyword: 'Spiele wie Dear Passengers',
     title: 'Spiele wie Dear Passengers: Koop-Chaos im Vergleich',
     description: 'Spiele wie Dear Passengers: Koop-Titel mit Physik, Crew-Aufgaben und gemeinsamem Chaos fair vergleichen – darunter R.E.P.O., Lethal Company und PlateUp!.',
-    eyebrow: 'DEUTSCHER KOOP-VERGLEICH · STAND 24.07.2026',
+    eyebrow: 'DEUTSCHER KOOP-VERGLEICH · STAND 27.12.2026',
     h1: 'Spiele wie Dear Passengers:',
     h1Accent: 'Koop, Physik und Crew-Chaos',
     intro: 'Spiele wie Dear Passengers verbinden gemeinsame Verantwortung, physikalische Pannen oder Dienstleistungsdruck. Kein veröffentlichter Titel ist identisch mit FLEXUS’ Flugzeugkonzept. Dieser deutsche Vergleich ordnet Alternativen nach nachvollziehbaren Gemeinsamkeiten ein, ohne Funktionen des unveröffentlichten Spiels vorwegzunehmen.',
@@ -737,7 +742,7 @@ export const germanGuides: GermanGuide[] = [
       { id: 'kriterien', kicker: 'AUSWAHL', heading: 'Wie Spiele wie Dear Passengers verglichen werden', paragraphs: [
         'Dear Passengers kombiniert Flugzeugsteuerung, Kabinenservice, Frachtwahl, Wetter und Physik. Da die Vollversion noch nicht spielbar ist, kann ein Vergleich nur die bestätigten Säulen verwenden. Spiele wie Dear Passengers werden danach ausgewählt, ob sie geteilte Rollen, physikalische Interaktion, Risiko gegen Belohnung oder koordinierten Service bieten.',
         'Ein Genrelabel allein reicht nicht. Ein realistischer Flugsimulator teilt zwar das Flugzeugmotiv, aber nicht zwingend die komische Crew-Arbeit. Ein Koop-Horrorspiel kann thematisch weit entfernt sein und trotzdem ähnliche Kommunikation oder physikalische Pannen erzeugen. Der Vergleich nennt deshalb immer den konkreten Überschneidungspunkt.',
-        'Dear Passengers hat noch keine bestätigte maximale Spielerzahl, Preis oder Demo. Diese offenen Felder werden nicht aus Alternativen abgeleitet. Kaufentscheidungen für andere Spiele sollten auf deren aktuellen offiziellen Storeseiten beruhen.'
+        'FLEXUS nennt für den Online-Koop derzeit bis zu vier Personen. Ein Preis und eine öffentliche Demo fehlen noch. Für einen Vergleich sollten Gruppen die jeweiligen Plattformen und Gruppengrößen aller Spiele einzeln prüfen.'
       ]},
       { id: 'physik', kicker: 'PHYSIK-KOOP', heading: 'R.E.P.O. und Human: Fall Flat', paragraphs: [
         'R.E.P.O. setzt auf kooperative Physik, das gemeinsame Bewegen von Gegenständen und riskante Ausflüge. Die Überschneidung liegt in Objekten, die unter Druck schwer kontrollierbar werden. Horror, Gegner und Bergungsstruktur unterscheiden es deutlich vom Flugdienst. Es ist ein Vergleich für physikalische Teamfehler, nicht für Luftfahrt.',
@@ -788,12 +793,12 @@ export const germanHomeGuide: GermanGuide = {
   chinesePath: '/zh-cn/',
   keyword: 'Dear Passengers Spiel',
   title: 'Dear Passengers Spiel: Gameplay, Release und Koop-Guide',
-  description: 'Das Dear Passengers Spiel auf Deutsch: bestätigtes Gameplay, Koop, Spielerzahl, Release 2026, Demo, Systemanforderungen, Trailer und FLEXUS-News.',
-  eyebrow: 'UNABHÄNGIGER DEUTSCHER SPIELE-GUIDE · STAND 29.07.2026',
+  description: 'Das Dear Passengers Spiel auf Deutsch: bestätigtes Gameplay, Koop, Spielerzahl, Release im ersten Quartal 2027, Demo, Systemanforderungen, Trailer und FLEXUS-News.',
+  eyebrow: 'UNABHÄNGIGER DEUTSCHER SPIELE-GUIDE · STAND 27.12.2026',
   h1: 'Dear Passengers Spiel:',
   h1Accent: 'Der komplette deutsche Koop-Guide',
   intro: 'Das Dear Passengers Spiel macht eine chaotische Fluggesellschaft zum Koop-Abenteuer: Eine Person steuert, die Kabinencrew versorgt Passagiere, riskante Fracht verspricht mehr Geld und Wetter verwandelt Routine in physikalisches Chaos. Dieser deutsche Hub bündelt bestätigte Fakten, offene Fragen und alle lokal recherchierten Guides.',
-  answer: 'Dear Passengers ist ein von FLEXUS entwickeltes Action-Adventure für Windows-PC mit Einzelspieler und Online-Koop. Das Dear Passengers Spiel ist für 2026 auf Steam geplant. Ein genauer Termin, Preis, öffentlicher Demo-Download, maximale Spielerzahl und Konsolenfassungen sind noch nicht bestätigt.',
+  answer: 'Das Dear Passengers Spiel von FLEXUS ist für das erste Quartal 2027 auf Steam für Windows-PC geplant. Ihr könnt allein oder mit einer Crew von aktuell bis zu vier Personen fliegen. Ein genauer Tag, Preis, öffentlicher Demo-Download und Konsolenfassungen sind noch nicht angekündigt.',
   note: 'Diese deutsche Ausgabe ist redaktionell lokalisiert und keine automatische Übersetzung. Begriffe wie Koop-Spiel, Gameplay, Spielerzahl, Release und Systemanforderungen folgen deutscher Such- und Mediensprache; Fakten stammen weiterhin aus Primärquellen.',
   heroImage: '/images/hero-bg.webp',
   heroAlt: 'Offizielle Kabinenszene aus dem Dear Passengers Spiel für den vollständigen deutschen Guide',
@@ -804,18 +809,18 @@ export const germanHomeGuide: GermanGuide = {
       'Deutsche Medien beschreiben den Titel natürlich als chaotisches Koop-Spiel, Airline-Chaos oder Physik-Koop. Diese Begriffe treffen die öffentliche Präsentation besser als eine wörtliche Übersetzung einzelner englischer Slogans. [[/de/dear-passengers-gameplay/|Der Gameplay-Guide]] erklärt den Ablauf im Detail.'
     ]},
     { id: 'status', kicker: 'FLUGSTATUS', heading: 'Release, Plattform und Preis', paragraphs: [
-      'Steam nennt 2026 als Veröffentlichungsfenster. Ein genauer Tag oder Monat fehlt. Eine frühere Interviewaussage nannte ungefähr den Herbst als Entwicklungsziel; eine spätere Aussage betonte, dass kein genauer Termin feststeht. Das Dear Passengers Spiel sollte deshalb nicht mit einem Platzhalterdatum wie 31.12.2026 beworben werden.',
+      'Das Zeitfenster auf Steam hat sich von 2026 auf das erste Quartal 2027 verschoben. Damit sind Januar bis März gemeint. Ein genauer Tag oder Monat steht noch nicht fest.',
       'Windows-PC über Steam ist die einzige bestätigte Plattform. PS5, Xbox, Nintendo Switch, Mac und Linux sind nicht angekündigt. Es gibt auch keinen veröffentlichten Preis, keine Editionen und keine Vorbestellung. Drittanbieter-Keys oder Preisalarme bestätigen weder Verfügbarkeit noch Kosten.',
       '[[/de/dear-passengers-release/|Der deutsche Release-Check]] führt Termin, Plattform und Sprache. [[/de/dear-passengers-download/|Der Download-Guide]] erklärt, warum APK- und Direktdownload-Angebote aktuell nicht als offizielle FLEXUS-Version gelten.'
     ]},
     { id: 'koop', kicker: 'BESATZUNG', heading: 'Koop, Solo und Spielerzahl', paragraphs: [
-      'Einzelspieler und Online-Koop sind bestätigt. Die maximale Spielerzahl fehlt. Mehrere Figuren im Trailer sind kein technischer Lobbywert. Auch lokaler Koop, Splitscreen, Crossplay, Voice-Chat, Matchmaking und öffentliche Lobbys sind nicht bestätigt. Das Dear Passengers Spiel verspricht Zusammenarbeit, aber noch keine vollständige Netzwerkbeschreibung.',
+      'FLEXUS bestätigte am 2. Oktober, dass zwei Personen zusammen spielen können. Im Online-Koop liegt die Obergrenze aktuell bei vier Personen. Freunde können per Einladung oder Raumcode beitreten. Der Einzelspielermodus wird auf Steam ebenfalls aufgeführt.',
       'Pilot und Kabinencrew sind die klaren Tätigkeitsbereiche. FLEXUS hat keine feste Klassenliste mit Co-Pilot, Mechaniker oder Cargo-Spezialist veröffentlicht. Teams können Verantwortung wahrscheinlich aufteilen, doch eine Empfehlung darf nicht wie eine wählbare Fähigkeit wirken.',
       '[[/de/dear-passengers-spielerzahl/|Der Spielerzahl-Guide]] beantwortet „Wie viele Spieler?“ ohne zu raten. [[/de/dear-passengers-rollen/|Der Rollen-Guide]] vergleicht Cockpit, Service, Fracht und Notfallarbeit.'
     ]},
     { id: 'demo', kicker: 'PROBEFLUG', heading: 'Demo, Playtest und Gamescom', paragraphs: [
-      'FLEXUS plant eine Gamescom-Fassung und eine spätere öffentliche Demo. Auf Steam gibt es aktuell weder Demo-Button noch Playtest-Formular. Termin, Zugang, Umfang und Teilnehmerzahl sind unbekannt. Eine Messeversion beweist keinen zeitgleichen Heimdownload.',
-      'Demo, Beta, Steam Playtest und Early Access sind verschiedene Begriffe. Für das Dear Passengers Spiel ist nur die geplante Demo direkt erwähnt. Webseiten sollten keine Beta-Keys oder Early-Access-Verfügbarkeit behaupten, solange FLEXUS diese Form nicht ankündigt.',
+      'FLEXUS hatte vor der Gamescom 2026 eine spätere öffentliche Demo in Aussicht gestellt. Bislang gibt es auf Steam weder einen Demo-Download noch eine öffentliche Playtest-Anmeldung.',
+      'In der Fragerunde vom 2. Oktober sprach FLEXUS über geplante geschlossene Tests und verwies für Informationen zur Teilnahme auf den offiziellen Discord-Server.',
       '[[/de/dear-passengers-demo/|Der Demo-Status]] prüft jeden späteren Zugang. Ein echter Test muss über Steam oder einen eindeutig offiziellen FLEXUS-Kanal erreichbar sein und darf keine fremden Login- oder Installationsschritte verlangen.'
     ]},
     { id: 'pc', kicker: 'PC-CHECK', heading: 'Dear Passengers Systemanforderungen', paragraphs: [
@@ -836,8 +841,8 @@ export const germanHomeGuide: GermanGuide = {
   ],
   faqs: [
     { question: 'Was ist das Dear Passengers Spiel?', answer: 'Ein Action-Adventure von FLEXUS, in dem eine Airline-Crew Flugzeug, Kabine, Passagiere und riskante Fracht im Solo- oder Online-Koop bewältigt.' },
-    { question: 'Wann erscheint Dear Passengers?', answer: 'Steam nennt 2026. Ein genauer Termin ist nicht angekündigt.' },
-    { question: 'Wie viele Spieler unterstützt Dear Passengers?', answer: 'Die maximale Spielerzahl ist unbekannt. Einzelspieler und Online-Koop sind bestätigt.' },
+    { question: 'Wann erscheint Dear Passengers?', answer: 'Steam nennt das erste Quartal 2027. Ein genauer Termin ist nicht angekündigt.' },
+    { question: 'Wie viele Spieler unterstützt Dear Passengers?', answer: 'Derzeit sind online bis zu vier Personen möglich. Ihr könnt zu zweit oder allein spielen.' },
     { question: 'Gibt es eine Dear Passengers Demo?', answer: 'Eine Demo ist geplant, aber noch nicht öffentlich verfügbar und ohne Termin.' },
     { question: 'Kommt Dear Passengers für PS5 oder Xbox?', answer: 'Nicht bestätigt. Windows-PC über Steam ist bislang die einzige Plattform.' },
     { question: 'Ist das Dear Passengers Spiel auf Deutsch?', answer: 'Steam markiert Deutsch derzeit als nicht unterstützt. Dieser deutsche Guide ist unabhängig und keine Spiellokalisierung.' }

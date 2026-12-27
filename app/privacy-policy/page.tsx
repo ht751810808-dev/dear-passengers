@@ -11,7 +11,7 @@ export const metadata: Metadata = {
   title: 'Privacy Policy',
   description:
     'Read the DearPassengers.net privacy policy covering analytics, AdSense advertising, third-party cookies, consent, local storage, external links, data controls, and contact information.',
-  alternates: { canonical: '/privacy-policy', languages: { en: '/privacy-policy/', ar: '/ar/privacy-policy/', de: '/de/datenschutz/', tr: '/tr/gizlilik/', 'pt-BR': '/pt-br/privacidade/', es: '/es/privacidad/', 'my-MM': '/my/privacy-policy/', 'x-default': '/privacy-policy/' } },
+  alternates: { canonical: '/privacy-policy/', languages: { en: '/privacy-policy/', ar: '/ar/privacy-policy/', de: '/de/datenschutz/', tr: '/tr/gizlilik/', 'pt-BR': '/pt-br/privacidade/', es: '/es/privacidad/', 'my-MM': '/my/privacy-policy/', 'x-default': '/privacy-policy/' } },
   robots: { index: true, follow: true },
 };
 

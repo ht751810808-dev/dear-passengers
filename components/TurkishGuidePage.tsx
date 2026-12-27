@@ -40,8 +40,8 @@ function RichText({ text }: { text: string }) {
 export default function TurkishGuidePage({
   guide,
   canonicalPath,
-  modifiedDate = '2026-07-27',
-  verifiedDate = '27 Temmuz 2026',
+  modifiedDate = '2026-12-27',
+  verifiedDate = '27 Aralık 2026',
 }: {
   guide: TurkishGuide;
   canonicalPath: string;
@@ -51,7 +51,7 @@ export default function TurkishGuidePage({
   const pageUrl = `https://dearpassengers.net${canonicalPath}`;
   const isDemo = guide.slug === 'dear-passengers-demo';
   const isNewsOrDemo = guide.slug === 'dear-passengers-haberleri' || guide.slug === 'dear-passengers-demo';
-  const resolvedModifiedDate = isDemo ? '2026-09-18' : guide.modifiedDate ?? modifiedDate;
+  const resolvedModifiedDate = guide.modifiedDate ?? modifiedDate;
   const resolvedVerifiedDate = guide.verifiedDate ?? verifiedDate;
   const articleSchema = {
     '@context': 'https://schema.org', '@type': guide.slug ? 'Article' : 'WebPage',
@@ -89,7 +89,7 @@ export default function TurkishGuidePage({
             <div className="eyebrow"><span>●</span> {guide.eyebrow}</div>
             <h1><RichText text={guide.h1} /></h1>
             <p><RichText text={guide.intro} /></p>
-            <div className="article-meta"><span>{resolvedVerifiedDate} tarihinde doğrulandı</span><span>Birincil kaynaklar: Steam ve FLEXUS</span><span>Dil: Türkçe</span></div>
+            <div className="article-meta"><span>{resolvedVerifiedDate} tarihinde doğrulandı</span><span>Birincil kaynaklar: Steam ve FLEXUS</span><span>PC için planlanan çıkış: 2027’nin ilk çeyreği</span></div>
           </div>
         </header>
         <div className="container article-layout">
@@ -99,7 +99,7 @@ export default function TurkishGuidePage({
             {guide.sections.map((section) => <a href={`#${section.id}`} key={section.id}>{section.heading}</a>)}
             <a href="#yerel-arama">Türkiye arama bağlamı</a>
             <a href="#sss">Sık sorulan sorular</a>
-            <a className="toc-cta" href={STEAM_URL} target="_blank" rel="noopener noreferrer">Steam istek listesine ekle ↗</a>
+            <a className="toc-cta" href={STEAM_URL} target="_blank" rel="noopener noreferrer">Steam istek listesine ekle</a>
           </aside>
           <div className="article-prose prose">
             <EditorialNote checked={resolvedVerifiedDate} locale="tr" note={guide.note} />
@@ -135,7 +135,7 @@ export default function TurkishGuidePage({
               <p><RichText text="DearPassengers.net, FLEXUS, Valve veya Steam ile bağlantılı olmayan bağımsız bir rehberdir. Resmî görseller editoryal bağlamda kullanılır ve hakları sahiplerine aittir. Bir düzeltme, kaynak bağlantısıyla birlikte [[/tr/iletisim/|Türkçe iletişim sayfasından]] gönderilebilir; ortak bir gerçek değiştiğinde ilgili tüm dil sürümleri birlikte incelenir." /></p>
             </section>
             <section id="sss"><span className="kicker">SIK SORULAN SORULAR</span><h2>{guide.keyword} hakkında sorular</h2><p>Yanıtlar Türkiye’de kullanılan doğal oyun terimlerine göre yazıldı. Açıklanmayan bilgi, arama sonucunu doldurmak için tahmin edilmedi.</p><FAQ items={guide.faqs} /></section>
-            <section id="kaynaklar"><span className="kicker">BİRİNCİL KAYNAKLAR</span><h2>Bilgiyi kaynağından kontrol edin</h2><p><a href={STEAM_URL} target="_blank" rel="noopener noreferrer">Dear Passengers Türkçe Steam sayfası ↗</a> platform, mod, Türkçe arayüz ve minimum gereksinimleri gösterir. <a href={FLEXUS_INTERVIEW} target="_blank" rel="noopener noreferrer">Doğrudan FLEXUS röportajı ↗</a> demo ve geliştirme hedeflerine bağlam sağlar. Üçüncü taraf indirme dosyalarına bağlantı vermiyoruz.</p>{isNewsOrDemo && <p>Güncel durum için ayrıca <a href={STEAM_NEWS_URL} target="_blank" rel="noopener noreferrer">resmî Steam haber akışı ↗</a> ve <a href={GAMESCOM_PARTICIPATION_URL} target="_blank" rel="noopener noreferrer">Games From Ukraine katılımcı bilgisi ↗</a> kontrol edilir. Etkinlik kaynağı FLEXUS katılımını doğrular; Dear Passengers derlemesinin halka açık gösterimini doğrulamaz.</p>}</section>
+            <section id="kaynaklar"><span className="kicker">BİRİNCİL KAYNAKLAR</span><h2>Bilgiyi kaynağından kontrol edin</h2><p><a href={STEAM_URL} target="_blank" rel="noopener noreferrer">Dear Passengers Türkçe Steam sayfası</a> platform, mod, Türkçe arayüz ve minimum gereksinimleri gösterir. <a href={FLEXUS_INTERVIEW} target="_blank" rel="noopener noreferrer">Doğrudan FLEXUS röportajı</a> demo ve geliştirme hedeflerine bağlam sağlar. <a href={STEAM_NEWS_URL} target="_blank" rel="noopener noreferrer">FLEXUS’un 2 Ekim tarihli soru-cevap yazısı</a> dört kişilik çevrimiçi oyun sınırını ve kapalı test planını açıklıyor.</p>{isNewsOrDemo && <p>Güncel durum için ayrıca <a href={STEAM_NEWS_URL} target="_blank" rel="noopener noreferrer">resmî Steam haber akışı</a> ve <a href={GAMESCOM_PARTICIPATION_URL} target="_blank" rel="noopener noreferrer">Games From Ukraine katılımcı bilgisi</a> kontrol edilir. Etkinlik kaynağı FLEXUS katılımını doğrular; Dear Passengers derlemesinin halka açık gösterimini doğrulamaz.</p>}</section>
             <section className="related-guide"><span className="kicker">TÜRKÇE REHBER</span><h2>İlgili Dear Passengers konuları</h2><p>Her sayfa bağımsız bir soruya yanıt verir; bağlamsal bağlantılar aynı anahtar kelimenin birden fazla URL tarafından hedeflenmesini önler.</p><div className="related-actions"><Link className="button" href="/tr/">Türkçe ana sayfa →</Link>{guide.related.map((slug) => <Link className="button button-ghost" href={`/tr/${slug}/`} key={slug}>{labels[slug] || slug} →</Link>)}</div></section>
           </div>
         </div>

@@ -8,8 +8,8 @@ function FriendLinks({ title }: { title: string }) {
   return (
     <>
       <h2 style={{ marginTop: '18px' }}>{title}</h2>
-      <a href="https://linktovideo.org/" target="_blank" rel="noopener">Link to Video ↗</a>
-      <a href="https://www.impostergame.pro/" target="_blank" rel="noopener">Imposter Game ↗</a>
+      <a href="https://linktovideo.org/" target="_blank" rel="noopener">Link to Video</a>
+      <a href="https://www.impostergame.pro/" target="_blank" rel="noopener">Imposter Game</a>
       <div className="directory-badges" aria-label="Directory partners">
         <a href="https://dododirectory.com" target="_blank" title="Featured on DodoDirectory">
           {/* eslint-disable-next-line @next/next/no-img-element */}
@@ -36,7 +36,7 @@ function FriendLinks({ title }: { title: string }) {
           <img src="https://fazier.com/api/v1//public/badges/launch_badges.svg?badge_type=launched&amp;theme=light" alt="Launched on Fazier" width="105" loading="lazy" />
         </a>
         <a href="https://deeplaunch.io" target="_blank" rel="noopener" title="Featured on DeepLaunch.io">
-          Featured on DeepLaunch.io ↗
+          Featured on DeepLaunch.io
         </a>
         <a href="https://apphublist.com/products/dearpassengers" target="_blank" rel="noopener" title="Featured on App Hub List">
           {/* eslint-disable-next-line @next/next/no-img-element */}
@@ -93,7 +93,7 @@ export default function Footer({ locale = 'en' }: { locale?: 'en' | 'zh-CN' | 'd
           <div>
             <h2>发售资料</h2>
             <Link href="/zh-cn/dear-passengers-release-date">发售时间、平台与试玩</Link>
-            <a href={STEAM_URL} target="_blank" rel="noopener noreferrer">Steam 官方页面 ↗</a>
+            <a href={STEAM_URL} target="_blank" rel="noopener noreferrer">Steam 官方页面</a>
             <Link href="/dear-passengers-release-date" hrefLang="en">英文发售指南</Link>
             <Link href="/dear-passengers-player-count" hrefLang="en">英文联机指南</Link>
           </div>
@@ -110,7 +110,7 @@ export default function Footer({ locale = 'en' }: { locale?: 'en' | 'zh-CN' | 'd
         </div>
         <div className="container footer-bottom">
           <span>© 2026 DearPassengers.net</span>
-          <span>资料核验于 2026 年 7 月 29 日 · 时效信息请以 Steam 官方页面为准。</span>
+          <span>资料核验于 2026 年 12 月 27 日 · 时效信息请以 Steam 官方页面为准。</span>
         </div>
       </footer>
     );
@@ -141,13 +141,13 @@ export default function Footer({ locale = 'en' }: { locale?: 'en' | 'zh-CN' | 'd
           </div>
           <div>
             <h2>Release-Desk</h2>
-            <Link href="/de/dear-passengers-release/">Release 2026</Link>
+            <Link href="/de/dear-passengers-release/">Release im 1. Quartal 2027</Link>
             <Link href="/de/dear-passengers-demo/">Demo und Gamescom</Link>
             <Link href="/de/dear-passengers-download/">Download sicher prüfen</Link>
             <Link href="/de/dear-passengers-news/">Aktuelle Meldungen</Link>
             <Link href="/de/dear-passengers-entwickler-flexus/">Entwickler FLEXUS</Link>
             <Link href="/de/dear-passengers-systemanforderungen/">PC-Systemanforderungen</Link>
-            <a href={STEAM_URL} target="_blank" rel="noopener noreferrer">Offizielle Steam-Seite ↗</a>
+            <a href={STEAM_URL} target="_blank" rel="noopener noreferrer">Offizielle Steam-Seite</a>
           </div>
           <div>
             <h2>Website</h2>
@@ -162,7 +162,7 @@ export default function Footer({ locale = 'en' }: { locale?: 'en' | 'zh-CN' | 'd
         </div>
         <div className="container footer-bottom">
           <span>© 2026 DearPassengers.net</span>
-          <span>Stand: 29.07.2026 · Zeitkritische Angaben bitte zusätzlich auf Steam prüfen.</span>
+          <span>Stand: 27.12.2026 · Zeitkritische Angaben bitte zusätzlich auf Steam prüfen.</span>
         </div>
       </footer>
     );
@@ -190,13 +190,13 @@ export default function Footer({ locale = 'en' }: { locale?: 'en' | 'zh-CN' | 'd
           </div>
           <div>
             <h2>الإصدار والتحميل</h2>
-            <Link href="/ar/dear-passengers-release/">موعد الإصدار 2026</Link>
+            <Link href="/ar/dear-passengers-release/">الإصدار في الربع الأول من 2027</Link>
             <Link href="/ar/dear-passengers-demo/">النسخة التجريبية</Link>
             <Link href="/ar/dear-passengers-download/">التحميل الآمن وتحذير APK</Link>
             <Link href="/ar/dear-passengers-news/">آخر الأخبار</Link>
             <Link href="/ar/dear-passengers-developer/">المطور FLEXUS</Link>
             <Link href="/ar/dear-passengers-system-requirements/">متطلبات التشغيل</Link>
-            <a href={STEAM_URL} target="_blank" rel="noopener noreferrer">صفحة Steam الرسمية ↗</a>
+            <a href={STEAM_URL} target="_blank" rel="noopener noreferrer">صفحة Steam الرسمية</a>
           </div>
           <div>
             <h2>عن الموقع</h2>
@@ -211,7 +211,7 @@ export default function Footer({ locale = 'en' }: { locale?: 'en' | 'zh-CN' | 'd
         </div>
         <div className="container footer-bottom">
           <span>© 2026 DearPassengers.net</span>
-          <span>آخر تحقق: 29 يوليو 2026 · راجع Steam للمعلومات الزمنية.</span>
+          <span>آخر تحقق: 27 ديسمبر 2026 · راجع Steam للمعلومات الزمنية.</span>
         </div>
       </footer>
     );
@@ -239,13 +239,13 @@ export default function Footer({ locale = 'en' }: { locale?: 'en' | 'zh-CN' | 'd
           </div>
           <div>
             <h2>Çıkış masası</h2>
-            <Link href="/tr/dear-passengers-cikis-tarihi/">Çıkış tarihi 2026</Link>
+            <Link href="/tr/dear-passengers-cikis-tarihi/">Çıkış dönemi: 2027’nin ilk çeyreği</Link>
             <Link href="/tr/dear-passengers-demo/">Demo ve Playtest durumu</Link>
             <Link href="/tr/dear-passengers-indir/">Güvenli indirme</Link>
             <Link href="/tr/dear-passengers-haberleri/">Son haberler</Link>
             <Link href="/tr/dear-passengers-gelistiricisi/">Geliştirici FLEXUS</Link>
             <Link href="/tr/dear-passengers-sistem-gereksinimleri/">Sistem gereksinimleri</Link>
-            <a href={`${STEAM_URL}?l=turkish`} target="_blank" rel="noopener noreferrer">Resmî Steam sayfası ↗</a>
+            <a href={`${STEAM_URL}?l=turkish`} target="_blank" rel="noopener noreferrer">Resmî Steam sayfası</a>
           </div>
           <div>
             <h2>Site bilgileri</h2>
@@ -260,7 +260,7 @@ export default function Footer({ locale = 'en' }: { locale?: 'en' | 'zh-CN' | 'd
         </div>
         <div className="container footer-bottom">
           <span>© 2026 DearPassengers.net</span>
-          <span>Son kontrol: 29.07.2026 · Zamana duyarlı bilgiler için Steam’i kontrol edin.</span>
+          <span>Son kontrol: 27.12.2026 · Zamana duyarlı bilgiler için Steam’i kontrol edin.</span>
         </div>
       </footer>
     );
@@ -288,13 +288,13 @@ export default function Footer({ locale = 'en' }: { locale?: 'en' | 'zh-CN' | 'd
           </div>
           <div>
             <h2>Lançamento</h2>
-            <Link href="/pt-br/dear-passengers-data-de-lancamento/">Data de lançamento em 2026</Link>
+            <Link href="/pt-br/dear-passengers-data-de-lancamento/">Lançamento no 1º trimestre de 2027</Link>
             <Link href="/pt-br/dear-passengers-demo/">Situação da demo</Link>
             <Link href="/pt-br/dear-passengers-baixar/">Como baixar com segurança</Link>
             <Link href="/pt-br/dear-passengers-noticias/">Últimas notícias</Link>
             <Link href="/pt-br/dear-passengers-desenvolvedora-flexus/">Desenvolvedora FLEXUS</Link>
             <Link href="/pt-br/dear-passengers-requisitos/">Requisitos de sistema</Link>
-            <a href={`${STEAM_URL}?l=brazilian`} target="_blank" rel="noopener noreferrer">Página oficial na Steam ↗</a>
+            <a href={`${STEAM_URL}?l=brazilian`} target="_blank" rel="noopener noreferrer">Página oficial na Steam</a>
           </div>
           <div>
             <h2>Sobre o site</h2>
@@ -309,7 +309,7 @@ export default function Footer({ locale = 'en' }: { locale?: 'en' | 'zh-CN' | 'd
         </div>
         <div className="container footer-bottom">
           <span>© 2026 DearPassengers.net</span>
-          <span>Última verificação: 29/07/2026 · Confira informações sensíveis ao tempo na Steam.</span>
+          <span>Última verificação: 27/12/2026 · Confira informações sensíveis ao tempo na Steam.</span>
         </div>
       </footer>
     );
@@ -337,13 +337,13 @@ export default function Footer({ locale = 'en' }: { locale?: 'en' | 'zh-CN' | 'd
           </div>
           <div>
             <h2>Lanzamiento</h2>
-            <Link href="/es/dear-passengers-fecha-de-lanzamiento/">Fecha de lanzamiento 2026</Link>
+            <Link href="/es/dear-passengers-fecha-de-lanzamiento/">Lanzamiento en el primer trimestre de 2027</Link>
             <Link href="/es/dear-passengers-demo/">Estado de la demo</Link>
             <Link href="/es/dear-passengers-descargar/">Descarga segura</Link>
             <Link href="/es/dear-passengers-noticias/">Últimas noticias</Link>
             <Link href="/es/dear-passengers-desarrollador-flexus/">Desarrollador FLEXUS</Link>
             <Link href="/es/dear-passengers-requisitos/">Requisitos del sistema</Link>
-            <a href={`${STEAM_URL}?l=spanish`} target="_blank" rel="noopener noreferrer">Página oficial en Steam ↗</a>
+            <a href={`${STEAM_URL}?l=spanish`} target="_blank" rel="noopener noreferrer">Página oficial en Steam</a>
           </div>
           <div>
             <h2>Sobre el sitio</h2>
@@ -356,7 +356,7 @@ export default function Footer({ locale = 'en' }: { locale?: 'en' | 'zh-CN' | 'd
             <FriendLinks title="Sitios asociados" />
           </div>
         </div>
-        <div className="container footer-bottom"><span>© 2026 DearPassengers.net</span><span>Última verificación: 30/07/2026 · Comprueba los datos sensibles al tiempo en Steam.</span></div>
+        <div className="container footer-bottom"><span>© 2026 DearPassengers.net</span><span>Última verificación: 27/12/2026 · Comprueba los datos sensibles al tiempo en Steam.</span></div>
       </footer>
     );
   }
@@ -381,11 +381,11 @@ export default function Footer({ locale = 'en' }: { locale?: 'en' | 'zh-CN' | 'd
           </div>
           <div>
             <h2>Релиз и загрузка</h2>
-            <Link href="/ru/dear-passengers-data-vyhoda/">Дата выхода в 2026 году</Link>
+            <Link href="/ru/dear-passengers-data-vyhoda/">Выход в I квартале 2027 года</Link>
             <Link href="/ru/dear-passengers-demo/">Статус демо</Link>
             <Link href="/ru/dear-passengers-skachat/">Безопасная загрузка</Link>
             <Link href="/ru/dear-passengers-sistemnye-trebovaniya/">Системные требования</Link>
-            <a href={`${STEAM_URL}?l=russian`} target="_blank" rel="noopener noreferrer">Официальная страница Steam ↗</a>
+            <a href={`${STEAM_URL}?l=russian`} target="_blank" rel="noopener noreferrer">Официальная страница Steam</a>
           </div>
           <div>
             <h2>О сайте</h2>
@@ -397,7 +397,7 @@ export default function Footer({ locale = 'en' }: { locale?: 'en' | 'zh-CN' | 'd
             <FriendLinks title="Партнёрские сайты" />
           </div>
         </div>
-        <div className="container footer-bottom"><span>© 2026 DearPassengers.net</span><span>Проверено 05.08.2026 · Сверяйте меняющиеся данные со Steam.</span></div>
+        <div className="container footer-bottom"><span>© 2026 DearPassengers.net</span><span>Проверено 27.12.2026 · Сверяйте меняющиеся данные со Steam.</span></div>
       </footer>
     );
   }
@@ -422,11 +422,11 @@ export default function Footer({ locale = 'en' }: { locale?: 'en' | 'zh-CN' | 'd
           </div>
           <div>
             <h2>Vydání a stažení</h2>
-            <Link href="/cs/dear-passengers-datum-vydani/">Datum vydání v roce 2026</Link>
+            <Link href="/cs/dear-passengers-datum-vydani/">Vydání v 1. čtvrtletí 2027</Link>
             <Link href="/cs/dear-passengers-demo/">Stav dema</Link>
             <Link href="/cs/dear-passengers-stahnout/">Bezpečné stažení</Link>
             <Link href="/cs/dear-passengers-systemove-pozadavky/">Systémové požadavky</Link>
-            <a href={`${STEAM_URL}?l=czech`} target="_blank" rel="noopener noreferrer">Oficiální stránka Steam ↗</a>
+            <a href={`${STEAM_URL}?l=czech`} target="_blank" rel="noopener noreferrer">Oficiální stránka Steam</a>
           </div>
           <div>
             <h2>O webu</h2>
@@ -438,7 +438,7 @@ export default function Footer({ locale = 'en' }: { locale?: 'en' | 'zh-CN' | 'd
             <FriendLinks title="Partnerské weby" />
           </div>
         </div>
-        <div className="container footer-bottom"><span>© 2026 DearPassengers.net</span><span>Ověřeno 8. 8. 2026 · Proměnlivé údaje kontrolujte ve službě Steam.</span></div>
+        <div className="container footer-bottom"><span>© 2026 DearPassengers.net</span><span>Ověřeno 27. 12. 2026 · Proměnlivé údaje kontrolujte ve službě Steam.</span></div>
       </footer>
     );
   }
@@ -465,13 +465,13 @@ export default function Footer({ locale = 'en' }: { locale?: 'en' | 'zh-CN' | 'd
           </div>
           <div>
             <h2>ထွက်ရှိမှုနှင့် ဒေါင်းလုဒ်</h2>
-            <Link href="/my/dear-passengers-release-date/">2026 ထွက်ရှိမည့်အချိန်</Link>
+            <Link href="/my/dear-passengers-release-date/">၂၀၂၇ ပထမသုံးလပတ်</Link>
             <Link href="/my/dear-passengers-demo/">Demo အခြေအနေ</Link>
             <Link href="/my/dear-passengers-download/">လုံခြုံစွာ ဒေါင်းလုဒ်လုပ်နည်း</Link>
             <Link href="/my/dear-passengers-news/">နောက်ဆုံးသတင်း</Link>
             <Link href="/my/dear-passengers-developer-flexus/">Developer FLEXUS</Link>
             <Link href="/my/dear-passengers-system-requirements/">PC System Requirements</Link>
-            <a href={STEAM_URL} target="_blank" rel="noopener noreferrer">Steam တရားဝင်စာမျက်နှာ ↗</a>
+            <a href={STEAM_URL} target="_blank" rel="noopener noreferrer">Steam တရားဝင်စာမျက်နှာ</a>
           </div>
           <div>
             <h2>ဝဘ်ဆိုက်အကြောင်း</h2>
@@ -486,7 +486,7 @@ export default function Footer({ locale = 'en' }: { locale?: 'en' | 'zh-CN' | 'd
         </div>
         <div className="container footer-bottom">
           <span>© 2026 DearPassengers.net</span>
-          <span>နောက်ဆုံးစစ်ဆေးသည့်ရက် — ၂၀၂၆ ဇူလိုင် ၃၀ · အချိန်နှင့်အမျှ ပြောင်းလဲနိုင်သောအချက်များကို Steam တွင် ထပ်မံစစ်ဆေးပါ။</span>
+          <span>နောက်ဆုံးစစ်ဆေးသည့်ရက် — ၂၀၂၆ ဒီဇင်ဘာ ၂၇ · အချိန်နှင့်အမျှ ပြောင်းလဲနိုင်သောအချက်များကို Steam တွင် ထပ်မံစစ်ဆေးပါ။</span>
         </div>
       </footer>
     );
@@ -513,7 +513,7 @@ export default function Footer({ locale = 'en' }: { locale?: 'en' | 'zh-CN' | 'd
           </div>
           <div>
             <h2>Fonti e verifiche</h2>
-            <a href={`${STEAM_URL}?l=italian`} target="_blank" rel="noopener noreferrer">Pagina Steam ufficiale ↗</a>
+            <a href={`${STEAM_URL}?l=italian`} target="_blank" rel="noopener noreferrer">Pagina Steam ufficiale</a>
             <Link href="/dear-passengers-release-date/" hrefLang="en">Guida completa in inglese</Link>
             <Link href="/dear-passengers-demo/" hrefLang="en">Stato della demo (in inglese)</Link>
             <Link href="/dear-passengers-platforms/" hrefLang="en">Stato delle piattaforme (in inglese)</Link>
@@ -531,7 +531,7 @@ export default function Footer({ locale = 'en' }: { locale?: 'en' | 'zh-CN' | 'd
         </div>
         <div className="container footer-bottom">
           <span>© 2026 DearPassengers.net</span>
-          <span>Ultima verifica: 10 agosto 2026 · Controlla su Steam le informazioni soggette a variazioni.</span>
+          <span>Ultima verifica: 27 dicembre 2026 · Controlla su Steam le informazioni soggette a variazioni.</span>
         </div>
       </footer>
     );
@@ -571,7 +571,7 @@ export default function Footer({ locale = 'en' }: { locale?: 'en' | 'zh-CN' | 'd
           <Link href="/dear-passengers-download">Dear Passengers Download</Link>
           <Link href="/dear-passengers-news">Dear Passengers News</Link>
           <Link href="/dear-passengers-developer-flexus">Dear Passengers Developer</Link>
-          <a href={STEAM_URL} target="_blank" rel="noopener noreferrer">Official Steam page ↗</a>
+          <a href={STEAM_URL} target="_blank" rel="noopener noreferrer">Official Steam page</a>
           <Link href="/dear-passengers-platforms">Dear Passengers Platforms</Link>
           <Link href="/it/dear-passengers-data-di-uscita/" hrefLang="it">Guida italiana all’uscita</Link>
         </div>

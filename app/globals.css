@@ -677,7 +677,7 @@ h1, h2, h3, h4 {
 .release-card { display: grid; grid-template-columns: 300px 1fr; gap: 70px; align-items: center; padding: 55px; border: 1px solid var(--line); border-radius: 30px; background: var(--white); box-shadow: var(--shadow); }
 .release-stamp { aspect-ratio: 1; display: flex; flex-direction: column; align-items: center; justify-content: center; border: 3px double var(--ink); border-radius: 50%; text-align: center; transform: rotate(-4deg); }
 .release-stamp small, .release-stamp span { font-size: .68rem; font-weight: 800; letter-spacing: .13em; }
-.release-stamp strong { color: var(--red); font-family: var(--font-display); font-size: 6rem; line-height: 1; }
+.release-stamp strong { color: var(--red); font-family: var(--font-display); font-size: clamp(2.4rem, 5vw, 4.75rem); line-height: 1; }
 .text-link { display: inline-block; margin-top: 8px; color: var(--red-dark); font-family: var(--font-display); font-size: 1.05rem; font-weight: 700; text-decoration: none; text-transform: uppercase; }
 
 .requirements-section { background: var(--white); }
@@ -788,6 +788,10 @@ h1, h2, h3, h4 {
 .article-hero { min-height: 760px; }
 .article-hero > img { object-position: center; }
 .article-hero-content { position: relative; z-index: 2; padding-top: 154px; padding-bottom: 62px; }
+.article-hero h1, .article-prose h2, .section-heading h2, .hero-actions a {
+  overflow-wrap: anywhere;
+  hyphens: auto;
+}
 .article-hero h1 { max-width: 980px; font-size: clamp(3.9rem, 7.5vw, 7rem); }
 .breadcrumbs { margin-bottom: 32px; display: flex; align-items: center; gap: 10px; color: #bcc9d3; font-size: .72rem; font-weight: 700; letter-spacing: .06em; text-transform: uppercase; }
 .breadcrumbs a { color: var(--orange); }
@@ -879,7 +883,7 @@ h1, h2, h3, h4 {
 
 .legal-page { padding: 150px 0 90px; background: var(--paper-deep); }
 .legal-card { padding: clamp(30px, 6vw, 70px); border: 1px solid var(--line); border-radius: var(--radius); background: var(--white); box-shadow: var(--shadow); }
-.legal-card h1 { margin-bottom: 30px; font-size: clamp(3.4rem, 8vw, 6.2rem); text-transform: uppercase; }
+.legal-card h1 { overflow-wrap: anywhere; hyphens: auto; margin-bottom: 30px; font-size: clamp(3.4rem, 8vw, 6.2rem); text-transform: uppercase; }
 .legal-card h2 { margin: 44px 0 14px; font-size: clamp(1.8rem, 4vw, 2.5rem); }
 .legal-card p { color: var(--ink-soft); }
 .legal-card .button { margin-top: 44px; }

@@ -94,7 +94,7 @@ const articleSchema = {
   description: 'A sourced explanation of the official Dear Passengers minimum requirements and every compatibility detail that remains open.',
   mainEntityOfPage: PAGE_URL,
   datePublished: '2026-07-16',
-  dateModified: '2026-07-17',
+  dateModified: '2026-12-27',
   author: { '@type': 'Organization', name: 'DearPassengers.net Editorial Team', url: 'https://dearpassengers.net/about/' },
   publisher: {
     '@type': 'Organization',
@@ -150,11 +150,11 @@ export default function SystemRequirementsPage() {
                 each store field into practical questions while keeping unannounced performance targets clearly labeled.
               </p>
               <div className="hero-actions">
-                <a className="button" href={STEAM_URL} target="_blank" rel="noopener noreferrer">View official Steam specs ↗</a>
+                <a className="button" href={STEAM_URL} target="_blank" rel="noopener noreferrer">View official Steam specs</a>
                 <Link className="button button-ghost" href="/zh-cn/dear-passengers-system-requirements" hrefLang="zh-CN">阅读中文版 →</Link>
               </div>
               <div className="article-meta">
-                <span>Published July 16, 2026</span><span>Last checked July 17, 2026</span><span>Official minimum available</span>
+                <span>Published July 16, 2026</span><span>Last checked December 27, 2026</span><span>Windows launch planned for Q1 2027</span>
               </div>
             </div>
           </header>
@@ -171,11 +171,11 @@ export default function SystemRequirementsPage() {
               <a href="#storage">Storage & setup</a>
               <a href="#languages">Languages</a>
               <a href="#requirements-faq">FAQ</a>
-              <a className="toc-cta" href={STEAM_URL} target="_blank" rel="noopener noreferrer">Steam page ↗</a>
+              <a className="toc-cta" href={STEAM_URL} target="_blank" rel="noopener noreferrer">Steam page</a>
             </aside>
 
             <div className="article-prose prose">
-              <EditorialNote note="Every official specification below comes from the Steam store page. Hardware interpretation is separated from requirements that FLEXUS has not announced." />
+              <EditorialNote checked="December 27, 2026" note="Every official specification below comes from the Steam store page. Hardware interpretation is separated from requirements that FLEXUS has not announced." />
 
               <section id="official">
                 <span className="kicker">OFFICIAL SPEC SHEET</span>

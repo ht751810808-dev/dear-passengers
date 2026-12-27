@@ -47,3 +47,6 @@ yarn-error.log*
 /devto/
 /docs/
 /research/
+
+# IndexNow submission receipts are kept locally for this host.
+/.indexnow/state.json*

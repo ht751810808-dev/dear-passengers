@@ -196,7 +196,7 @@ export default function SocialShare() {
           <button className={`social-share-copy is-${copyState}`} type="button" onClick={copyLink}>
             <CopyIcon />
             <span>{copyState === 'copied' ? text.copied : copyState === 'failed' ? text.failed : text.copy}</span>
-            <i aria-hidden="true">{copyState === 'copied' ? '✓' : '↗'}</i>
+            <i aria-hidden="true">{copyState === 'copied' ? '✓' : '→'}</i>
           </button>
           <span className="sr-only" aria-live="polite">
             {copyState === 'copied' ? text.copied : copyState === 'failed' ? text.failed : ''}

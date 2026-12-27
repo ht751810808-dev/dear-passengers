@@ -24,7 +24,7 @@ const { game } = gameFactRegistry;
 export const metadata: Metadata = {
   title: { absolute: 'Dear Passengers Steam: Official App ID & Store Status' },
   description:
-    'Find the official Dear Passengers Steam page, App ID 4534960, wishlist status, 2026 release window, demo, price, languages, and store checks.',
+    'Find the official Dear Passengers Steam page, App ID 4534960, wishlist status, Q1 2027 release window, demo, price, languages, and store checks.',
   keywords: [
     'Dear Passengers Steam',
     'Steam Dear Passengers',
@@ -72,7 +72,7 @@ const faqs: FaqItem[] = [
   {
     question: 'What is the Dear Passengers Steam App ID?',
     answer:
-      'The Dear Passengers Steam App ID is 4534960. You can confirm it in the store URL and then verify that the product name, developer, publisher, Windows platform, and 2026 release window match.',
+      'The Dear Passengers Steam App ID is 4534960. You can confirm it in the store URL and then verify that the product name, developer, publisher, Windows platform, and Q1 2027 release window match.',
   },
   {
     question: 'Can I buy or install Dear Passengers on Steam?',
@@ -92,7 +92,7 @@ const faqs: FaqItem[] = [
   {
     question: 'What is the Dear Passengers Steam release date?',
     answer:
-      'The Dear Passengers Steam release window is 2026. FLEXUS has not announced a month, day, preload date, preorder date, or Early Access schedule.',
+      'The Dear Passengers Steam release window is Q1 2027. FLEXUS has not announced a month, day, preload date, preorder date, or Early Access schedule.',
   },
   {
     question: 'How much is Dear Passengers on Steam?',
@@ -113,7 +113,7 @@ const articleSchema = {
   description: 'A source-backed verification guide to the official Dear Passengers Steam record and current access state.',
   mainEntityOfPage: PAGE_URL,
   datePublished: '2026-08-20',
-  dateModified: '2026-09-08',
+  dateModified: '2026-12-27',
   inLanguage: 'en',
   author: {
     '@type': 'Organization',
@@ -189,7 +189,7 @@ export default function DearPassengersSteamPage() {
                   </p>
                   <div className="hero-actions">
                     <a className="button" href={STEAM_URL} target="_blank" rel="noopener noreferrer">
-                      Open the official Dear Passengers Steam page ↗
+                      Open the official Dear Passengers Steam page
                     </a>
                   </div>
                   <p className="storefront-disclosure">Direct official-store link · no affiliate tracking or commission</p>
@@ -219,12 +219,12 @@ export default function DearPassengersSteamPage() {
               <a href="#verify">Safety check</a>
               <a href="#updates">Update signals</a>
               <a href="#steam-faq">FAQ</a>
-              <a className="toc-cta" href={STEAM_URL} target="_blank" rel="noopener noreferrer">Verify on Steam ↗</a>
+              <a className="toc-cta" href={STEAM_URL} target="_blank" rel="noopener noreferrer">Verify on Steam</a>
             </aside>
 
             <div className="article-prose prose">
               <EditorialNote
-                checked="September 8, 2026"
+                checked="December 27, 2026"
                 note="This Dear Passengers Steam page owns the official store identity and access task. Release timing, platforms, downloads, demos, PC requirements, and gameplay remain on their specialist pages so the answers can be updated without duplication."
               />
 
@@ -233,7 +233,7 @@ export default function DearPassengersSteamPage() {
                 <h2>Is Dear Passengers on Steam?</h2>
                 <p className="snippet-answer">
                   <strong>Yes. The official Dear Passengers Steam page is app 4534960.</strong> It names FLEXUS as
-                  developer and publisher, confirms Windows PC, lists a 2026 release window, and supports wishlisting.
+                  developer and publisher, confirms Windows PC, lists a Q1 2027 release window, and supports wishlisting.
                   The full game is not released, so there is no official purchase, install, preload, public demo,
                   Playtest, price, or user-review state yet.
                 </p>
@@ -275,7 +275,7 @@ export default function DearPassengersSteamPage() {
                 <p>
                   Start with the URL. The correct Dear Passengers Steam App ID is <code>4534960</code>, so the official
                   address contains <code>/app/4534960/</code>. Next, check the identity block: FLEXUS should appear as
-                  both developer and publisher. Then match the current fields—2026 and Windows PC. These identifiers
+                  both developer and publisher. Then match the current fields—Q1 2027 and Windows PC. These identifiers
                   are more dependable than a copied logo, trailer frame, or look-alike domain.
                 </p>
                 <p>
@@ -326,10 +326,9 @@ export default function DearPassengersSteamPage() {
                 <span className="kicker">STORE FIELD AUDIT</span>
                 <h2>What the Dear Passengers Steam Listing Confirms</h2>
                 <p>
-                  The Dear Passengers Steam listing confirms single-player and online co-op. Family Sharing is an
-                  account-library feature, not a player limit. Steam does not publish local co-op, split-screen,
-                  controller support, crossplay, or a crew cap. The <Link href="/dear-passengers-player-count">player-count
-                  briefing</Link> tracks those boundaries.
+                  The Dear Passengers Steam listing confirms single-player and online co-op. Family Sharing covers
+                  library access. FLEXUS sets a current limit of four players and plans controller support. See the{' '}
+                  <Link href="/dear-passengers-player-count">player-count guide</Link> for lobby details.
                 </p>
                 <p>
                   The Dear Passengers Steam language table lists six interface languages: {languages}. Full Audio and
@@ -402,23 +401,20 @@ export default function DearPassengersSteamPage() {
                   A screenshot, wishlist milestone, or community request does not change those fields.
                 </p>
                 <p>
-                  The Dear Passengers Steam news hub is the best dated FLEXUS record. The July 31 post reported two
-                  million wishlists, said an actual-flight gameplay video was in
-                  production, and said players fully control the plane. It did not give a video date, launch day,
-                  price, demo method, or player cap. Our <Link href="/dear-passengers-news">news timeline</Link> keeps
-                  dated announcements separate from live store fields.
+                  The <a href="https://store.steampowered.com/news/app/4534960/">Dear Passengers Steam news hub</a>{' '}
+                  includes the October 2 Q&amp;A on closed tests and an October 30 Halloween greeting.
+                  The <Link href="/dear-passengers-news">news timeline</Link> also tracks changes to the store listing.
                 </p>
                 <p>
-                  This desk checks the live store and developer-controlled news. When a field changes, its specialist
-                  page is updated first, followed by this summary and affected links. That avoids duplicating the full
-                  release, demo, platform, hardware, or download guides. This Dear Passengers Steam verification desk
-                  therefore stays focused on storefront evidence.
+                  Check the Dear Passengers Steam release field before making plans. A wishlist notification
+                  can alert you to launch even if you miss a new announcement.
                 </p>
 
                 <div className="timeline" aria-label="Dear Passengers Steam status sequence">
                   <div><time>JUL 14<br />2026</time><p><strong>Dear Passengers Steam record opens.</strong> App 4534960 identifies FLEXUS, Windows PC, 2026, single-player, and online co-op.</p></div>
                   <div><time>JUL 31<br />2026</time><p><strong>FLEXUS reports two million wishlists.</strong> The announcement adds audience context, not sales or a launch date.</p></div>
-                  <div className="future"><time>SEP 08<br />2026</time><p><strong>Store rechecked.</strong> Wishlist access remains live; purchase, install, public demo, price, and exact date remain unavailable.</p></div>
+                  <div><time>SEP 08<br />2026</time><p><strong>Store rechecked.</strong> Wishlist access remains live; purchase, install, public demo, price, and exact date remain unavailable.</p></div>
+                  <div><time dateTime="2026-12-27">DEC 27<br />2026</time><p><strong>Release window rechecked.</strong> Steam now lists Q1 2027 for Windows PC. No public demo or open Playtest signup is listed.</p></div>
                 </div>
               </section>
 
@@ -426,7 +422,7 @@ export default function DearPassengersSteamPage() {
                 <span className="kicker">PASSENGER QUESTIONS</span>
                 <h2>Dear Passengers Steam FAQ</h2>
                 <p>
-                  These answers reflect the live store and official news checked September 8, 2026. They describe the
+                  These answers reflect the live store and official news checked December 27, 2026. They describe the
                   FLEXUS Windows product, not a similarly named mobile app, VR listing, fan page, or unofficial file.
                 </p>
                 <FAQ items={faqs} />
@@ -441,10 +437,10 @@ export default function DearPassengersSteamPage() {
                   Passengers Steam claim should trace back to one of these records.
                 </p>
                 <ul>
-                  <li><a href={STEAM_URL} target="_blank" rel="noopener noreferrer">Official Dear Passengers Steam app 4534960 ↗</a></li>
-                  <li><a href={STEAM_NEWS_URL} target="_blank" rel="noopener noreferrer">Official FLEXUS news on Steam ↗</a></li>
-                  <li><a href={STEAM_COMMUNITY_URL} target="_blank" rel="noopener noreferrer">Dear Passengers Steam Community Hub ↗</a></li>
-                  <li><a href={STEAM_DISCUSSIONS_URL} target="_blank" rel="noopener noreferrer">Steam discussions for app 4534960 ↗</a></li>
+                  <li><a href={STEAM_URL} target="_blank" rel="noopener noreferrer">Official Dear Passengers Steam app 4534960</a></li>
+                  <li><a href={STEAM_NEWS_URL} target="_blank" rel="noopener noreferrer">Official FLEXUS news on Steam</a></li>
+                  <li><a href={STEAM_COMMUNITY_URL} target="_blank" rel="noopener noreferrer">Dear Passengers Steam Community Hub</a></li>
+                  <li><a href={STEAM_DISCUSSIONS_URL} target="_blank" rel="noopener noreferrer">Steam discussions for app 4534960</a></li>
                 </ul>
                 <figure className="article-source-figure">
                   <Image
@@ -458,7 +454,7 @@ export default function DearPassengersSteamPage() {
                     Official Unity development image shared by FLEXUS with its July 31 Dear Passengers Steam
                     announcement. It supports the dated news record; it is not evidence of a released build, price,
                     demo, or platform change.{' '}
-                    <a href={STEAM_NEWS_URL} target="_blank" rel="noopener noreferrer">Source ↗</a>
+                    <a href={STEAM_NEWS_URL} target="_blank" rel="noopener noreferrer">Source</a>
                   </figcaption>
                 </figure>
               </section>
@@ -467,7 +463,7 @@ export default function DearPassengersSteamPage() {
                 <span className="kicker">CONTINUE THE CHECK</span>
                 <h2>Continue After the Dear Passengers Steam Check</h2>
                 <p>
-                  Choose a related guide to review identity, 2026 timing, access, or the confirmed Windows destination.
+                  Choose a related guide to review identity, Q1 2027 timing, access, or the confirmed Windows destination.
                   Each page answers a different Dear Passengers Steam follow-up and links back when the store is the evidence.
                 </p>
                 <div className="related-actions">

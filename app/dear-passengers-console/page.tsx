@@ -45,12 +45,12 @@ const faqs: FaqItem[] = [
   {
     question: 'Is Dear Passengers console support confirmed?',
     answer:
-      'No. Dear Passengers console support has not been announced for PlayStation, Xbox, Nintendo Switch or Switch 2. The official Steam record currently lists Windows PC and a 2026 release window.',
+      'No. Dear Passengers console support has not been announced for PlayStation, Xbox, Nintendo Switch or Switch 2. The official Steam record currently lists Windows PC and a Q1 2027 release window.',
   },
   {
-    question: 'Will Dear Passengers console versions launch in 2026?',
+    question: 'Will Dear Passengers console versions launch in Q1 2027?',
     answer:
-      'There is no Dear Passengers console release window. The 2026 field belongs to the Windows Steam edition and should not be copied to an unannounced console port.',
+      'There is no Dear Passengers console release window. The Q1 2027 field belongs to the Windows Steam edition and should not be copied to an unannounced console port.',
   },
   {
     question: 'Is Dear Passengers coming to PS5?',
@@ -91,7 +91,7 @@ const articleSchema = {
   description: 'A source-led check of announced and unannounced Dear Passengers console platforms and features.',
   mainEntityOfPage: PAGE_URL,
   datePublished: '2026-08-23',
-  dateModified: '2026-08-25',
+  dateModified: '2026-12-27',
   author: { '@type': 'Organization', name: 'DearPassengers.net Editorial Team', url: 'https://dearpassengers.net/about/' },
   publisher: {
     '@type': 'Organization',
@@ -134,8 +134,8 @@ export default function ConsolePage() {
         <article>
           <header className="article-hero">
             <Image
-              src="/images/release-date.webp"
-              alt="Airliner approaching a destination board for the Dear Passengers console status guide"
+              src="/images/hero-bg.webp"
+              alt="An airliner in flight with the Dear Passengers crew and luggage tumbling from the cabin"
               fill
               sizes="100vw"
               priority
@@ -150,12 +150,12 @@ export default function ConsolePage() {
               <h1>Dear Passengers Console:<br /><em>PS5, Xbox & Switch Status</em></h1>
               <p>
                 <strong>No Dear Passengers console edition is announced.</strong> FLEXUS currently lists the game for
-                Windows PC through Steam with a broad 2026 window. Dear Passengers console searches for PS5, Xbox,
+                Windows PC through Steam with a Q1 2027 window. Dear Passengers console searches for PS5, Xbox,
                 Nintendo Switch and Switch 2 show real player demand, but demand does not create a port, store page,
                 release date, price, controller plan or crossplay promise.
               </p>
               <div className="hero-actions">
-                <a className="button" href={STEAM_URL} target="_blank" rel="noopener noreferrer">Verify the PC listing ↗</a>
+                <a className="button" href={STEAM_URL} target="_blank" rel="noopener noreferrer">Verify the PC listing</a>
                 <Link className="button button-ghost" href="/dear-passengers-platforms/">All platforms →</Link>
               </div>
               <div className="article-meta">
@@ -175,36 +175,29 @@ export default function ConsolePage() {
               <a href="#features">Controls & crossplay</a>
               <a href="#confirmation">Confirmation test</a>
               <a href="#console-faq">FAQ</a>
-              <a className="toc-cta" href={STEAM_URL} target="_blank" rel="noopener noreferrer">Official Steam page ↗</a>
+              <a className="toc-cta" href={STEAM_URL} target="_blank" rel="noopener noreferrer">Official Steam page</a>
             </aside>
 
             <div className="article-prose prose">
-              <EditorialNote note="Confirmed means a matching FLEXUS statement or platform-holder record. Missing evidence is reported as not announced, never as cancelled or impossible." />
+              <EditorialNote checked="December 27, 2026" note="Confirmed means a matching FLEXUS statement or platform-holder record. Missing evidence is reported as not announced, never as cancelled or impossible." />
 
               <section id="answer">
                 <span className="kicker">DIRECT ANSWER</span>
                 <h2>Is Dear Passengers Coming to Console?</h2>
                 <p className="snippet-answer">
                   <strong>Dear Passengers console support is not confirmed.</strong> The current first-party record
-                  identifies Windows PC, Steam, FLEXUS and a 2026 release window. It does not identify PlayStation 5,
+                  identifies Windows PC, Steam, FLEXUS and a Q1 2027 release window. It does not identify PlayStation 5,
                   Xbox Series X|S, Nintendo Switch or Switch 2. A Dear Passengers console release remains possible,
                   but there is no official platform, date or access promise to report today.
                 </p>
                 <p>
-                  That distinction matters because several different questions sit behind Dear Passengers console
-                  searches. Some players want to know whether they can already wishlist the game on a console store.
-                  Others ask whether a port will arrive with the PC launch, whether Game Pass is involved, or whether
-                  the co-op design means couch play. Dear Passengers console evidence answers none of those questions
-                  yet. The only safe Dear Passengers console action is to separate the confirmed PC product from
-                  requested console editions.
+                  Can you wishlist it on a console, play through Game Pass or share the sofa with another player?
+                  The Dear Passengers console answers depend on the platform. Only the Windows game has a store listing.
+                  For Dear Passengers console updates, look for a release notice from FLEXUS or a console store.
                 </p>
                 <p>
-                  Google currently groups this intent around questions such as what platforms the game is on, whether
-                  it is coming to Xbox, and where it can be played. Those are availability questions, not gameplay
-                  questions. This Dear Passengers console guide therefore owns the three home-console ecosystems and
-                  the evidence needed to move them from “not announced” to “confirmed.” The wider{' '}
-                  <Link href="/dear-passengers-platforms/">Dear Passengers platform board</Link> remains the owner for
-                  PC, Mac, Linux, VR, mobile, controller and Steam Deck status.
+                  This Dear Passengers console guide covers PlayStation, Xbox and Nintendo. See the{' '}
+                  <Link href="/dear-passengers-platforms/">platform guide</Link> for PC, Mac, VR and Steam Deck.
                 </p>
               </section>
 
@@ -218,18 +211,18 @@ export default function ConsolePage() {
                   port will never exist; players simply cannot verify a Dear Passengers console product now.
                 </p>
 
-                <div className="platform-table" role="table" aria-label="Dear Passengers console status on August 23, 2026">
+                <div className="platform-table" role="table" aria-label="Dear Passengers console status on December 27, 2026">
                   <div className="platform-head" role="row"><span role="columnheader">Console family</span><span role="columnheader">Status</span><span role="columnheader">Missing confirmation</span></div>
                   <div role="row"><strong role="cell">PlayStation 5 / PS4</strong><span className="status-open" role="cell">Not announced</span><span role="cell">No store page or FLEXUS statement</span></div>
                   <div role="row"><strong role="cell">Xbox Series / Xbox One</strong><span className="status-open" role="cell">Not announced</span><span role="cell">No Xbox listing or release statement</span></div>
                   <div role="row"><strong role="cell">Nintendo Switch / Switch 2</strong><span className="status-open" role="cell">Not announced</span><span role="cell">No Nintendo listing or platform trailer</span></div>
-                  <div role="row"><strong role="cell">Windows PC / Steam</strong><span className="status-confirmed" role="cell">Planned for 2026</span><span role="cell">Official Steam app 4534960</span></div>
+                  <div role="row"><strong role="cell">Windows PC / Steam</strong><span className="status-confirmed" role="cell">Planned for Q1 2027</span><span role="cell">Official Steam app 4534960</span></div>
                 </div>
 
                 <div className="status-grid" aria-label="Dear Passengers console confirmed and unknown facts">
                   <div className="fact-callout">
                     <span>CONFIRMED</span><strong>One PC destination</strong>
-                    <ul><li>Windows PC requirements</li><li>Steam wishlist access</li><li>Single-player and online co-op</li><li>Broad 2026 window</li></ul>
+                    <ul><li>Windows PC requirements</li><li>Steam wishlist access</li><li>Single-player and online co-op</li><li>Q1 2027 window</li></ul>
                   </div>
                   <div className="fact-callout unknown-callout">
                     <span>UNKNOWN</span><strong>Every console field</strong>
@@ -238,11 +231,9 @@ export default function ConsolePage() {
                 </div>
 
                 <p>
-                  Dear Passengers console reporting should also keep “not announced” separate from “PC exclusive.”
-                  FLEXUS has published one destination, but it has not published a permanent exclusivity statement.
-                  Calling the game a console cancellation would be as unsupported as promising a port. Dear Passengers
-                  console status can change only when a direct source changes, and every Dear Passengers console claim
-                  must keep that evidence boundary visible.
+                  FLEXUS is focusing on Steam. In the October Q&amp;A, the studio said it might explore other platforms
+                  if there is enough demand. A Dear Passengers console port remains possible. No permanent PC
+                  exclusivity deal or Dear Passengers console cancellation has been announced.
                 </p>
               </section>
 
@@ -259,14 +250,13 @@ export default function ConsolePage() {
                   The game&apos;s first-person cockpit and cooperative cabin may look suitable for a DualSense controller
                   and living-room play. That is an inference about audience fit, not evidence of button mapping,
                   adaptive triggers, vibration, certification, performance targets or local multiplayer. A Dear
-                  Passengers console page must not turn a visual impression into a feature list. The Steam page does
-                  not currently publish controller support for the Windows edition either, so Dear Passengers console
-                  controls remain a separate unknown.
+                  Passengers console page needs platform-specific evidence. FLEXUS plans controller support on
+                  PC. The team has yet to announce a console version or describe its controls.
                 </p>
                 <p>
                   A real PlayStation confirmation would normally identify the exact hardware generation, publisher,
                   regions, release state and store URL. A Dear Passengers console date cannot automatically inherit the
-                  PC 2026 window. Each Dear Passengers console platform needs a dated record. See the{' '}
+                  PC Q1 2027 window. Each Dear Passengers console platform needs a dated record. See the{' '}
                   <Link href="/dear-passengers-playstation/">Dear Passengers PlayStation guide</Link> and its focused{' '}
                   <Link href="/dear-passengers-ps5/">PS5 evidence desk</Link>.
                 </p>
@@ -282,10 +272,9 @@ export default function ConsolePage() {
                   will appear in the Xbox app, Microsoft Store or Xbox console catalog.
                 </p>
                 <p>
-                  Game Pass is also unknown. A Dear Passengers console search that mentions Xbox frequently expands
-                  into subscription, day-one access and crossplay questions, yet none of those fields can be derived
-                  from online co-op. Steam&apos;s category confirms that PC players can cooperate online; it does not name
-                  Xbox accounts, shared lobbies, cloud streaming or a Dear Passengers console subscription agreement.
+                  Game Pass is a separate question. Online co-op on Steam confirms multiplayer for PC owners.
+                  It says nothing about a Dear Passengers console subscription agreement, day-one availability,
+                  cloud streaming or shared lobbies on Xbox.
                 </p>
                 <p>
                   A secondary report attributed an official Discord FAQ answer to FLEXUS saying platforms were still
@@ -325,25 +314,19 @@ export default function ConsolePage() {
                 <span className="kicker">FEATURE BOUNDARIES</span>
                 <h2>Dear Passengers Console Controls, Co-op and Crossplay</h2>
                 <p>
-                  Dear Passengers console availability and console features are separate claims. Steam confirms
-                  single-player and online co-op, but does not publish a maximum lobby size, local split screen, Remote
-                  Play Together, crossplay, cross-progression or voice-chat specification. Those unknowns remain open
-                  even for PC, so they cannot be promised for an unannounced Dear Passengers console port.
+                  FLEXUS describes a current maximum of four players on PC and mentions proximity chat.
+                  Local split screen, Remote Play Together, crossplay and cross-progression remain unconfirmed
+                  even on PC. The Windows feature list cannot establish support for a future console release.
                 </p>
                 <p>
-                  Controller support follows the same rule. Visible cockpit controls do not reveal whether the final
-                  interface supports a gamepad from start to finish, remapping, aim sensitivity, vibration, flight
-                  sticks, accessibility presets or text entry. Dear Passengers console players need platform-specific
-                  confirmation, not an assumption that every first-person co-op game ships with the same input model.
-                  A Dear Passengers console controller profile does not exist in the reviewed records.
+                  FLEXUS plans PC controller support. Dear Passengers console players would still need a
+                  platform-specific layout for cockpit controls, vibration and menus. No Dear Passengers console
+                  controller profile has been published.
                 </p>
                 <p>
-                  Crossplay would require at least two confirmed ecosystems and a statement naming the supported
-                  combinations. A future Dear Passengers console announcement could still launch without crossplay,
-                  add it later, or keep networks separate. Likewise, online co-op does not imply couch co-op. The{' '}
-                  <Link href="/dear-passengers-player-count/">player-count and multiplayer guide</Link> owns lobby,
-                  solo, local-play and voice questions; this Dear Passengers console page owns whether a console
-                  product exists.
+                  Crossplay requires two supported platforms. A Dear Passengers console port could launch
+                  with separate servers. The <Link href="/dear-passengers-player-count/">multiplayer guide</Link> covers
+                  voice and local play. Check this page for Dear Passengers console announcements.
                 </p>
               </section>
 
@@ -351,16 +334,14 @@ export default function ConsolePage() {
                 <span className="kicker">CHANGE CONTROL</span>
                 <h2>What Would Confirm Dear Passengers Console Support?</h2>
                 <p>
-                  A Dear Passengers console update should pass three checks. First, FLEXUS or an official Dear
-                  Passengers channel should name the platform. Second, PlayStation, Xbox or Nintendo should expose a
-                  matching product record, announcement or verified publisher page. Third, the platform, publisher,
-                  access state and date should agree across those sources. A retailer placeholder alone fails this
-                  test.
+                  To verify a Dear Passengers console update, compare the FLEXUS announcement with the
+                  official PlayStation, Xbox or Nintendo listing. Check the platform, publisher, access and
+                  date. A retailer placeholder alone cannot confirm a port.
                 </p>
                 <ol className="numbered-list">
                   <li><span>01</span><p><strong>Check FLEXUS.</strong> Look for a direct Dear Passengers console statement that names the hardware.</p></li>
                   <li><span>02</span><p><strong>Check the holder.</strong> Record the official store URL, product identity, publisher and release state.</p></li>
-                  <li><span>03</span><p><strong>Separate the dates.</strong> Do not copy the Windows 2026 window into a Dear Passengers console listing.</p></li>
+                  <li><span>03</span><p><strong>Separate the dates.</strong> Do not copy the Windows Q1 2027 window into a Dear Passengers console listing.</p></li>
                   <li><span>04</span><p><strong>Audit each feature.</strong> Treat price, controller support, local co-op and crossplay as independent fields.</p></li>
                 </ol>
                 <p>
@@ -386,12 +367,12 @@ export default function ConsolePage() {
                 <span className="kicker">SOURCE LEDGER</span>
                 <h2>Verify Dear Passengers Console News at the Source</h2>
                 <p>
-                  The <a href={STEAM_URL} target="_blank" rel="noopener noreferrer">official Steam record ↗</a>{' '}
-                  identifies Windows, FLEXUS, 2026, single-player, online co-op and the current PC requirements. The{' '}
-                  <a href={OFFICIAL_SITE_URL} target="_blank" rel="noopener noreferrer">official product site ↗</a>{' '}
-                  and <a href={FLEXUS_URL} target="_blank" rel="noopener noreferrer">FLEXUS studio site ↗</a> both
+                  The <a href={STEAM_URL} target="_blank" rel="noopener noreferrer">official Steam record</a>{' '}
+                  identifies Windows, FLEXUS, Q1 2027, single-player, online co-op and the current PC requirements. The{' '}
+                  <a href={OFFICIAL_SITE_URL} target="_blank" rel="noopener noreferrer">official product site</a>{' '}
+                  and <a href={FLEXUS_URL} target="_blank" rel="noopener noreferrer">FLEXUS studio site</a> both
                   lead back to Steam rather than a Dear Passengers console store. The{' '}
-                  <a href={INSIDER_GAMING_URL} target="_blank" rel="noopener noreferrer">Insider Gaming report ↗</a>{' '}
+                  <a href={INSIDER_GAMING_URL} target="_blank" rel="noopener noreferrer">Insider Gaming report</a>{' '}
                   is secondary evidence for the reported Discord wording, not proof of a platform commitment.
                 </p>
                 <p>

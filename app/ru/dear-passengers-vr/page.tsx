@@ -31,14 +31,14 @@ const faqs: FaqItem[] = [
   { question: 'Поддерживает ли Dear Passengers VR?', answer: 'Dear Passengers VR не анонсирована для игры FLEXUS. В Steam 4534960 указаны Windows, одиночная игра и онлайн-кооператив, но нет SteamVR, VR Only или списка шлемов.' },
   { question: 'Можно ли играть в Dear Passengers VR на Meta Quest?', answer: 'Подтверждённой версии FLEXUS для Quest нет. Отдельная запись Dear Passengers VR с Meta ID 1251691901365016 называет разработчиком Fun Land Games и не подтверждает связь со Steam 4534960.' },
   { question: 'Будут ли в Dear Passengers VR контроллеры движения?', answer: 'Контроллеры движения, отслеживание рук, сидячий режим и настройки комфорта Dear Passengers VR не объявлены. Вид от первого лица не является подтверждением управления.' },
-  { question: 'Когда выйдет Dear Passengers VR?', answer: 'FLEXUS не называла дату Dear Passengers VR. Для Windows-игры указан только 2026 год, а дата отдельной Quest-записи не относится к продукту FLEXUS.' },
+  { question: 'Когда выйдет Dear Passengers VR?', answer: 'FLEXUS не называла дату Dear Passengers VR. Для Windows-игры указан первый квартал 2027 года, а дата отдельной Quest-записи не относится к продукту FLEXUS.' },
 ];
 
 const articleSchema = {
   '@context': 'https://schema.org', '@type': 'Article',
   headline: 'Dear Passengers VR: поддержка и запись Meta Quest',
   description: 'Русскоязычная проверка VR-поддержки, шлемов и одноимённой записи Quest.',
-  mainEntityOfPage: PAGE_URL, datePublished: '2026-08-21', dateModified: '2026-08-21', inLanguage: 'ru',
+  mainEntityOfPage: PAGE_URL, datePublished: '2026-08-21', dateModified: '2026-12-27', inLanguage: 'ru',
   author: { '@type': 'Organization', name: 'Редакция DearPassengers.net', url: 'https://dearpassengers.net/about/' },
   publisher: { '@type': 'Organization', name: 'DearPassengers.net', url: 'https://dearpassengers.net/', logo: { '@type': 'ImageObject', url: 'https://dearpassengers.net/images/logo.png' } },
   image: 'https://dearpassengers.net/images/dear-passengers-unity-flight.webp', citation: [STEAM_URL, QUEST_URL, META_URL],
@@ -73,8 +73,8 @@ export default function RussianDearPassengersVrPage() {
                   <div className="eyebrow"><span>●</span> VR-СТАТУС · ПРОВЕРКА ИГРЫ</div>
                   <h1>Dear Passengers VR:<br /><em>поддержка и запись Quest</em></h1>
                   <p><strong>Dear Passengers VR не подтверждена разработчиком FLEXUS.</strong> Официальная Steam-страница указывает только Windows. Одноимённая запись Quest называет Fun Land Games, поэтому её характеристики нельзя переносить на VR-версию от FLEXUS.</p>
-                  <a className="button" href={STEAM_URL} target="_blank" rel="noopener noreferrer">Проверить официальную игру ↗</a>
-                  <div className="article-meta"><span>21 августа 2026</span><span>Steam 4534960</span><span>VR не анонсирована</span></div>
+                  <a className="button" href={STEAM_URL} target="_blank" rel="noopener noreferrer">Проверить официальную игру</a>
+                  <div className="article-meta"><span>27 декабря 2026</span><span>Steam 4534960</span><span>VR не анонсирована</span></div>
                 </div>
                 <dl className="steam-identity-board" aria-label="Краткий статус Dear Passengers VR">
                   <div><dt>FLEXUS</dt><dd>Windows</dd><small>Официальная запись</small></div>
@@ -89,7 +89,7 @@ export default function RussianDearPassengersVrPage() {
           <div className="container article-layout">
             <aside className="article-toc" aria-label="Разделы"><p>VR-ПРОВЕРКА</p><a href="#status">Статус</a><a href="#hardware">Шлемы</a><a href="#quest">Запись Quest</a><a href="#faq">Вопросы</a><a href="#sources">Источники</a></aside>
             <div className="article-prose prose">
-              <EditorialNote checked="21 августа 2026" locale="ru" note="Мы сверяем издателя и идентификатор. Одинаковое название само по себе не доказывает связь продуктов." />
+              <EditorialNote checked="27 декабря 2026" locale="ru" note="Мы сверяем издателя и идентификатор. Одинаковое название само по себе не доказывает связь продуктов." />
 
               <section id="status">
                 <span className="kicker">ПРЯМОЙ ОТВЕТ</span>
@@ -119,7 +119,7 @@ export default function RussianDearPassengersVrPage() {
 
               <section id="sources" className="related-guide related-links-panel">
                 <span className="kicker">ИСТОЧНИКИ</span><h2>Проверить Dear Passengers VR самостоятельно</h2>
-                <p>Для проверки Dear Passengers VR всегда сверяйте разработчика, App ID, платформу и доступную страницу официального магазина. <a href={STEAM_URL} target="_blank" rel="noopener noreferrer">Steam ↗</a> подтверждает FLEXUS и Windows. <a href={QUEST_URL} target="_blank" rel="noopener noreferrer">Архив Quest ↗</a> называет Fun Land Games, а <a href={META_URL} target="_blank" rel="noopener noreferrer">Meta ↗</a> показывает недоступную страницу.</p>
+                <p>Для проверки Dear Passengers VR всегда сверяйте разработчика, App ID, платформу и доступную страницу официального магазина. <a href={STEAM_URL} target="_blank" rel="noopener noreferrer">Steam</a> подтверждает FLEXUS и Windows. <a href={QUEST_URL} target="_blank" rel="noopener noreferrer">Архив Quest</a> называет Fun Land Games, а <a href={META_URL} target="_blank" rel="noopener noreferrer">Meta</a> показывает недоступную страницу.</p>
                 <p>Дальше: <Link href="/ru/igra-dear-passengers/">обзор игры</Link>, <Link href="/ru/dear-passengers-sistemnye-trebovaniya/">системные требования</Link> и <Link href="/dear-passengers-platforms/" hrefLang="en">все платформы</Link>. Dear Passengers VR отвечает только за шлемы и идентичность.</p>
               </section>
             </div>

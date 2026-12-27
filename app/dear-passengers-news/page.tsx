@@ -24,12 +24,13 @@ const TRAILER_DISCUSSION_URL = 'https://steamcommunity.com/app/4534960/discussio
 const ONE_POINT_FIVE_MILLION_UPDATE_URL =
   'https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1838407329264623';
 const TOP_THREE_POST_URL = 'https://x.com/Flexus_Games/status/2096355416355533302';
+const QA_URL = 'https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1845383656386526';
 const PAGE_URL = 'https://dearpassengers.net/dear-passengers-news/';
 
 export const metadata: Metadata = {
-  title: { absolute: 'Dear Passengers News: Demo, Release & Wishlist Updates' },
+  title: { absolute: 'Dear Passengers News: Q1 2027 Release & Demo Updates' },
   description:
-    'Dear Passengers news: FLEXUS reports Steam wishlist Top 3; dated announcement, public demo status, and the 2026 release window.',
+    'Dear Passengers news for December 2026. Steam moves the Windows launch to Q1 2027. See the latest on closed tests, the public demo and four-player co-op.',
   alternates: { canonical: '/dear-passengers-news/', languages: { en: '/dear-passengers-news/', ar: '/ar/dear-passengers-news/', de: '/de/dear-passengers-news/', tr: '/tr/dear-passengers-haberleri/', 'pt-BR': '/pt-br/dear-passengers-noticias/', es: '/es/dear-passengers-noticias/', 'my-MM': '/my/dear-passengers-news/', 'x-default': '/dear-passengers-news/' } },
   openGraph: {
     title: 'Dear Passengers News and Verified Update Timeline',
@@ -40,7 +41,7 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: 'summary_large_image',
-    title: 'Dear Passengers News: Demo, Release & Wishlist Updates',
+    title: 'Dear Passengers News: Q1 2027 Release & Demo Updates',
     description: 'The latest confirmed Dear Passengers announcements in one dated source log.',
     images: ['/images/og-image.png'],
   },
@@ -50,7 +51,7 @@ const faqs: FaqItem[] = [
   {
     question: 'What is the latest Dear Passengers news?',
     answer:
-      "FLEXUS reported that Dear Passengers had reached Steam’s wishlist Top 3 in a post dated September 5 UTC (September 6 in Beijing). Verified on September 18, this is a dated developer announcement, not today’s live rank. It does not announce a new wishlist total, release date, price, or public demo.",
+      "Steam now lists Q1 2027 for Windows PC. The most recent Steam announcement is a Halloween post on October 30. FLEXUS outlined closed tests and a current limit of four players in its October 2 Q&A.",
   },
   {
     question: 'Did Dear Passengers reach 2 million wishlists?',
@@ -70,7 +71,7 @@ const faqs: FaqItem[] = [
   {
     question: 'Has the Dear Passengers release date changed?',
     answer:
-      'No exact date has been announced. Steam continues to list Dear Passengers for 2026 on Windows PC. Claims about a specific month, day, console launch, or Early Access date are unconfirmed.',
+      'Yes. The Steam listing has moved from 2026 to Q1 2027 for Windows PC. The new window covers January through March. No exact launch day has been announced.',
   },
   {
     question: 'Where should I check official Dear Passengers news?',
@@ -82,11 +83,11 @@ const faqs: FaqItem[] = [
 const articleSchema = {
   '@context': 'https://schema.org',
   '@type': 'NewsArticle',
-  headline: 'Dear Passengers News: Demo, Release and Wishlist Updates',
+  headline: 'Dear Passengers News: Q1 2027 Release and Demo Updates',
   description: 'A dated source log for confirmed Dear Passengers announcements and store-page changes.',
   mainEntityOfPage: PAGE_URL,
   datePublished: '2026-07-17',
-  dateModified: '2026-09-18',
+  dateModified: '2026-12-27',
   author: { '@type': 'Organization', name: 'DearPassengers.net Editorial Team', url: 'https://dearpassengers.net/about/' },
   publisher: {
     '@type': 'Organization',
@@ -127,26 +128,25 @@ export default function DearPassengersNewsPage() {
       <main id="main-content">
         <article>
           <header className="article-hero">
-            <Image src="/images/release-date.webp" alt="Dear Passengers news desk and 2026 flight update board" fill sizes="100vw" priority />
+            <Image src="/images/hero-bg.webp" alt="An airliner in flight with the Dear Passengers crew and luggage tumbling from the cabin" fill sizes="100vw" priority />
             <div className="hero-shade" />
             <div className="container article-hero-content">
               <nav className="breadcrumbs" aria-label="Breadcrumb">
                 <Link href="/">Dear Passengers Game</Link><span>/</span><span>News</span>
               </nav>
-              <div className="eyebrow"><span>●</span> VERIFIED UPDATE LOG · SEPTEMBER 18, 2026</div>
-              <h1>Dear Passengers News:<br /><em>Demo, Release & Wishlist Updates</em></h1>
+              <div className="eyebrow"><span>●</span> VERIFIED UPDATE LOG · DECEMBER 27, 2026</div>
+              <h1>Dear Passengers News:<br /><em>Q1 2027 Release & Demo Updates</em></h1>
               <p>
-                This <strong>Dear Passengers news</strong> desk adds a missed official milestone: FLEXUS reported
-                Steam wishlist Top 3 on September 5 UTC (September 6 in Beijing). We verified the original post on
-                September 18. This is the developer&apos;s dated announcement, not a live ranking or a new release promise.
-                Steam still lists a broad 2026 release window; no public demo download was visible in this check.
+                The latest <strong>Dear Passengers news</strong> is a change to the Steam listing.
+                The Windows launch has moved from 2026 to <strong>Q1 2027</strong>. FLEXUS has yet to give
+                a specific day or price. The game is available to wishlist, with no public demo or open Playtest signup.
               </p>
               <div className="hero-actions">
                 <Link className="button" href="/dear-passengers-demo">Check demo status →</Link>
-                <a className="button button-ghost" href={STEAM_URL} target="_blank" rel="noopener noreferrer">Official Steam page ↗</a>
+                <a className="button button-ghost" href={STEAM_URL} target="_blank" rel="noopener noreferrer">Official Steam page</a>
               </div>
               <div className="article-meta">
-                <span>Latest announcement checked September 18, 2026</span><span>FLEXUS report: Top 3</span><span>Public demo: not live</span>
+                <span>Steam checked December 27, 2026</span><span>Last Steam post: October 30</span><span>Public demo: not live</span>
               </div>
             </div>
           </header>
@@ -162,12 +162,12 @@ export default function DearPassengersNewsPage() {
               <a href="#unchanged">Still unconfirmed</a>
               <a href="#follow">Follow updates</a>
               <a href="#news-faq">FAQ</a>
-              <a className="toc-cta" href={COMMUNITY_URL} target="_blank" rel="noopener noreferrer">Steam hub ↗</a>
+              <a className="toc-cta" href={COMMUNITY_URL} target="_blank" rel="noopener noreferrer">Steam hub</a>
             </aside>
 
             <div className="article-prose prose">
               <EditorialNote
-                checked="September 2, 2026"
+                checked="December 27, 2026"
                 note="We prioritize the official Steam listing and FLEXUS-controlled channels. The organizer dates the event to August 26–30 and lists FLEXUS as a participant; that does not confirm a Dear Passengers build or public hands-on demo. Wishlist rank is a dated store snapshot, and unresolved access details remain unconfirmed."
               />
 
@@ -175,23 +175,33 @@ export default function DearPassengersNewsPage() {
                 <span className="kicker">LATEST VERIFIED BRIEFING</span>
                 <h2>Latest Dear Passengers News</h2>
                 <p className="snippet-answer">
-                  The latest verified <strong>Dear Passengers news</strong> added here is FLEXUS&apos;s{' '}
-                  <a href={TOP_THREE_POST_URL} target="_blank" rel="noopener noreferrer">Steam wishlist Top 3 announcement</a>.
-                  {' '}The post was published September 5 UTC, displayed as September 6 at 05:50 in Beijing, and checked
-                  here on September 18. It supersedes our September 2 No. 4 snapshot as the newest recorded milestone,
-                  without claiming that Top 3 is today&apos;s live position. No new wishlist total or access date is given.
+                  Our December 27 check of the <a href={STEAM_URL} target="_blank" rel="noopener noreferrer">official Steam page</a>{' '}
+                  found a new release window of January through March 2027. The latest post on the{' '}
+                  <a href="https://store.steampowered.com/news/app/4534960/">Steam news feed</a> is an October 30
+                  Halloween greeting. It gives no launch date or reason for the change.
                 </p>
                 <p>
-                  The latest Dear Passengers-specific Steam announcement is still FLEXUS&apos;s July 31 report of two
-                  million wishlists, full plane control, and a gameplay video in production. The September 18 Steam news check still returns that July 31 announcement as the latest game-specific Steam post.
-                  The official YouTube Videos tab shows the existing trailer and short teaser; no new full-flight video
-                  was visible. The X milestone does not add a demo date, price, player limit, console version, or exact release date.
+                  In the October 2 <a href={QA_URL} target="_blank" rel="noopener noreferrer">FLEXUS Q&amp;A</a>,
+                  the team confirmed a current four-player maximum.
+                  Support for larger groups is undecided. Friends can join using invites or lobby codes.
+                  Public matchmaking is under consideration, with no launch commitment.
+                </p>
+                <p>
+                  FLEXUS plans closed tests before release and directs players to its Discord for announcements.
+                  Controller support is planned, keybind remapping is confirmed, and full HOTAS support has no current plan.
+                  The Q&amp;A mentions proximity chat, without documenting its range or settings. See the{' '}
+                  <Link href="/dear-passengers-player-count/">multiplayer guide</Link> and{' '}
+                  <Link href="/dear-passengers-demo/">demo access guide</Link> for the affected topics.
+                </p>
+                <p>
+                  For the current schedule, see the <Link href="/dear-passengers-release-date/">release date guide</Link>.
+                  The store lists minimum requirements and six interface languages. FLEXUS says final details will follow closer to launch.
                 </p>
 
                 <div className="fact-callout">
                   <span>CURRENT HEADLINE</span>
-                  <strong>FLEXUS reports Steam wishlist Top 3</strong>
-                  <p>Dated September 5 UTC / September 6 Beijing · verified September 18 · developer report, not a live rank or a public demo announcement.</p>
+                  <strong>Steam lists Q1 2027 for Windows PC</strong>
+                  <p>Store checked December 27, 2026. The exact day, launch price and public demo date remain open.</p>
                 </div>
 
                 <figure className="article-source-figure">
@@ -204,7 +214,7 @@ export default function DearPassengersNewsPage() {
                   />
                   <figcaption>
                     Official 1.5-million milestone artwork published earlier by FLEXUS via{' '}
-                    <a href={ONE_POINT_FIVE_MILLION_UPDATE_URL} target="_blank" rel="noopener noreferrer">Steam ↗</a>.
+                    <a href={ONE_POINT_FIVE_MILLION_UPDATE_URL} target="_blank" rel="noopener noreferrer">Steam</a>.
                     {' '}© FLEXUS. Retained as a dated timeline source, not presented as the July 31 image or an independent audit.
                   </figcaption>
                 </figure>
@@ -219,10 +229,11 @@ export default function DearPassengersNewsPage() {
                 </p>
                 <h3>Is the New Dear Passengers Gameplay Video Available?</h3>
                 <p>
-                  Not yet. FLEXUS says the Dear Passengers gameplay video is being assembled and will show what an
-                  actual flight looks like. The July 31 post confirms full plane control, but it does not publish the
-                  video, define the control scheme, or announce a date. Until the footage appears, detailed flight
-                  handling, mission length, progression, and final interface remain unknown. See the{' '}
+                  The July 31 announcement said a video showing an actual flight was in production. That post did
+                  not include the finished video or a publication date. We could not fully verify the current video
+                  feed during this check, so its present availability remains unverified here. Separately, the
+                  October 2 Q&amp;A confirms accessible, simplified flight controls and progression between flights;
+                  the studio has not explained the progression systems or final interface. See the{' '}
                   <Link href="/dear-passengers-gameplay">Dear Passengers gameplay guide</Link> for the confirmed loop.
                 </p>
               </section>
@@ -231,12 +242,15 @@ export default function DearPassengersNewsPage() {
                 <span className="kicker">DATED SOURCE LOG</span>
                 <h2>Dear Passengers Announcement Timeline</h2>
                 <div className="timeline">
+                  <div><time dateTime="2026-12-27">DEC 27<br />2026</time><p><strong>Store listing checked.</strong> Steam now shows Q1 2027 in place of the earlier 2026 target. This is our verification date.</p></div>
+                  <div><time dateTime="2026-10-30">OCT 30<br />2026</time><p><strong>Halloween greeting.</strong> FLEXUS posts seasonal artwork on Steam without a launch date or test signup.</p></div>
+                  <div><time dateTime="2026-10-02">OCT 2<br />2026</time><p><strong>Official Q&amp;A.</strong> FLEXUS confirms the current four-player maximum and plans for closed tests and controller support.</p></div>
                   <div><time>JUL 14<br />2026</time><p><strong>Dear Passengers is publicly revealed.</strong> The Steam page identifies FLEXUS as developer and publisher, sets a 2026 Windows release window, and lists single-player plus online co-op.</p></div>
                   <div><time>JUL 15<br />2026</time><p><strong>The developer reports more than 500,000 wishlists.</strong> In a founder comment published by dev.ua, FLEXUS said it was preparing a Gamescom build and intended to release a public demo later.</p></div>
                   <div><time>JUL 16<br />2026</time><p><strong>FLEXUS reports 700,000 wishlists in 36 hours.</strong> The official company post describes rapid sharing, memes, discussion, and wishlist growth after the reveal.</p></div>
                   <div><time>JUL 17<br />2026</time><p><strong>Dear Passengers reaches one million wishlists in two days.</strong> FLEXUS says the game entered Steam&apos;s Top 25 most-wishlisted titles without paid advertising or creator promotion.</p></div>
                   <div><time>JUL 17<br />2026</time><p><strong>Founder interview adds context.</strong> Kozyura reports about 1.2 million wishlists at interview time, roughly 45 million X trailer views, a demo-to-streamer-to-launch sequence, and a 2026 goal without rushing an unpolished build.</p></div>
-                  <div><time>JUL 17<br />2026</time><p><strong>A developer answers an AI-use question on Steam.</strong> The direct reply says no AI was used in the creation of Dear Passengers and distinguishes the game from a separate mobile-project job listing.</p></div>
+                  <div><time>JUL 15<br />2026</time><p><strong>A developer answers an AI-use question on Steam.</strong> The direct reply says no AI was used in the creation of Dear Passengers and distinguishes the game from a separate mobile-project job listing.</p></div>
                   <div><time>JUL 17–18<br />2026</time><p><strong>Trailer user-name criticism spreads through community and media posts.</strong> This is tracked as discussion around promotional footage, not as a confirmed change to gameplay, release timing, or availability.</p></div>
                   <div><time>JUL 19<br />2026</time><p><strong>FLEXUS reports 1.5 million wishlists.</strong> The official Steam update also describes ongoing work on more mechanics, events, suspicious luggage, and passengers without naming a finished feature, date, or release-scope change.</p></div>
                   <div><time>JUL 22<br />2026</time><p><strong>Dear Passengers appears at No. 12 on Steam&apos;s public Top Wishlists page.</strong> This first-party store rank was checked with preference filtering disabled. It can change as wishlists and other unreleased games change.</p></div>
@@ -247,7 +261,7 @@ export default function DearPassengersNewsPage() {
                   <div><time>AUG 26–30<br />2026</time><p><strong>Gamescom takes place with FLEXUS in the Games From Ukraine participant lineup.</strong> An August 31 organizer recap says the event concluded and names FLEXUS among the B2B participants. That confirms participation, not that a Dear Passengers build was shown or available for public hands-on play.</p></div>
                   <div><time>SEP 2<br />2026</time><p><strong>Dear Passengers remains No. 4 on Steam&apos;s public Top Wishlists page.</strong> The preference-neutral check is a dated store snapshot. No first-party post-event source checked here confirms a Dear Passengers showing, public demo, or hands-on access.</p></div>
                   <div><time>SEP 5<br />2026 UTC</time><p><strong>FLEXUS reports Steam wishlist Top 3.</strong> The <a href={TOP_THREE_POST_URL} target="_blank" rel="noopener noreferrer">original X post</a> displays September 6 in Beijing. Verified September 18; no new wishlist total, demo date, price or release day is announced.</p></div>
-                  <div className="future"><time>NEXT<br />UPDATE</time><p><strong>Dear Passengers dates and access details remain open.</strong> Watch for a FLEXUS post-event report, the promised gameplay video, public demo distribution, a precise launch date, price, lobby size, recommended specs, or expanded platform support.</p></div>
+                  <div className="future"><time>NEXT<br />UPDATE</time><p><strong>Dear Passengers dates and access details remain open.</strong> Watch for a FLEXUS post-event report, the promised gameplay video, public demo distribution, a precise launch date, price, larger lobbies, recommended specs, or expanded platform support.</p></div>
                 </div>
                 <p>
                   The log uses the publication or announcement date available from each source. It does not manufacture
@@ -292,7 +306,7 @@ export default function DearPassengersNewsPage() {
                   one million, and 1.5 million milestones. Dear Passengers moved from No. 12 on July 22 to No. 9 on July 24,
                   No. 8 on July 28, Top 6 on July 31, No. 5 during the August 1–3 checks, and No. 4 on August 29 and September 2
                   on Steam&apos;s public{' '}
-                  <a href={TOP_WISHLISTS_URL} target="_blank" rel="noopener noreferrer">Top Wishlists list ↗</a> with
+                  <a href={TOP_WISHLISTS_URL} target="_blank" rel="noopener noreferrer">Top Wishlists list</a> with
                   preference filtering disabled. Steam does not expose the underlying total publicly, so two million
                   remains a developer-reported figure.
                 </p>
@@ -305,7 +319,7 @@ export default function DearPassengersNewsPage() {
                   The result signals unusually strong early interest, but it does not reveal sales, concurrent players,
                   review sentiment, or final launch quality. Wishlists can help a developer measure attention and notify
                   interested accounts at release. They do not guarantee a particular price, feature, platform, demo
-                  schedule, or 2026 launch day.
+                  schedule, or launch day.
                 </p>
 
                 <h3>What the Wishlist Surge Does and Does Not Prove</h3>
@@ -326,17 +340,22 @@ export default function DearPassengersNewsPage() {
                   concerned a separate mobile project and stated, “No AI was used in the creation of Dear Passengers.”
                   This page records that sentence as a direct developer response, not as an independent technical audit.
                 </p>
+                <p>
+                  A separate listing, <em>Dear Passengers: Airline Chaos</em> from FLYFISH, carried an AI disclosure
+                  when we checked on November 11. It belonged to a different game. Check for FLEXUS and Steam app
+                  4534960 to identify the game covered here.
+                </p>
                 <div className="platform-table" role="table" aria-label="Dear Passengers community update evidence">
                   <div className="platform-head" role="row"><span role="columnheader">Topic</span><span role="columnheader">Evidence status</span><span role="columnheader">Current conclusion</span></div>
                   <div role="row"><strong role="cell">Dear Passengers AI use question</strong><span className="status-confirmed" role="cell">Direct developer reply</span><span role="cell">Developer says no AI was used for Dear Passengers</span></div>
                   <div role="row"><strong role="cell">Dear Passengers trailer user name</strong><span className="status-confirmed" role="cell">Visible footage + discussion</span><span role="cell">Promotional-material criticism; no product-status change</span></div>
-                  <div role="row"><strong role="cell">Dear Passengers release and Demo</strong><span className="status-open" role="cell">Unchanged</span><span role="cell">2026 Steam window; public Demo still planned without a date</span></div>
+                  <div role="row"><strong role="cell">Dear Passengers release and Demo</strong><span className="status-open" role="cell">Window revised</span><span role="cell">Q1 2027 on Steam. No public demo date</span></div>
                 </div>
 
                 <p>
                   Read the <a href={AI_DISCUSSION_URL} target="_blank" rel="noopener noreferrer">developer AI response
-                  on Steam ↗</a> and the <a href={TRAILER_DISCUSSION_URL} target="_blank" rel="noopener noreferrer">
-                  trailer-related Steam discussion ↗</a>. The{' '}
+                  on Steam</a> and the <a href={TRAILER_DISCUSSION_URL} target="_blank" rel="noopener noreferrer">
+                  trailer-related Steam discussion</a>. The{' '}
                   <Link href="/dear-passengers-trailer">Dear Passengers trailer breakdown</Link> separately explains
                   what promotional footage can and cannot confirm.
                 </p>
@@ -346,24 +365,22 @@ export default function DearPassengersNewsPage() {
                 <span className="kicker">OPEN QUESTIONS</span>
                 <h2>What the Latest Dear Passengers News Has Not Confirmed</h2>
                 <p>
-                  The exact Dear Passengers release date remains 2026 with no month or day. Windows PC via Steam remains the only confirmed
+                  Steam lists a planned Q1 2027 release window, with no exact month or day. Windows PC via Steam remains the only confirmed
                   platform. FLEXUS has not announced PlayStation, Xbox, Nintendo Switch, Mac, Linux, another PC storefront,
-                  price, preorder, Early Access, or preload. The public demo has no date, and the maximum Dear Passengers
-                  player count is still not published.
+                  price, preorder, Early Access, or preload. The public demo has no date; planned closed tests do not supply a public access window.
                 </p>
                 <p>
-                  Controller support, split screen, crossplay, Steam Deck status, VR, proximity voice chat, dedicated
-                  servers, server browser, cloud saves, achievements, and recommended PC specifications are also open.
-                  Steam lists in-game chat and online interactivity, but that does not by itself define a proximity voice
-                  system. Community requests are useful signals for future coverage, not evidence of implementation.
+                  Split screen, crossplay, Steam Deck status, VR, dedicated servers, server browser, cloud saves and
+                  recommended PC specifications remain open. Controller support and achievements are planned, and
+                  proximity chat is mentioned in the Q&amp;A; detailed specifications are still unavailable.
                 </p>
 
                 <div className="platform-table" role="table" aria-label="Current Dear Passengers status summary">
                   <div className="platform-head" role="row"><span role="columnheader">Topic</span><span role="columnheader">Status</span><span role="columnheader">Verified answer</span></div>
-                  <div role="row"><strong role="cell">Dear Passengers release</strong><span className="status-confirmed" role="cell">Confirmed</span><span role="cell">2026, Windows PC on Steam</span></div>
+                  <div role="row"><strong role="cell">Dear Passengers release</strong><span className="status-confirmed" role="cell">Planned</span><span role="cell">Q1 2027, Windows PC on Steam</span></div>
                   <div role="row"><strong role="cell">Dear Passengers play modes</strong><span className="status-confirmed" role="cell">Confirmed</span><span role="cell">Single-player and online co-op</span></div>
                   <div role="row"><strong role="cell">Dear Passengers public demo</strong><span className="status-confirmed" role="cell">Planned</span><span role="cell">Coming later; no date or download</span></div>
-                  <div role="row"><strong role="cell">Dear Passengers maximum players</strong><span className="status-open" role="cell">Open</span><span role="cell">No official number</span></div>
+                  <div role="row"><strong role="cell">Dear Passengers maximum players</strong><span className="status-confirmed" role="cell">Confirmed</span><span role="cell">Four currently; larger lobbies unconfirmed</span></div>
                   <div role="row"><strong role="cell">Dear Passengers console versions</strong><span className="status-open" role="cell">Open</span><span role="cell">No official listing</span></div>
                 </div>
               </section>
@@ -395,16 +412,16 @@ export default function DearPassengersNewsPage() {
                 <span className="kicker">PRIMARY SOURCES</span>
                 <h2>Verify the Dear Passengers News</h2>
                 <p>
-                  Read the <a href={LATEST_STEAM_UPDATE_URL} target="_blank" rel="noopener noreferrer">official July 31 Steam update ↗</a>,
-                  the <a href={ONE_POINT_FIVE_MILLION_UPDATE_URL} target="_blank" rel="noopener noreferrer">earlier 1.5-million update ↗</a>,
-                  the <a href={TOP_WISHLISTS_URL} target="_blank" rel="noopener noreferrer">Steam Top Wishlists list ↗</a>,
-                  the <a href={STEAM_URL} target="_blank" rel="noopener noreferrer">official Steam listing ↗</a>,
-                  the <a href={COMMUNITY_URL} target="_blank" rel="noopener noreferrer">Steam Community Hub ↗</a>, the{' '}
-                  <a href={FLEXUS_URL} target="_blank" rel="noopener noreferrer">FLEXUS company updates ↗</a>, the{' '}
-                  <a href={GAMES_FROM_UKRAINE_URL} target="_blank" rel="noopener noreferrer">Games From Ukraine participant page ↗</a>,
-                  the <a href={GAMES_GATHERING_URL} target="_blank" rel="noopener noreferrer">organizer event overview ↗</a>, the{' '}
-                  <a href={GAMES_GATHERING_POST_EVENT_URL} target="_blank" rel="noopener noreferrer">August 31 organizer recap ↗</a>, and the{' '}
-                  <a href={INTERVIEW_URL} target="_blank" rel="noopener noreferrer">dev.ua founder comment ↗</a>. Then
+                  Read the <a href={LATEST_STEAM_UPDATE_URL} target="_blank" rel="noopener noreferrer">official July 31 Steam update</a>,
+                  the <a href={ONE_POINT_FIVE_MILLION_UPDATE_URL} target="_blank" rel="noopener noreferrer">earlier 1.5-million update</a>,
+                  the <a href={TOP_WISHLISTS_URL} target="_blank" rel="noopener noreferrer">Steam Top Wishlists list</a>,
+                  the <a href={STEAM_URL} target="_blank" rel="noopener noreferrer">official Steam listing</a>,
+                  the <a href={COMMUNITY_URL} target="_blank" rel="noopener noreferrer">Steam Community Hub</a>, the{' '}
+                  <a href={FLEXUS_URL} target="_blank" rel="noopener noreferrer">FLEXUS company updates</a>, the{' '}
+                  <a href={GAMES_FROM_UKRAINE_URL} target="_blank" rel="noopener noreferrer">Games From Ukraine participant page</a>,
+                  the <a href={GAMES_GATHERING_URL} target="_blank" rel="noopener noreferrer">organizer event overview</a>, the{' '}
+                  <a href={GAMES_GATHERING_POST_EVENT_URL} target="_blank" rel="noopener noreferrer">August 31 organizer recap</a>, and the{' '}
+                  <a href={INTERVIEW_URL} target="_blank" rel="noopener noreferrer">dev.ua founder comment</a>. Then
                   return to the <Link href="/">Dear Passengers game guide</Link> for the complete sourced overview.
                 </p>
                 <div className="related-actions">
@@ -417,7 +434,7 @@ export default function DearPassengersNewsPage() {
                 <p>
                   For the studio background and founder statements, read our{' '}
                   <Link href="/dear-passengers-developer-flexus">Dear Passengers developer profile</Link> or open the{' '}
-                  <a href={DOU_INTERVIEW_URL} target="_blank" rel="noopener noreferrer">GameDev DOU interview ↗</a>.
+                  <a href={DOU_INTERVIEW_URL} target="_blank" rel="noopener noreferrer">GameDev DOU interview</a>.
                 </p>
               </section>
             </div>

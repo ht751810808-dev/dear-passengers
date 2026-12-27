@@ -33,14 +33,14 @@ const faqs: FaqItem[] = [
   { question: '¿Dear Passengers VR está confirmado?', answer: 'No. Dear Passengers VR no ha sido anunciado por FLEXUS. Steam 4534960 solo confirma Windows, un jugador y cooperativo online; no muestra SteamVR ni cascos compatibles.' },
   { question: '¿Dear Passengers es un juego de realidad virtual?', answer: 'El Dear Passengers de FLEXUS es actualmente un juego para PC con Windows. La cámara en primera persona no confirma Dear Passengers VR, seguimiento de movimiento ni interfaz para casco.' },
   { question: '¿Se puede jugar Dear Passengers VR en Meta Quest?', answer: 'No existe una versión de Quest verificada por FLEXUS. Una ficha separada con ID 1251691901365016 nombra a Fun Land Games y no demuestra relación con Steam 4534960.' },
-  { question: '¿Cuándo sale Dear Passengers VR?', answer: 'FLEXUS no ha publicado una fecha de Dear Passengers VR. El juego de Windows mantiene una ventana general de 2026; la fecha de otra ficha no debe trasladarse al producto de FLEXUS.' },
+  { question: '¿Cuándo sale Dear Passengers VR?', answer: 'No hay fecha para Dear Passengers VR. El primer trimestre de 2027 corresponde al juego de FLEXUS para Windows.' },
 ];
 
 const articleSchema = {
   '@context': 'https://schema.org', '@type': 'Article',
   headline: 'Dear Passengers VR: compatibilidad y ficha de Meta Quest',
   description: 'Guía española para comprobar el soporte VR y separar dos productos homónimos.',
-  mainEntityOfPage: PAGE_URL, datePublished: '2026-08-21', dateModified: '2026-08-21', inLanguage: 'es-ES',
+  mainEntityOfPage: PAGE_URL, datePublished: '2026-08-21', dateModified: '2026-12-27', inLanguage: 'es-ES',
   author: { '@type': 'Organization', name: 'Equipo editorial de DearPassengers.net', url: 'https://dearpassengers.net/es/sobre/' },
   publisher: { '@type': 'Organization', name: 'DearPassengers.net', url: 'https://dearpassengers.net/', logo: { '@type': 'ImageObject', url: 'https://dearpassengers.net/images/logo.png' } },
   image: 'https://dearpassengers.net/images/dear-passengers-unity-flight.webp', citation: [STEAM_URL, QUEST_URL, META_URL],
@@ -75,7 +75,7 @@ export default function SpanishDearPassengersVrPage() {
                   <div className="eyebrow"><span>●</span> ESTADO VR · IDENTIDAD</div>
                   <h1>Dear Passengers VR:<br /><em>compatibilidad y ficha de Quest</em></h1>
                   <p><strong>Dear Passengers VR no está anunciado para el juego de FLEXUS.</strong> La ficha oficial confirma Windows. Otro registro con el nombre Dear Passengers VR pertenece a Fun Land Games, por lo que sus datos no describen Steam 4534960.</p>
-                  <a className="button" href={STEAM_URL} target="_blank" rel="noopener noreferrer">Verificar el juego oficial ↗</a>
+                  <a className="button" href={STEAM_URL} target="_blank" rel="noopener noreferrer">Verificar el juego oficial</a>
                   <div className="article-meta"><span>21 de agosto de 2026</span><span>Steam 4534960</span><span>VR: sin anunciar</span></div>
                 </div>
                 <dl className="steam-identity-board" aria-label="Resumen de Dear Passengers VR">
@@ -91,7 +91,7 @@ export default function SpanishDearPassengersVrPage() {
           <div className="container article-layout">
             <aside className="article-toc" aria-label="Secciones"><p>CONTROL VR</p><a href="#identidad">Dos productos</a><a href="#soporte">Soporte real</a><a href="#confirmacion">Qué lo confirmaría</a><a href="#faq">Preguntas</a><a href="#fuentes">Fuentes</a></aside>
             <div className="article-prose prose">
-              <EditorialNote checked="21 de agosto de 2026" locale="es" note="Separamos editor, plataforma e ID. No atribuimos intención ni relación sin una fuente verificable." />
+              <EditorialNote checked="27 de diciembre de 2026" locale="es" note="Separamos editor, plataforma e ID. No atribuimos intención ni relación sin una fuente verificable." />
 
               <section id="identidad">
                 <span className="kicker">RESPUESTA DIRECTA</span>
@@ -122,7 +122,7 @@ export default function SpanishDearPassengersVrPage() {
 
               <section id="fuentes" className="related-guide related-links-panel">
                 <span className="kicker">FUENTES</span><h2>Comprueba Dear Passengers VR</h2>
-                <p>Para verificar Dear Passengers VR, <a href={STEAM_URL} target="_blank" rel="noopener noreferrer">Steam ↗</a> confirma FLEXUS y Windows. El <a href={QUEST_URL} target="_blank" rel="noopener noreferrer">archivo de Quest ↗</a> nombra a Fun Land Games; la <a href={META_URL} target="_blank" rel="noopener noreferrer">página de Meta ↗</a> no está disponible.</p>
+                <p>Para verificar Dear Passengers VR, <a href={STEAM_URL} target="_blank" rel="noopener noreferrer">Steam</a> confirma FLEXUS y Windows. El <a href={QUEST_URL} target="_blank" rel="noopener noreferrer">archivo de Quest</a> nombra a Fun Land Games; la <a href={META_URL} target="_blank" rel="noopener noreferrer">página de Meta</a> no está disponible.</p>
                 <p>Continúa con <Link href="/es/juego-dear-passengers/">el juego en español</Link>, <Link href="/es/dear-passengers-caracteristicas-confirmadas/">las características confirmadas</Link> o <Link href="/dear-passengers-platforms/" hrefLang="en">todas las plataformas</Link>. Dear Passengers VR conserva la tarea de cascos e identidad.</p>
               </section>
             </div>

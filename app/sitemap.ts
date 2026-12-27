@@ -161,173 +161,89 @@ const czechPaths = [
   '/cs/dear-passengers-cestina/',
 ];
 
+// The launch review covered the guides and two localized editorial examples.
+const scheduleReview = '2026-12-27';
+const guidePaths = [
+  '/',
+  '/game-dear-passengers/',
+  '/dear-passengers-steam/',
+  '/dear-passengers-gameplay/',
+  '/dear-passengers-trailer/',
+  '/dear-passengers-confirmed-features/',
+  '/dear-passengers-release-date/',
+  '/dear-passengers-price/',
+  '/dear-passengers-platforms/',
+  '/dear-passengers-console/',
+  '/dear-passengers-playstation/',
+  '/dear-passengers-ps5/',
+  '/dear-passengers-xbox/',
+  '/dear-passengers-switch/',
+  '/dear-passengers-vr/',
+  '/dear-passengers-mobile/',
+  '/dear-passengers-player-count/',
+  '/dear-passengers-roles/',
+  '/dear-passengers-system-requirements/',
+  '/dear-passengers-demo/',
+  '/dear-passengers-download/',
+  '/dear-passengers-news/',
+  '/dear-passengers-developer-flexus/',
+  '/games-like-dear-passengers/',
+  '/co-op-flight-games/',
+  '/zh-cn/',
+  '/zh-cn/dear-passengers-game/',
+  '/zh-cn/dear-passengers-steam/',
+  '/zh-cn/dear-passengers-player-count/',
+  '/zh-cn/dear-passengers-release-date/',
+  '/zh-cn/dear-passengers-download/',
+  ...germanPaths,
+  ...arabicPaths,
+  ...turkishPaths,
+  ...portuguesePaths,
+  ...spanishPaths,
+  ...myanmarPaths,
+  ...russianPaths,
+  ...czechPaths,
+  '/it/dear-passengers-data-di-uscita/',
+  '/it/prezzo-di-dear-passengers/',
+  '/zh-cn/dear-passengers-system-requirements/',
+  '/about/',
+  '/editorial-policy/',
+  '/contact/',
+  '/privacy-policy/',
+];
+
+const otherRevisionDates: Record<string, string> = {
+  '/de/ueber-uns/': '2026-07-24',
+  '/de/kontakt/': '2026-08-10',
+  '/de/datenschutz/': '2026-07-24',
+  '/ar/about/': '2026-07-25',
+  '/ar/contact/': '2026-07-25',
+  '/ar/privacy-policy/': '2026-07-25',
+  '/tr/hakkimizda/': '2026-07-27',
+  '/tr/editorial-policy/': '2026-07-27',
+  '/tr/iletisim/': '2026-07-27',
+  '/tr/gizlilik/': '2026-08-20',
+  '/pt-br/sobre/': '2026-07-28',
+  '/pt-br/politica-editorial/': '2026-07-28',
+  '/pt-br/contato/': '2026-07-28',
+  '/pt-br/privacidade/': '2026-07-28',
+  '/es/sobre/': '2026-07-30',
+  '/es/politica-editorial/': '2026-07-30',
+  '/es/contacto/': '2026-07-30',
+  '/es/privacidad/': '2026-08-10',
+  '/my/about/': '2026-07-30',
+  '/my/editorial-policy/': '2026-07-30',
+  '/my/contact/': '2026-07-30',
+  '/my/privacy-policy/': '2026-07-30',
+  '/about/': '2026-07-15',
+  '/editorial-policy/': '2026-08-11',
+  '/contact/': '2026-07-15',
+  '/privacy-policy/': '2026-08-10',
+};
+
 export default function sitemap(): MetadataRoute.Sitemap {
-  return [
-    {
-      url: `${baseUrl}/`,
-      lastModified: new Date('2026-09-15'),
-    },
-    {
-      url: `${baseUrl}/game-dear-passengers/`,
-      lastModified: new Date('2026-08-20'),
-    },
-    {
-      url: `${baseUrl}/dear-passengers-steam/`,
-      lastModified: new Date('2026-09-08'),
-    },
-    {
-      url: `${baseUrl}/dear-passengers-gameplay/`,
-      lastModified: new Date('2026-09-08'),
-    },
-    {
-      url: `${baseUrl}/dear-passengers-trailer/`,
-      lastModified: new Date('2026-07-27'),
-    },
-    {
-      url: `${baseUrl}/dear-passengers-confirmed-features/`,
-      lastModified: new Date('2026-09-12'),
-    },
-    {
-      url: `${baseUrl}/dear-passengers-release-date/`,
-      lastModified: new Date('2026-09-15'),
-    },
-    {
-      url: `${baseUrl}/dear-passengers-price/`,
-      lastModified: new Date('2026-09-07'),
-    },
-    {
-      url: `${baseUrl}/dear-passengers-platforms/`,
-      lastModified: new Date('2026-09-08'),
-    },
-    {
-      url: `${baseUrl}/dear-passengers-console/`,
-      lastModified: new Date('2026-08-26'),
-    },
-    {
-      url: `${baseUrl}/dear-passengers-playstation/`,
-      lastModified: new Date('2026-08-26'),
-    },
-    {
-      url: `${baseUrl}/dear-passengers-ps5/`,
-      lastModified: new Date('2026-08-26'),
-    },
-    {
-      url: `${baseUrl}/dear-passengers-xbox/`,
-      lastModified: new Date('2026-09-03'),
-    },
-    {
-      url: `${baseUrl}/dear-passengers-switch/`,
-      lastModified: new Date('2026-08-24'),
-    },
-    {
-      url: `${baseUrl}/dear-passengers-vr/`,
-      lastModified: new Date('2026-08-21'),
-    },
-    {
-      url: `${baseUrl}/dear-passengers-mobile/`,
-      lastModified: new Date('2026-08-22'),
-    },
-    {
-      url: `${baseUrl}/dear-passengers-player-count/`,
-      lastModified: new Date('2026-07-20'),
-    },
-    {
-      url: `${baseUrl}/dear-passengers-roles/`,
-      lastModified: new Date('2026-07-20'),
-    },
-    {
-      url: `${baseUrl}/dear-passengers-system-requirements/`,
-      lastModified: new Date('2026-07-17'),
-    },
-    {
-      url: `${baseUrl}/dear-passengers-demo/`,
-      lastModified: new Date('2026-09-18'),
-    },
-    {
-      url: `${baseUrl}/dear-passengers-download/`,
-      lastModified: new Date('2026-09-08'),
-    },
-    {
-      url: `${baseUrl}/dear-passengers-news/`,
-      lastModified: new Date('2026-09-18'),
-    },
-    {
-      url: `${baseUrl}/dear-passengers-developer-flexus/`,
-      lastModified: new Date('2026-09-12'),
-    },
-    {
-      url: `${baseUrl}/games-like-dear-passengers/`,
-      lastModified: new Date('2026-09-08'),
-    },
-    {
-      url: `${baseUrl}/co-op-flight-games/`,
-      lastModified: new Date('2026-09-08'),
-    },
-    {
-      url: `${baseUrl}/zh-cn/`,
-      lastModified: new Date('2026-08-20'),
-    },
-    {
-      url: `${baseUrl}/zh-cn/dear-passengers-game/`,
-      lastModified: new Date('2026-08-20'),
-    },
-    {
-      url: `${baseUrl}/zh-cn/dear-passengers-steam/`,
-      lastModified: new Date('2026-08-20'),
-    },
-    {
-      url: `${baseUrl}/zh-cn/dear-passengers-player-count/`,
-      lastModified: new Date('2026-07-20'),
-    },
-    {
-      url: `${baseUrl}/zh-cn/dear-passengers-release-date/`,
-      lastModified: new Date('2026-08-20'),
-    },
-    {
-      url: `${baseUrl}/zh-cn/dear-passengers-download/`,
-      lastModified: new Date('2026-08-20'),
-    },
-    ...germanPaths.map((path) => ({
-      url: `${baseUrl}${path}`,
-      lastModified: new Date(path === '/de/dear-passengers-news/' ? '2026-09-18' : path === '/de/dear-passengers-demo/' ? '2026-09-18' : path === '/de/dear-passengers-ps5/' || path === '/de/' || path === '/de/dear-passengers-steam/' || path === '/de/dear-passengers-release/' ? '2026-08-26' : path === '/de/dear-passengers-switch/' ? '2026-08-24' : path === '/de/dear-passengers-vr/' ? '2026-08-21' : path === '/de/dear-passengers-spiel/' || path === '/de/redaktionsrichtlinien/' ? '2026-08-20' : path === '/de/kontakt/' ? '2026-08-10' : '2026-07-24'),
-    })),
-    ...arabicPaths.map((path) => ({ url: `${baseUrl}${path}`, lastModified: new Date(path === '/ar/dear-passengers-news/' ? '2026-09-18' : path === '/ar/dear-passengers-demo/' ? '2026-09-18' : path === '/ar/' ? '2026-07-29' : '2026-07-25') })),
-    ...turkishPaths.map((path) => ({ url: `${baseUrl}${path}`, lastModified: new Date(path === '/tr/dear-passengers-haberleri/' ? '2026-09-18' : path === '/tr/dear-passengers-demo/' ? '2026-09-18' : path === '/tr/dear-passengers-ps5/' || path === '/tr/' || path === '/tr/dear-passengers-steam/' ? '2026-08-26' : path === '/tr/dear-passengers-oyunu/' || path === '/tr/dear-passengers-cikis-tarihi/' || path === '/tr/gizlilik/' ? '2026-08-20' : '2026-07-27') })),
-    ...portuguesePaths.map((path) => ({ url: `${baseUrl}${path}`, lastModified: new Date(path === '/pt-br/dear-passengers-noticias/' ? '2026-09-18' : path === '/pt-br/dear-passengers-demo/' ? '2026-09-18' : path === '/pt-br/' ? '2026-07-29' : '2026-07-28') })),
-    ...spanishPaths.map((path) => ({
-      url: `${baseUrl}${path}`,
-      lastModified: new Date(path === '/es/dear-passengers-descargar/' ? '2026-09-08' : path === '/es/dear-passengers-noticias/' ? '2026-09-18' : path === '/es/dear-passengers-demo/' ? '2026-09-18' : path === '/es/precio-de-dear-passengers/' || path === '/es/dear-passengers-fecha-de-lanzamiento/' ? '2026-08-27' : path === '/es/dear-passengers-vr/' ? '2026-08-21' : path === '/es/privacidad/' ? '2026-08-10' : '2026-07-30'),
-    })),
-    ...myanmarPaths.map((path) => ({ url: `${baseUrl}${path}`, lastModified: new Date(path === '/my/dear-passengers-news/' ? '2026-09-18' : path === '/my/dear-passengers-demo/' ? '2026-09-18' : '2026-07-30') })),
-    ...russianPaths.map((path) => ({ url: `${baseUrl}${path}`, lastModified: new Date(path === '/ru/dear-passengers-demo/' ? '2026-09-18' : path === '/ru/dear-passengers-vr/' ? '2026-08-21' : '2026-08-05') })),
-    ...czechPaths.map((path) => ({ url: `${baseUrl}${path}`, lastModified: new Date(path === '/cs/dear-passengers-demo/' ? '2026-09-18' : path === '/cs/cena-dear-passengers/' || path === '/cs/dear-passengers-datum-vydani/' ? '2026-08-27' : '2026-08-08') })),
-    {
-      url: `${baseUrl}/it/dear-passengers-data-di-uscita/`,
-      lastModified: new Date('2026-08-27'),
-    },
-    {
-      url: `${baseUrl}/it/prezzo-di-dear-passengers/`,
-      lastModified: new Date('2026-08-27'),
-    },
-    {
-      url: `${baseUrl}/zh-cn/dear-passengers-system-requirements/`,
-      lastModified: new Date('2026-07-20'),
-    },
-    {
-      url: `${baseUrl}/about/`,
-      lastModified: new Date('2026-07-15'),
-    },
-    {
-      url: `${baseUrl}/editorial-policy/`,
-      lastModified: new Date('2026-08-11'),
-    },
-    {
-      url: `${baseUrl}/contact/`,
-      lastModified: new Date('2026-07-15'),
-    },
-    {
-      url: `${baseUrl}/privacy-policy/`,
-      lastModified: new Date('2026-08-10'),
-    },
-  ];
+  return guidePaths.map((path) => ({
+    url: `${baseUrl}${path}`,
+    lastModified: new Date(otherRevisionDates[path] ?? scheduleReview),
+  }));
 }

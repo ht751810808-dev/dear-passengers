@@ -8,7 +8,7 @@ export const metadata: Metadata = {
 };
 
 export default function GermanEditorialPage() {
-  return <GermanTrustPage title="Redaktionsrichtlinien" englishPath="/editorial-policy/" lede="Letzte inhaltliche Prüfung: 20. August 2026. Diese Regeln erklären, wie DearPassengers.net Informationen auswählt, lokalisiert, kennzeichnet, aktualisiert und korrigiert. Sie gelten für die gesamte deutsche Ausgabe und machen nachvollziehbar, warum eine Aussage als bestätigt, beobachtet, geplant oder unbekannt erscheint." sections={[
+  return <GermanTrustPage title="Redaktionsrichtlinien" englishPath="/editorial-policy/" lede="Letzte inhaltliche Prüfung: 27. Dezember 2026. Diese Regeln erklären, wie DearPassengers.net Informationen auswählt, lokalisiert, kennzeichnet, aktualisiert und korrigiert. Sie gelten für die gesamte deutsche Ausgabe und machen nachvollziehbar, warum eine Aussage als bestätigt, beobachtet, geplant oder unbekannt erscheint." sections={[
     {
       heading: 'Auftrag und Geltungsbereich der deutschen Redaktion',
       paragraphs: [
@@ -27,7 +27,7 @@ export default function GermanEditorialPage() {
       heading: 'Bestätigt, beobachtet, geplant, abgeleitet und unbekannt',
       paragraphs: [
         '„Bestätigt“ verlangt eine eindeutige Angabe in einer aktuellen Primärquelle. „Beobachtet“ beschreibt nur, was in einem offiziellen Screenshot oder Video sichtbar ist; ein Gegenstand im Trailer beweist weder seine Häufigkeit noch ein vollständiges Spielsystem. „Geplant“ kennzeichnet eine öffentlich genannte Absicht, die noch nicht verfügbar ist. Eine angekündigte Demo bleibt deshalb ein Plan, bis ein offizieller Download- oder Playtest-Zugang erscheint.',
-        '„Abgeleitet“ bezeichnet eine vorsichtige Schlussfolgerung aus mehreren bekannten Punkten und wird nicht wie eine Zusage formuliert. „Unbekannt“ ist die korrekte Antwort, wenn eine belastbare öffentliche Angabe fehlt. Das betrifft derzeit unter anderem den exakten Veröffentlichungstag, den Preis und die maximale Spielerzahl. Fehlende Information wird weder als Bestätigung noch als Absage interpretiert: „nicht für PS5 angekündigt“ bedeutet nicht „wird niemals für PS5 erscheinen“.',
+        '„Abgeleitet“ bezeichnet eine vorsichtige Schlussfolgerung aus mehreren bekannten Punkten und wird nicht wie eine Zusage formuliert. „Unbekannt“ ist die korrekte Antwort, wenn eine belastbare öffentliche Angabe fehlt. So nennt Steam das erste Quartal 2027. Der genaue Veröffentlichungstag, der Preis und der Termin für den Download der öffentlichen Demo sind weiterhin unbekannt. Fehlende Information wird weder als Bestätigung noch als Absage interpretiert: „nicht für PS5 angekündigt“ bedeutet nicht „wird niemals für PS5 erscheinen“.',
       ],
     },
     {

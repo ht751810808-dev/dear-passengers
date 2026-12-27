@@ -14,7 +14,7 @@ const PAGE_URL = 'https://dearpassengers.net/de/dear-passengers-release/';
 export const metadata: Metadata = {
   title: { absolute: 'Dear Passengers Release: Wann kommt das Koop-Spiel raus?' },
   description:
-    'Der Dear Passengers Release ist für 2026 auf Steam geplant. Bestätigte Infos zu Termin, Demo, Plattformen, deutscher Sprache und Online-Koop.',
+    'Der Dear Passengers Release ist für das erste Quartal 2027 auf Steam geplant. Bestätigte Infos zu Termin, Demo, Plattformen, deutscher Sprache und Online-Koop.',
   alternates: {
     canonical: '/de/dear-passengers-release/',
     languages: {
@@ -35,7 +35,7 @@ export const metadata: Metadata = {
   openGraph: {
     title: 'Dear Passengers Release: Termin, Demo und Plattformen',
     description:
-      'Wann kommt Dear Passengers raus? Der deutschsprachige Faktencheck zum Release 2026, zur Demo und zu allen bestätigten Plattformen.',
+      'Wann kommt Dear Passengers raus? Der deutschsprachige Faktencheck zum Release im ersten Quartal 2027, zur Demo und zu allen bestätigten Plattformen.',
     url: PAGE_URL,
     siteName: 'DearPassengers.net',
     images: [
@@ -43,7 +43,7 @@ export const metadata: Metadata = {
         url: '/images/og-image.png',
         width: 1200,
         height: 630,
-        alt: 'Dear Passengers Release Guide für 2026',
+        alt: 'Dear Passengers Release Guide für 2027',
       },
     ],
     locale: 'de_DE',
@@ -62,12 +62,12 @@ const faqs: FaqItem[] = [
   {
     question: 'Wann kommt Dear Passengers raus?',
     answer:
-      'Steam nennt für den Dear Passengers Release weiterhin das Jahr 2026. Ein genauer Tag oder Monat ist nicht angekündigt. FLEXUS-Gründer Semen Kozyura bestätigte in einem Interview das Ziel, das Spiel 2026 zu veröffentlichen, betonte aber zugleich, dass die Qualität Vorrang vor einem übereilten Termin hat.',
+      'Steam nennt für den Dear Passengers Release jetzt das erste Quartal 2027. Das umfasst Januar bis März. Ein genauer Monat oder Tag wurde noch nicht angekündigt.',
   },
   {
     question: 'Gibt es schon einen genauen Dear Passengers Release-Termin?',
     answer:
-      'Nein. Auf Steam steht nur 2026. Eine frühere Interviewaussage nannte ungefähr den Herbst als Ziel, ist aber kein verbindlicher Store-Termin. Solange FLEXUS keinen Tag und keinen Monat veröffentlicht, bleibt jede genauere Datumsangabe unbestätigt.',
+      'Nein. Das frühere Ziel 2026 wurde auf Steam durch das erste Quartal 2027 ersetzt. Weder der 1. Januar noch der 31. März ist als Veröffentlichungstag bestätigt.',
   },
   {
     question: 'Erscheint Dear Passengers auf Deutsch?',
@@ -92,7 +92,7 @@ const faqs: FaqItem[] = [
   {
     question: 'Wie viele Spieler unterstützt Dear Passengers?',
     answer:
-      'Eine maximale Spielerzahl ist noch nicht offiziell veröffentlicht. Der Trailer zeigt mehrere Besatzungsmitglieder, doch daraus lässt sich keine verlässliche Lobbygröße ableiten. Auch Crossplay und lokaler Koop sind nicht bestätigt.',
+      'Laut FLEXUS können derzeit bis zu vier Personen online zusammenspielen. Zu zweit geht es ebenfalls. Der Beitritt ist per Einladung oder Raumcode vorgesehen. Lokaler Koop und Crossplay sind nicht bestätigt.',
   },
 ];
 
@@ -100,10 +100,10 @@ const articleSchema = {
   '@context': 'https://schema.org',
   '@type': 'Article',
   headline: 'Dear Passengers Release: Wann kommt das Koop-Spiel raus?',
-  description: 'Deutschsprachiger Faktencheck zum Dear Passengers Release 2026, zur Demo und zu den Plattformen.',
+  description: 'Deutschsprachiger Faktencheck zum Dear Passengers Release im ersten Quartal 2027, zur Demo und zu den Plattformen.',
   mainEntityOfPage: PAGE_URL,
   datePublished: '2026-07-24',
-  dateModified: '2026-07-24',
+  dateModified: '2026-12-27',
   inLanguage: 'de',
   author: {
     '@type': 'Organization',
@@ -151,8 +151,8 @@ export default function GermanReleasePage() {
         <article>
           <header className="article-hero">
             <Image
-              src="/images/release-date.webp"
-              alt="Illustrative Terminalszene für den Dear Passengers Release im Jahr 2026"
+              src="/images/hero-bg.webp"
+              alt="An airliner in flight with the Dear Passengers crew and luggage tumbling from the cabin"
               fill
               sizes="100vw"
               priority
@@ -162,20 +162,20 @@ export default function GermanReleasePage() {
               <nav className="breadcrumbs" aria-label="Brotkrümelnavigation">
                 <Link href="/de/">Deutscher Dear Passengers Guide</Link><span>/</span><span>Release</span>
               </nav>
-              <div className="eyebrow"><span>●</span> UNABHÄNGIGER RELEASE-CHECK · STAND 24.07.2026</div>
+              <div className="eyebrow"><span>●</span> UNABHÄNGIGER RELEASE-CHECK · STAND 27.12.2026</div>
               <h1>Dear Passengers Release:<br /><em>Wann kommt das Koop-Spiel raus?</em></h1>
               <p>
-                Der <strong>Dear Passengers Release</strong> ist für 2026 auf Windows-PC über Steam geplant. Ein
+                Der <strong>Dear Passengers Release</strong> ist für das erste Quartal 2027 auf Windows-PC über Steam geplant. Ein
                 genauer Tag oder Monat steht noch nicht fest. Dieser deutschsprachige Guide beantwortet die hierzulande
                 üblichen Fragen zum Release-Termin, zur Demo, zu PS5 und Xbox, zur Spielerzahl und zu einer möglichen
                 deutschen Fassung – ohne Interviewziele oder Trailerbilder als feste Zusage auszugeben.
               </p>
               <div className="hero-actions">
-                <a className="button" href={STEAM_URL} target="_blank" rel="noopener noreferrer">Auf Steam vormerken ↗</a>
+                <a className="button" href={STEAM_URL} target="_blank" rel="noopener noreferrer">Auf Steam vormerken</a>
                 <Link className="button button-ghost" href="/dear-passengers-release-date/" hrefLang="en">English release guide →</Link>
               </div>
               <div className="article-meta">
-                <span>Veröffentlicht am 24.07.2026</span><span>Zuletzt geprüft am 24.07.2026</span><span>Offizielles Fenster: 2026</span>
+                <span>Veröffentlicht am 24.07.2026</span><span>Zuletzt geprüft am 27.12.2026</span><span>Geplant für Q1 2027</span>
               </div>
             </div>
           </header>
@@ -190,13 +190,13 @@ export default function GermanReleasePage() {
               <a href="#koop">Koop und Spielerzahl</a>
               <a href="#deutsch">Deutsche Sprache</a>
               <a href="#faq">FAQ</a>
-              <a className="toc-cta" href={STEAM_URL} target="_blank" rel="noopener noreferrer">Steam-Seite ↗</a>
+              <a className="toc-cta" href={STEAM_URL} target="_blank" rel="noopener noreferrer">Steam-Seite</a>
             </aside>
 
             <div className="article-prose prose">
               <EditorialNote
                 locale="de"
-                checked="24.07.2026"
+                checked="27.12.2026"
                 note="Verbindliche Angaben stammen von Steam oder direkt von FLEXUS. Interviewziele erhalten einen eigenen Status; unbekannte Daten werden nicht ergänzt."
               />
 
@@ -204,33 +204,23 @@ export default function GermanReleasePage() {
                 <span className="kicker">DIE KURZE ANTWORT</span>
                 <h2>Wann kommt Dear Passengers raus?</h2>
                 <p className="snippet-answer">
-                  Der <strong>Dear Passengers Release</strong> soll 2026 für Windows-PC auf Steam erfolgen. FLEXUS hat
+                  Der <strong>Dear Passengers Release</strong> soll im ersten Quartal 2027 für Windows-PC auf Steam erfolgen. FLEXUS hat
                   noch keinen genauen Release-Termin veröffentlicht. Steam bietet derzeit nur die Wunschliste an; Preis,
                   Vorbestellung, Preload und eine konkrete Uhrzeit sind nicht verfügbar.
                 </p>
                 <p>
-                  Damit ist die häufigste deutsche Suchfrage vollständig beantwortet: Dear Passengers kommt nach
-                  aktuellem offiziellen Stand im Jahr 2026 heraus, aber noch ohne bestätigten Monat. Auf der deutschen
-                  Steam-Seite steht unter „Veröffentlichung“ lediglich 2026. Wer einen bestimmten Tag, ein Quartal oder
-                  einen Countdown nennt, geht über die Store-Angabe hinaus.
+                  Auf der <a href={STEAM_URL}>Steam-Seite</a> stand früher 2026. Bei unserer Prüfung am 27. Dezember 2026 war dort bereits das erste Quartal 2027 angegeben. An welchem Tag der Eintrag geändert wurde, ist nicht bekannt.
                 </p>
                 <p>
-                  Für den <strong>Dear Passengers Release</strong> existiert dennoch zusätzlicher Kontext. FLEXUS-Gründer
-                  Semen Kozyura sagte in einem Interview zunächst, das Studio peile ungefähr den Herbst 2026 an. In einem
-                  späteren Gespräch erklärte er, es gebe noch kein genaues Datum: Das Team wolle weiterhin in diesem Jahr
-                  veröffentlichen, ein unfertiger oder schlecht polierter Build wäre jedoch schädlicher als eine Verzögerung.
-                  Das ist eine direkte Entwicklerauskunft, aber kein verbindlicher Kalendereintrag auf Steam.
+                  In früheren Interviews hatte FLEXUS-Gründer Semen Kozyura zunächst den Herbst 2026 als Ziel genannt und später betont, dass das Team kein unfertiges Spiel veröffentlichen wolle. Diese Aussagen beschreiben den damaligen Plan.
                 </p>
                 <p>
-                  Die saubere Formulierung lautet deshalb: „2026 bestätigt; Herbst als früheres Entwicklungsziel;
-                  genauer <strong>Dear Passengers Release</strong> offen.“ Diese Unterscheidung ist besonders wichtig,
-                  weil junge Store-Seiten häufig verändert werden. Erst wenn FLEXUS oder Steam einen Tag nennt, lässt
-                  sich auch prüfen, ob der Start weltweit gleichzeitig erfolgt und welche Zeitzone gilt.
+                  Das aktuelle Zeitfenster für den <strong>Dear Passengers Release</strong> umfasst Januar, Februar und März 2027. Ein Countdown bis zum 1. Januar oder zum 31. März wäre daher irreführend. Auch die genaue Uhrzeit für Deutschland steht noch aus.
                 </p>
 
                 <div className="fact-callout">
                   <span>OFFIZIELL BESTÄTIGT</span>
-                  <strong>2026 · WINDOWS-PC · STEAM</strong>
+                  <strong>Q1 2027 · WINDOWS-PC · STEAM</strong>
                   <p>Kein genauer Tag, kein öffentlicher Preis und noch kein Download der Vollversion.</p>
                 </div>
 
@@ -256,7 +246,7 @@ export default function GermanReleasePage() {
 
                 <div className="platform-table" role="table" aria-label="Faktenstatus zum Dear Passengers Release">
                   <div className="platform-head" role="row"><span role="columnheader">Angabe</span><span role="columnheader">Status</span><span role="columnheader">Einordnung</span></div>
-                  <div role="row"><strong role="cell">Release 2026</strong><span className="status-confirmed" role="cell">Bestätigt</span><span role="cell">Aktuelle Steam-Angabe</span></div>
+                  <div role="row"><strong role="cell">Release im ersten Quartal 2027</strong><span className="status-confirmed" role="cell">Bestätigt</span><span role="cell">Aktuelle Steam-Angabe</span></div>
                   <div role="row"><strong role="cell">Windows-PC / Steam</strong><span className="status-confirmed" role="cell">Bestätigt</span><span role="cell">Store und Systemanforderungen</span></div>
                   <div role="row"><strong role="cell">Ungefähr Herbst 2026</strong><span className="status-open" role="cell">Entwicklungsziel</span><span role="cell">Frühere Gründer-Aussage, kein Store-Termin</span></div>
                   <div role="row"><strong role="cell">Genauer Tag und Preis</strong><span className="status-open" role="cell">Nicht angekündigt</span><span role="cell">Keine offizielle Angabe</span></div>
@@ -284,7 +274,7 @@ export default function GermanReleasePage() {
 
                 <div className="platform-table" role="table" aria-label="Dear Passengers Plattformstatus">
                   <div className="platform-head" role="row"><span role="columnheader">Plattform</span><span role="columnheader">Status</span><span role="columnheader">Aktuelle Quelle</span></div>
-                  <div role="row"><strong role="cell">Windows-PC</strong><span className="status-confirmed" role="cell">2026 bestätigt</span><span role="cell">Steam</span></div>
+                  <div role="row"><strong role="cell">Windows-PC</strong><span className="status-confirmed" role="cell">Q1 2027 geplant</span><span role="cell">Steam</span></div>
                   <div role="row"><strong role="cell">PlayStation 5</strong><span className="status-open" role="cell">Nicht angekündigt</span><span role="cell">Kein offizieller Store-Eintrag</span></div>
                   <div role="row"><strong role="cell">Xbox Series X|S</strong><span className="status-open" role="cell">Nicht angekündigt</span><span role="cell">Kein offizieller Store-Eintrag</span></div>
                   <div role="row"><strong role="cell">Nintendo Switch / Switch 2</strong><span className="status-open" role="cell">Nicht angekündigt</span><span role="cell">Kein offizieller Store-Eintrag</span></div>
@@ -307,11 +297,7 @@ export default function GermanReleasePage() {
                 <span className="kicker">PROBEFLUG</span>
                 <h2>Demo, Gamescom und öffentlicher Test</h2>
                 <p>
-                  Eine Demo gehört zu den wenigen Plänen, die FLEXUS nach der Ankündigung näher beschrieben hat. Kozyura
-                  sprach davon, eine spielbare Fassung für die Gamescom vorzubereiten und später eine öffentliche Demo
-                  herauszubringen. Für Interessierte in Deutschland ist die Gamescom-Aussage relevant, sie bedeutet
-                  jedoch nicht automatisch, dass jeder Messebesucher spielen kann oder dass am selben Tag ein Steam-
-                  Download startet.
+                  FLEXUS nahm 2026 an der Gamescom teil. Ob Besucher Dear Passengers dort selbst ausprobieren konnten, ist nicht belegt. Am 2. Oktober sprach das Studio in seiner Fragerunde über geplante geschlossene Tests und verwies für weitere Ankündigungen auf den offiziellen Discord-Server.
                 </p>
                 <p>
                   Derzeit zeigt Steam weder einen Demo-Button noch „Zugriff anfragen“ für einen Playtest. Es gibt keine
@@ -321,7 +307,7 @@ export default function GermanReleasePage() {
                   erklärt, welche Hinweise einen echten FLEXUS-Download von inoffiziellen Angeboten unterscheiden.
                 </p>
                 <p>
-                  Eine Demo könnte offene Fragen zu Solo-Balance, Lobbygröße, Controllerbelegung, Netzwerkqualität und
+                  Eine Demo könnte offene Fragen zu Solo-Balance, Controllerbelegung, Netzwerkqualität und
                   Leistung beantworten. Bis sie spielbar ist, wären Aussagen dazu nur Erwartungen. Steam ist der sicherste
                   Ausgangspunkt: Entwickler und Publisher müssen beide FLEXUS lauten, und ein echter Test sollte direkt
                   über die Store-Seite oder einen verlinkten Entwicklerkanal erreichbar sein.
@@ -338,16 +324,10 @@ export default function GermanReleasePage() {
                   die offiziell beschriebene Grundidee hinter dem <strong>Dear Passengers Release</strong>.
                 </p>
                 <p>
-                  Nicht bekannt ist die maximale Lobbygröße. Der Trailer zeigt mehrere Figuren, aber eine sichtbare
-                  Gruppe ersetzt keine technische Spielerangabe. Ebenso offen sind lokaler Koop, Splitscreen, Crossplay,
-                  Voice-Chat, öffentliche Lobbys und ein Serverbrowser. Einzelspieler ist bestätigt; wie eine Person
-                  mehrere Rollen bewältigt, hat FLEXUS noch nicht ausführlich gezeigt.
+                  In der <a href="https://store.steampowered.com/news/app/4534960/">Fragerunde vom 2. Oktober</a> nannte FLEXUS eine aktuelle Obergrenze von vier Personen. Auch zwei Personen können gemeinsam spielen. Der Beitritt erfolgt per Einladung oder Raumcode. Das Studio erwähnte zudem einen entfernungsabhängigen Sprachchat.
                 </p>
                 <p>
-                  Diese Fragen erhalten einen eigenen Faktencheck im englischen Guide zur
-                  <Link href="/de/dear-passengers-spielerzahl/"> Dear Passengers Spielerzahl</Link>. Der
-                  <strong> Dear Passengers Release</strong> sollte erst dann mit einer festen Zahl beworben werden, wenn
-                  die Steam-Funktionen, eine Entwicklerantwort oder die spielbare Version diese Grenze klar nennt.
+                  Der deutsche Guide zur <Link href="/de/dear-passengers-spielerzahl/">Dear Passengers Spielerzahl</Link> erklärt die Gruppenbildung. Lokaler Koop, Splitscreen, Crossplay und ein öffentlicher Serverbrowser sind bisher nicht bestätigt.
                 </p>
               </section>
 
@@ -373,7 +353,7 @@ export default function GermanReleasePage() {
                   vergleichbares Modell, 8 GB Arbeitsspeicher, eine NVIDIA GeForce GTX 1060 oder AMD Radeon RX 6600 XT,
                   DirectX 12 und 4 GB freien Speicher. Empfohlene Anforderungen, Steam-Deck-Einstufung und konkrete
                   Leistungsziele fehlen noch. Die Werte können sich bis zum <strong>Dear Passengers Release</strong>
-                  ändern; Details stehen im englischen
+                  ändern. Details stehen im deutschen
                   <Link href="/de/dear-passengers-systemanforderungen/"> PC-Anforderungscheck</Link>.
                 </p>
               </section>
@@ -383,8 +363,8 @@ export default function GermanReleasePage() {
                 <h2>Was vor dem Dear Passengers Release noch fehlt</h2>
                 <p>
                   Vor dem <strong>Dear Passengers Release</strong> müssen vor allem praktische Informationen folgen:
-                  exakter Termin, Preis, Lobbygröße, Umfang der Demo, empfohlene Hardware, Eingabegeräte und mögliche
-                  weitere Plattformen. Auch Fortschritt, Missionsstruktur, Speichersystem, Barrierefreiheit und die
+                  exakter Termin, Preis, Umfang der Demo, empfohlene Hardware, Eingabegeräte und mögliche
+                  weitere Plattformen. Auch Details zur Missionsstruktur, Speichersystem, Barrierefreiheit und die
                   genaue Solo-Umsetzung sind öffentlich noch nicht ausreichend erklärt.
                 </p>
                 <p>
@@ -449,11 +429,11 @@ export default function GermanReleasePage() {
                 <span className="kicker">QUELLEN UND TRANSPARENZ</span>
                 <h2>So wurde dieser Release-Guide geprüft</h2>
                 <p>
-                  Die <a href={STEAM_URL} target="_blank" rel="noopener noreferrer">deutsche Steam-Seite ↗</a> ist die
-                  Primärquelle für Jahr, Plattform, Spielmodi, Sprachen und Mindestanforderungen. Das
-                  <a href={DOU_RELEASE_INTERVIEW} target="_blank" rel="noopener noreferrer"> spätere DOU-Interview ↗</a>
+                  Die <a href={STEAM_URL} target="_blank" rel="noopener noreferrer">deutsche Steam-Seite</a> ist die
+                  Primärquelle für das geplante Quartal, Plattform, Spielmodi, Sprachen und Mindestanforderungen. Das
+                  <a href={DOU_RELEASE_INTERVIEW} target="_blank" rel="noopener noreferrer"> spätere DOU-Interview</a>
                   liefert die direkte Aussage, dass noch kein genaues Datum feststeht. Das
-                  <a href={DOU_STUDIO_INTERVIEW} target="_blank" rel="noopener noreferrer"> frühere Studio-Interview ↗</a>
+                  <a href={DOU_STUDIO_INTERVIEW} target="_blank" rel="noopener noreferrer"> frühere Studio-Interview</a>
                   dokumentiert Herbst und Gamescom als Ziele im damaligen Entwicklungsstand.
                 </p>
                 <p>
@@ -469,7 +449,7 @@ export default function GermanReleasePage() {
                 <h2>Mehr verifizierte Dear Passengers Informationen</h2>
                 <p>
                   Dieser deutsche Guide konzentriert sich auf den <strong>Dear Passengers Release</strong>. Die
-                  englischen Fachseiten vertiefen aktuelle Meldungen, Demo-Zugang, Koop-Spielerzahl und Hardware. Jede
+                  weiterführenden Seiten vertiefen aktuelle Meldungen, Demo-Zugang, Koop-Spielerzahl und Hardware. Jede
                   davon verweist auf die maßgeblichen Quellen und trennt bestätigte Angaben von offenen Fragen.
                 </p>
                 <div className="related-actions">
