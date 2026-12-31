@@ -9,10 +9,10 @@ const sets = [
   ['/dear-passengers-confirmed-features/', '/de/dear-passengers-bestaetigte-features/', '/ar/dear-passengers-confirmed-features/', '/tr/dear-passengers-ozellikleri/', '/pt-br/dear-passengers-recursos-confirmados/', '/es/dear-passengers-caracteristicas-confirmadas/', '/my/dear-passengers-confirmed-features/'],
   ['/dear-passengers-roles/', '/de/dear-passengers-rollen/', '/ar/dear-passengers-roles/', '/tr/dear-passengers-rolleri/', '/pt-br/dear-passengers-funcoes/', '/es/dear-passengers-roles/', '/my/dear-passengers-roles/'],
   ['/dear-passengers-player-count/', '/de/dear-passengers-spielerzahl/', '/zh-cn/dear-passengers-player-count/', '/ar/dear-passengers-player-count/', '/tr/dear-passengers-kac-kisilik/', '/pt-br/dear-passengers-quantos-jogadores/', '/es/dear-passengers-cuantos-jugadores/', '/my/dear-passengers-player-count/', '/ru/dear-passengers-skolko-igrokov/', '/cs/dear-passengers-pocet-hracu/'],
-  ['/dear-passengers-release-date/', '/de/dear-passengers-release/', '/zh-cn/dear-passengers-release-date/', '/ar/dear-passengers-release/', '/tr/dear-passengers-cikis-tarihi/', '/pt-br/dear-passengers-data-de-lancamento/', '/es/dear-passengers-fecha-de-lanzamiento/', '/my/dear-passengers-release-date/', '/ru/dear-passengers-data-vyhoda/', '/cs/dear-passengers-datum-vydani/', '/it/dear-passengers-data-di-uscita/'],
+  ['/dear-passengers-release-date/', '/de/dear-passengers-release/', '/zh-cn/dear-passengers-release-date/', '/ar/dear-passengers-release/', '/tr/dear-passengers-cikis-tarihi/', '/pt-br/dear-passengers-data-de-lancamento/', '/es/dear-passengers-fecha-de-lanzamiento/', '/my/dear-passengers-release-date/', '/ru/dear-passengers-data-vyhoda/', '/cs/dear-passengers-datum-vydani/', '/it/dear-passengers-data-di-uscita/', '/fr/dear-passengers-date-de-sortie/', '/ja/dear-passengers-release-date/', '/ko/dear-passengers-release-date/'],
   ['/dear-passengers-demo/', '/de/dear-passengers-demo/', '/ar/dear-passengers-demo/', '/tr/dear-passengers-demo/', '/pt-br/dear-passengers-demo/', '/es/dear-passengers-demo/', '/my/dear-passengers-demo/', '/ru/dear-passengers-demo/', '/cs/dear-passengers-demo/'],
   ['/dear-passengers-download/', '/de/dear-passengers-download/', '/zh-cn/dear-passengers-download/', '/ar/dear-passengers-download/', '/tr/dear-passengers-indir/', '/pt-br/dear-passengers-baixar/', '/es/dear-passengers-descargar/', '/my/dear-passengers-download/', '/ru/dear-passengers-skachat/', '/cs/dear-passengers-stahnout/'],
-  ['/dear-passengers-ps5/', '/de/dear-passengers-ps5/', '/tr/dear-passengers-ps5/'],
+  ['/dear-passengers-ps5/', '/de/dear-passengers-ps5/', '/tr/dear-passengers-ps5/', '/it/dear-passengers-ps5/', '/es/dear-passengers-ps5/', '/pt-br/dear-passengers-ps5/', '/fr/dear-passengers-ps5/'],
   ['/dear-passengers-news/', '/de/dear-passengers-news/', '/ar/dear-passengers-news/', '/tr/dear-passengers-haberleri/', '/pt-br/dear-passengers-noticias/', '/es/dear-passengers-noticias/', '/my/dear-passengers-news/'],
   ['/dear-passengers-developer-flexus/', '/de/dear-passengers-entwickler-flexus/', '/ar/dear-passengers-developer/', '/tr/dear-passengers-gelistiricisi/', '/pt-br/dear-passengers-desenvolvedora-flexus/', '/es/dear-passengers-desarrollador-flexus/', '/my/dear-passengers-developer-flexus/'],
   ['/dear-passengers-system-requirements/', '/de/dear-passengers-systemanforderungen/', '/zh-cn/dear-passengers-system-requirements/', '/ar/dear-passengers-system-requirements/', '/tr/dear-passengers-sistem-gereksinimleri/', '/pt-br/dear-passengers-requisitos/', '/es/dear-passengers-requisitos/', '/my/dear-passengers-system-requirements/', '/ru/dear-passengers-sistemnye-trebovaniya/', '/cs/dear-passengers-systemove-pozadavky/'],
@@ -24,6 +24,11 @@ const sets = [
 ];
 
 const base = 'https://dearpassengers.net';
+const languages = new Map([
+  ['zh-cn', 'zh-CN'], ['pt-br', 'pt-BR'], ['my', 'my-MM'],
+  ...['de', 'ar', 'tr', 'es', 'ru', 'cs', 'it', 'fr', 'ja', 'ko'].map(code => [code, code]),
+]);
+const languageOf = path => languages.get(path.split('/')[1]) ?? 'en';
 let failures = 0;
 
 for (const set of sets) {
@@ -39,30 +44,12 @@ for (const set of sets) {
     const setOk = expected.size === languageUrls.size && [...expected].every((url) => languageUrls.has(url));
     const defaultOk = xDefault === `${base}${set[0]}`;
     const lang = html.match(/<html lang="([^"]+)"/i)?.[1];
-    const expectedLang = path.startsWith('/de/') || path === '/de/'
-      ? 'de'
-      : path.startsWith('/zh-cn/') || path === '/zh-cn/'
-        ? 'zh-CN'
-        : path.startsWith('/ar/') || path === '/ar/'
-          ? 'ar'
-          : path.startsWith('/tr/') || path === '/tr/'
-            ? 'tr'
-            : path.startsWith('/pt-br/') || path === '/pt-br/'
-              ? 'pt-BR'
-              : path.startsWith('/es/') || path === '/es/'
-                ? 'es'
-                : path.startsWith('/my/') || path === '/my/'
-                  ? 'my-MM'
-                  : path.startsWith('/ru/') || path === '/ru/'
-                    ? 'ru'
-                    : path.startsWith('/cs/') || path === '/cs/'
-                    ? 'cs'
-                    : path.startsWith('/it/') || path === '/it/'
-                      ? 'it'
-          : 'en';
-    if (!selfOk || !setOk || !defaultOk || lang !== expectedLang) {
+    const expectedLang = languageOf(path);
+    const langOk = alternates.length === set.length + 1 &&
+      set.every(route => alternates.some(([, code, url]) => code === languageOf(route) && url === base + route));
+    if (!selfOk || !setOk || !defaultOk || !langOk || lang !== expectedLang) {
       failures += 1;
-      console.error(`FAIL ${path} canonical=${canonical} self=${selfOk} set=${setOk} default=${defaultOk} lang=${lang}`);
+      console.error(`FAIL ${path} canonical=${canonical} self=${selfOk} set=${setOk} default=${defaultOk} languageTargets=${langOk} lang=${lang}`);
     }
   }
 }

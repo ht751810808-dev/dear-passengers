@@ -31,6 +31,8 @@ export const metadata: Metadata = {
       cs: '/cs/dear-passengers-datum-vydani/',
       it: '/it/dear-passengers-data-di-uscita/',
       fr: '/fr/dear-passengers-date-de-sortie/',
+      ja: '/ja/dear-passengers-release-date/',
+      ko: '/ko/dear-passengers-release-date/',
       'zh-CN': '/zh-cn/dear-passengers-release-date/',
       'x-default': '/dear-passengers-release-date/',
     },

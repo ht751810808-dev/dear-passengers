@@ -4,9 +4,11 @@ import { usePathname } from 'next/navigation';
 import { useEffect, useId, useRef, useState } from 'react';
 
 type CopyState = 'idle' | 'copied' | 'failed';
-type Locale = 'en' | 'zh' | 'de' | 'ar' | 'tr' | 'it' | 'fr' | 'pt' | 'es';
+type Locale = 'en' | 'zh' | 'de' | 'ar' | 'tr' | 'it' | 'fr' | 'pt' | 'es' | 'ja' | 'ko';
 
 const labels = {
+  ja: { share: '共有', title: 'ガイドを共有', copy: 'リンクをコピー', copied: 'コピーしました', failed: 'コピーできませんでした', close: '共有メニューを閉じる' },
+  ko: { share: '공유', title: '가이드 공유하기', copy: '링크 복사', copied: '복사했습니다', failed: '복사하지 못했습니다', close: '공유 메뉴 닫기' },
   en: { share: 'Share', title: 'Share this guide', copy: 'Copy link', copied: 'Link copied', failed: 'Could not copy', close: 'Close share menu' },
   zh: { share: '分享', title: '分享这篇指南', copy: '复制链接', copied: '链接已复制', failed: '复制失败', close: '关闭分享菜单' },
   de: { share: 'Teilen', title: 'Diesen Guide teilen', copy: 'Link kopieren', copied: 'Link kopiert', failed: 'Kopieren fehlgeschlagen', close: 'Teilen-Menü schließen' },
@@ -24,6 +26,8 @@ function localeFromPath(pathname: string): Locale {
   if (isLocalePath('/de')) return 'de';
   if (isLocalePath('/ar')) return 'ar';
   if (isLocalePath('/tr')) return 'tr';
+  if (isLocalePath('/ja')) return 'ja';
+  if (isLocalePath('/ko')) return 'ko';
   if (isLocalePath('/fr')) return 'fr';
   if (isLocalePath('/pt-br')) return 'pt';
   if (isLocalePath('/es')) return 'es';
@@ -36,6 +40,8 @@ function defaultShareTitle(locale: Locale) {
   if (locale === 'de') return 'Dear Passengers Spiele-Guide';
   if (locale === 'ar') return 'دليل لعبة Dear Passengers';
   if (locale === 'tr') return 'Dear Passengers oyun rehberi';
+  if (locale === 'ja') return 'Dear Passengers 発売日ガイド';
+  if (locale === 'ko') return 'Dear Passengers 출시일 가이드';
   if (locale === 'fr') return 'Guide de Dear Passengers';
   if (locale === 'pt') return 'Guia de Dear Passengers';
   if (locale === 'es') return 'Guía de Dear Passengers';

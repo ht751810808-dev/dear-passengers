@@ -97,7 +97,7 @@ const articleSchema = {
     'A source-led guide to confirmed and unannounced Dear Passengers platforms, storefronts, input support, and crossplay.',
   mainEntityOfPage: PAGE_URL,
   datePublished: '2026-07-29',
-  dateModified: '2026-12-27',
+  dateModified: '2026-12-31',
   author: { '@type': 'Organization', name: 'DearPassengers.net Editorial Team', url: 'https://dearpassengers.net/about/' },
   publisher: {
     '@type': 'Organization',
@@ -238,7 +238,7 @@ export default function PlatformsPage() {
                   or equivalent processor, 8 GB RAM, an NVIDIA GTX 1060 or AMD RX 6600 XT, DirectX 12, and 4 GB of
                   storage. These fields confirm a Windows build; they do not confirm performance, recommended hardware,
                   cloud gaming, Mac compatibility, Linux compatibility, or a Steam Deck rating. The
-                  <Link href="/dear-passengers-system-requirements"> Dear Passengers system requirements guide</Link>
+                  <Link href="/dear-passengers-system-requirements"> Dear Passengers system requirements guide</Link>{' '}
                   explains those limits in detail.
                 </p>
                 <h3>Is Dear Passengers on Mac or Linux?</h3>
@@ -311,7 +311,7 @@ export default function PlatformsPage() {
                 <p>
                   Google Play and App Store results now place several developer identities behind closely matching
                   names, while direct search questions ask whether the FLEXUS game runs on Android or iPhone. The{' '}
-                  <Link href="/dear-passengers-mobile/">Dear Passengers mobile status and app identity guide</Link>
+                  <Link href="/dear-passengers-mobile/">Dear Passengers mobile status and app identity guide</Link>{' '}
                   compares those store IDs with the FLEXUS listing.
                 </p>
                 <p>
@@ -330,7 +330,7 @@ export default function PlatformsPage() {
                 <span className="kicker">INPUT & HARDWARE</span>
                 <h2>Dear Passengers Controller and Steam Deck Support</h2>
                 <p>
-                  In its <a href="https://store.steampowered.com/news/app/4534960/">October 2 Q&amp;A</a>,
+                  In its <a href="https://store.steampowered.com/news/app/4534960/view/675133527946167235">October 2 Q&amp;A</a>,
                   FLEXUS said it plans controller support and key remapping. Full HOTAS support is outside
                   the current plan. The studio has yet to show how to navigate menus with a controller
                   or map the cockpit controls to a gamepad.
@@ -345,7 +345,7 @@ export default function PlatformsPage() {
                   Input questions belong on this platform board because they determine where and how players can use
                   the game. Multiplayer room size and voice chat are tracked in the{' '}
                   <Link href="/dear-passengers-player-count">Dear Passengers player-count guide</Link>, while the{' '}
-                  <Link href="/dear-passengers-confirmed-features">Dear Passengers confirmed-features board</Link>
+                  <Link href="/dear-passengers-confirmed-features">Dear Passengers confirmed-features board</Link>{' '}
                   preserves the broader fact, observation, plan, and unknown categories.
                 </p>
               </section>
@@ -401,7 +401,7 @@ export default function PlatformsPage() {
                   minimum PC requirements. The <a href={FLEXUS_URL} target="_blank" rel="noopener noreferrer">official
                   FLEXUS website</a> identifies Dear Passengers as a studio project and links back to Steam. Neither
                   source currently announces the other platforms covered above. The separate{' '}
-                  <a href={QUEST_STORE_DB_URL} target="_blank" rel="noopener noreferrer">Dear Passengers VR archive</a>
+                  <a href={QUEST_STORE_DB_URL} target="_blank" rel="noopener noreferrer">Dear Passengers VR archive</a>{' '}
                   names Fun Land Games and records a delisting, while its{' '}
                   <a href={META_QUEST_URL} target="_blank" rel="noopener noreferrer">Meta app URL</a> is currently
                   unavailable. This status was rechecked on August 21, including the Steam operating-system, category,

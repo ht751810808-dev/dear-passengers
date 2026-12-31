@@ -23,6 +23,7 @@ export const metadata: Metadata = {
       en: '/dear-passengers-ps5/',
       de: '/de/dear-passengers-ps5/',
       tr: '/tr/dear-passengers-ps5/', it: '/it/dear-passengers-ps5/', es: '/es/dear-passengers-ps5/', 'pt-BR': '/pt-br/dear-passengers-ps5/',
+      fr: '/fr/dear-passengers-ps5/',
       'x-default': '/dear-passengers-ps5/',
     },
   },
@@ -44,7 +45,7 @@ export const metadata: Metadata = {
 const faqs: FaqItem[] = [
   {
     question: 'Is Dear Passengers on PS5?',
-    answer: 'No Dear Passengers PS5 edition is announced. The official product record identifies Windows PC through Steam, FLEXUS and a Q1 2027 window, while no matching PlayStation 5 product page is available.',
+    answer: 'No. FLEXUS has yet to announce a Dear Passengers PS5 edition. Steam lists Q1 2027 for Windows PC only. A plan to support controllers on PC does not confirm a console release.',
   },
   {
     question: 'Will Dear Passengers come to PS5?',
@@ -83,7 +84,7 @@ const articleSchema = {
   description: 'A PS5-specific source check covering the PlayStation Store, release, price, controls and online features.',
   mainEntityOfPage: PAGE_URL,
   datePublished: '2026-08-26',
-  dateModified: '2026-12-27',
+  dateModified: '2026-12-31',
   author: { '@type': 'Organization', name: 'DearPassengers.net Editorial Team', url: 'https://dearpassengers.net/about/' },
   publisher: { '@type': 'Organization', name: 'DearPassengers.net', url: 'https://dearpassengers.net/', logo: { '@type': 'ImageObject', url: 'https://dearpassengers.net/images/logo.png' } },
   image: 'https://dearpassengers.net/images/og-image.png',
@@ -137,7 +138,7 @@ export default function DearPassengersPS5Page() {
               </p>
               <div className="hero-actions">
                 <a className="button" href={PLAYSTATION_SEARCH_URL} target="_blank" rel="noopener noreferrer">Check PlayStation Store</a>
-                <Link className="button button-ghost" href="/dear-passengers-playstation/">PlayStation parent →</Link>
+                <Link className="button button-ghost" href="/dear-passengers-playstation/">Compare PS4 and PS5 →</Link>
               </div>
               <div className="article-meta"><span>Published August 26, 2026</span><span>PC: confirmed</span><span>PS5: not announced</span></div>
             </div>
@@ -153,7 +154,7 @@ export default function DearPassengersPS5Page() {
             </aside>
 
             <div className="article-prose prose">
-              <EditorialNote checked="December 27, 2026" note="Confirmed means a matching FLEXUS or platform-holder record. Not announced means neither cancelled nor secretly scheduled." />
+              <EditorialNote checked="December 31, 2026" note="Confirmed means a matching FLEXUS or platform-holder record. Not announced means neither cancelled nor secretly scheduled." />
 
               <section id="answer">
                 <span className="kicker">DIRECT ANSWER</span>
@@ -170,9 +171,9 @@ export default function DearPassengersPS5Page() {
                   Dear Passengers PS5 remains a player request rather than a product commitment.
                 </p>
                 <p>
-                  This guide owns a narrower task than the <Link href="/dear-passengers-playstation/">PlayStation status page</Link>.
-                  That parent compares PS5 and PS4, while Dear Passengers PS5 answers current-generation questions:
-                  store identity, launch timing, pricing, subscription access, DualSense, trophies, performance and
+                  Choosing between consoles? The <Link href="/dear-passengers-playstation/">PlayStation status page</Link>{' '}
+                  compares PS5 and PS4. Check the Dear Passengers PS5 details below before relying on a store link,
+                  release date, price, subscription offer or claims about DualSense support, trophies, performance and
                   network features. The <Link href="/dear-passengers-console/">console guide</Link> compares Sony,
                   Xbox and Nintendo without treating any requested port as confirmed.
                 </p>
@@ -186,7 +187,7 @@ export default function DearPassengersPS5Page() {
                   current Windows scope, Q1 2027 window, single-player and online co-op. Those facts identify the PC edition;
                   they do not establish console code, certification, store approval or a Dear Passengers PS5 release.
                 </p>
-                <div className="platform-table" role="table" aria-label="Dear Passengers PS5 status on December 27, 2026">
+                <div className="platform-table" role="table" aria-label="Dear Passengers PS5 status on December 31, 2026">
                   <div className="platform-head" role="row"><span role="columnheader">Product field</span><span role="columnheader">Status</span><span role="columnheader">Evidence</span></div>
                   <div role="row"><strong role="cell">Windows PC / Steam</strong><span className="status-confirmed" role="cell">Q1 2027 planned</span><span role="cell">Official app 4534960</span></div>
                   <div role="row"><strong role="cell">PlayStation 5 edition</strong><span className="status-open" role="cell">Not announced</span><span role="cell">No Dear Passengers PS5 product</span></div>
@@ -333,10 +334,10 @@ export default function DearPassengersPS5Page() {
               <section className="related-guide related-links-panel">
                 <span className="kicker">PRIMARY SOURCES</span><h2>Verify Dear Passengers PS5 at the Source</h2>
                 <p>
-                  The <a href={STEAM_URL} target="_blank" rel="noopener noreferrer">official Steam listing</a>
-                  identifies the current Windows product. The <a href={OFFICIAL_SITE_URL} target="_blank" rel="noopener noreferrer">official game site</a>
+                  The <a href={STEAM_URL} target="_blank" rel="noopener noreferrer">official Steam listing</a>{' '}
+                  identifies the current Windows product. The <a href={OFFICIAL_SITE_URL} target="_blank" rel="noopener noreferrer">official game site</a>{' '}
                   and <a href={FLEXUS_URL} target="_blank" rel="noopener noreferrer">FLEXUS site</a> route players to Steam.
-                  The <a href={PLAYSTATION_SEARCH_URL} target="_blank" rel="noopener noreferrer">PlayStation Store search</a>
+                  The <a href={PLAYSTATION_SEARCH_URL} target="_blank" rel="noopener noreferrer">PlayStation Store search</a>{' '}
                   is the platform-holder check; no Dear Passengers PS5 product is verified there.
                 </p>
                 <p>
@@ -348,8 +349,9 @@ export default function DearPassengersPS5Page() {
                 <p>
                   For regional PlayStation Store checks, see our guides for{' '}
                   <Link href="/es/dear-passengers-ps5/" hrefLang="es" lang="es">España</Link>,{' '}
-                  <Link href="/it/dear-passengers-ps5/" hrefLang="it" lang="it">Italia</Link> and{' '}
-                  <Link href="/pt-br/dear-passengers-ps5/" hrefLang="pt-BR" lang="pt-BR">Brasil</Link>.
+                  <Link href="/it/dear-passengers-ps5/" hrefLang="it" lang="it">Italia</Link>,{' '}
+                  <Link href="/pt-br/dear-passengers-ps5/" hrefLang="pt-BR" lang="pt-BR">Brasil</Link> and{' '}
+                  <a href="/fr/dear-passengers-ps5/" hrefLang="fr" lang="fr">France</a>.
                 </p>
               </section>
             </div>

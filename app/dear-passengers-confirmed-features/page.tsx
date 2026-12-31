@@ -85,7 +85,7 @@ const articleSchema = {
     'A comprehensive status board for official Dear Passengers features, announced plans, trailer observations, and unconfirmed claims.',
   mainEntityOfPage: PAGE_URL,
   datePublished: '2026-07-18',
-  dateModified: '2026-12-27',
+  dateModified: '2026-12-31',
   author: {
     '@type': 'Organization',
     name: 'DearPassengers.net Editorial Team',
@@ -179,7 +179,7 @@ export default function DearPassengersConfirmedFeaturesPage() {
 
             <div className="article-prose prose">
               <EditorialNote
-                checked="December 27, 2026"
+                checked="December 31, 2026"
                 note="Confirmed means a current first-party store field or direct FLEXUS statement. Planned means a named developer intention without public access. Observed means visible in official footage but not fully specified. Unannounced means no reliable first-party answer."
               />
 
@@ -330,11 +330,16 @@ export default function DearPassengersConfirmedFeaturesPage() {
                   Dynamic weather, turbulence, and air pockets are also confirmed. These events connect the cockpit and
                   cabin: an aircraft movement can help the pilot while disrupting service or containment behind them.
                   The official material does not yet specify navigation depth, aircraft systems, repair mechanics,
-                  progression, route variety, mission length, scoring, failure conditions, customization, or a campaign.
+                  route variety, mission length, scoring, failure conditions, customization, or a campaign.
+                </p>
+                <p>
+                  <strong>Does progress carry over?</strong> Yes. In its <a href="https://store.steampowered.com/news/app/4534960/view/675133527946167235">October 2 answers</a>,
+                  FLEXUS confirmed progression between flights. The studio has yet to specify which rewards carry over, how unlocks work
+                  or whether a guest keeps the same progress as the host. See the <Link href="/dear-passengers-gameplay/">gameplay guide</Link> for the flight loop.
                 </p>
                 <p>
                   Compare visible situations in the <Link href="/dear-passengers-trailer">Dear Passengers trailer
-                  breakdown</Link>, then use the <Link href="/dear-passengers-roles">Dear Passengers roles guide</Link>
+                  breakdown</Link>, then use the <Link href="/dear-passengers-roles">Dear Passengers roles guide</Link>{' '}
                   for confirmed duties and provisional team assignments.
                 </p>
               </section>
@@ -345,7 +350,7 @@ export default function DearPassengersConfirmedFeaturesPage() {
                 <p>
                   Steam confirms single-player, multiplayer, co-op, and online co-op. The store description is written
                   around friends operating the airline together. In its{' '}
-                  <a href="https://store.steampowered.com/news/app/4534960/">October 2 Q&amp;A</a>, FLEXUS
+                  <a href="https://store.steampowered.com/news/app/4534960/view/675133527946167235">October 2 Q&amp;A</a>, FLEXUS
                   confirmed a maximum of four players for now. Two players can fly together. Friends can use
                   invites or lobby codes. Public matchmaking is under consideration.
                 </p>
@@ -430,7 +435,7 @@ export default function DearPassengersConfirmedFeaturesPage() {
                   graphics preset, or frame rate to the minimum list.
                 </p>
                 <p>
-                  The <Link href="/dear-passengers-system-requirements">Dear Passengers system requirements guide</Link>
+                  The <Link href="/dear-passengers-system-requirements">Dear Passengers system requirements guide</Link>{' '}
                   explains each published field without inventing recommended hardware or performance targets.
                 </p>
               </section>

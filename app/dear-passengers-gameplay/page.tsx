@@ -9,7 +9,7 @@ import SourceLedger from '@/components/SourceLedger';
 
 const STEAM_URL = 'https://store.steampowered.com/app/4534960/Dear_Passengers/';
 const TRAILER_URL = 'https://www.youtube.com/watch?v=XRvd_HZesys';
-const GAMEPLAY_UPDATE_URL = 'https://steamcommunity.com/app/4534960/allnews/';
+const GAMEPLAY_UPDATE_URL = 'https://steamcommunity.com/ogg/4534960/announcements/detail/692016318956701189';
 const PAGE_URL = 'https://dearpassengers.net/dear-passengers-gameplay/';
 
 export const metadata: Metadata = {
@@ -80,7 +80,7 @@ const articleSchema = {
   description: 'A source-backed explanation of the confirmed Dear Passengers gameplay loop.',
   mainEntityOfPage: PAGE_URL,
   datePublished: '2026-07-20',
-  dateModified: '2026-12-27',
+  dateModified: '2026-12-31',
   author: {
     '@type': 'Organization',
     name: 'DearPassengers.net Editorial Team',
@@ -406,7 +406,7 @@ export default function GameplayPage() {
                   <div role="row"><strong role="cell">Dear Passengers lobby and voice</strong><span className="status-confirmed" role="cell">Up to four</span><span role="cell">Invites and lobby codes. Proximity chat mentioned.</span></div>
                 </div>
                 <p>
-                  The <a href={GAMEPLAY_UPDATE_URL} target="_blank" rel="noopener noreferrer">October 2 FLEXUS Q&amp;A</a>{' '}
+                  The <a href="https://store.steampowered.com/news/app/4534960/view/675133527946167235" target="_blank" rel="noopener noreferrer">October 2 FLEXUS Q&amp;A</a>{' '}
                   updates progression, achievements and mod plans below. Planned features are not shipped features;
                   detailed unlock requirements remain unknown.
                 </p>

@@ -48,7 +48,7 @@ const guide: Guide = {
       paragraphs: [
         'Start with the full title. The word “Chaos” matters here. Next, look for the creator credit, SurvivalMbGames. Finally, compare the number after /games/ in the Roblox address with 123652716967642. Those three details identify the page covered in this guide. Save the link if you plan to find the same experience again.',
         'If a Dear Passengers Roblox search leads to another title, look up the creator before making plans around this guide. A different number can point to a different place. It does not, by itself, tell you who made it. Compare the page description with the particular task or destination your group remembers.',
-        'For the Windows game, look for /app/4534960/ in the Steam address and FLEXUS in both credit fields. Follow that record if you want a PC launch notification.',
+        'For the Windows game, look for /app/4534960/ in the Steam address and FLEXUS in both credit fields. If your friend shared 5734740 or 5604610, the link leads to the demo or full game of ALL PASSENGERS BUCKLE UP by Bonkworks. Use the checker above to identify each link before joining your group.',
       ],
       link: ['Compare lookalike game listings on Steam', '/dear-passengers-steam/#compare-games'],
       caption: 'On the Steam listing, match App ID 4534960 with the two FLEXUS credits. Roblox uses its own place number.',

@@ -59,7 +59,7 @@ const faqs: FaqItem[] = [
   {
     question: 'Is there a Dear Passengers demo or beta?',
     answer:
-      'FLEXUS described a Gamescom build and a later public demo in its July interview. Gamescom ended on August 30; that plan does not confirm a public release. Our December 27 Steam check found no Download Demo button or Playtest request panel. The demo guide tracks access and remaining questions.',
+      'FLEXUS described a Gamescom build and a later public demo in its July interview. Gamescom ended on August 30; that plan does not confirm a public release. Our December 31 Steam check found no Download Demo button or Playtest request panel. The demo guide tracks access and remaining questions.',
   },
   {
     question: 'What are the Dear Passengers system requirements?',
@@ -99,7 +99,7 @@ const articleSchema = {
   description: 'A sourced guide to Dear Passengers gameplay, multiplayer, release timing, requirements, and open questions.',
   mainEntityOfPage: 'https://dearpassengers.net/',
   datePublished: '2026-07-15',
-  dateModified: '2026-12-27',
+  dateModified: '2026-12-31',
   author: { '@type': 'Organization', name: 'DearPassengers.net Editorial Team', url: 'https://dearpassengers.net/about/' },
   publisher: {
     '@type': 'Organization',
@@ -153,22 +153,21 @@ export default function HomePage() {
           />
           <div className="hero-shade" />
           <div className="container hero-content">
-            <div className="eyebrow"><span>●</span> INDEPENDENT PASSENGER BRIEFING · UPDATED DECEMBER 27, 2026</div>
+            <div className="eyebrow"><span>●</span> INDEPENDENT PASSENGER BRIEFING · UPDATED DECEMBER 31, 2026</div>
             <h1>Dear Passengers Game:<br /><em>The Complete Co-op Airline Guide</em></h1>
             <p className="hero-lede">
               The <strong>Dear Passengers game</strong> turns a routine flight into a cooperative comedy of broken
               equipment, demanding travelers, risky cargo, and spectacularly bad decisions. This independent guide
-              gathers every confirmed detail about gameplay, multiplayer, the planned Q1 2027 Steam launch, PC requirements,
-              language support, and the questions FLEXUS has not answered yet.
+              tracks the Windows release planned for January–March 2027. There’s no official public demo or open Playtest yet.
             </p>
             <div className="hero-actions">
-              <Link className="button button-ghost" href="/play/cabin-crisis/">Play the 3D fan game →</Link>
               <a className="button" href={STEAM_URL} target="_blank" rel="noopener noreferrer">
                 Wishlist on Steam <span aria-hidden="true">→</span>
               </a>
               <Link className="button button-ghost" href="/dear-passengers-release-date">
                 Check the release date <span aria-hidden="true">→</span>
               </Link>
+              <Link className="button button-ghost" href="/dear-passengers-demo/">Demo and closed tests</Link>
             </div>
             <p className="storefront-disclosure">
               Direct link to the official Steam store · no affiliate tracking or commission.
@@ -183,7 +182,7 @@ export default function HomePage() {
         </section>
 
         <div className="container home-editorial-note">
-          <EditorialNote checked="December 27, 2026" />
+          <EditorialNote checked="December 31, 2026" />
         </div>
 
         <section className="section intro-section" id="overview">
@@ -308,7 +307,7 @@ export default function HomePage() {
               <p>
                 Steam confirms that the game supports online co-op and single-player.
                 FLEXUS confirmed a current maximum of four players in its{' '}
-                <a href="https://store.steampowered.com/news/app/4534960/" target="_blank" rel="noopener noreferrer">October 2 Q&amp;A</a>.
+                <a href="https://store.steampowered.com/news/app/4534960/view/675133527946167235" target="_blank" rel="noopener noreferrer">October 2 Q&amp;A</a>.
                 You can also fly with just one friend. Send an invitation or share a lobby code.
               </p>
               <p>
@@ -348,7 +347,7 @@ export default function HomePage() {
               <div className="board-row open"><span>Local co-op / split screen</span><b>NOT ANNOUNCED</b></div>
               <div className="board-row open"><span>Crossplay</span><b>NOT ANNOUNCED</b></div>
               <div className="board-row open"><span>Controller support</span><b>PLANNED</b></div>
-              <p>Sources: Steam store and FLEXUS Q&amp;A. Checked December 27, 2026.</p>
+              <p>Sources: Steam store and FLEXUS Q&amp;A. Checked December 31, 2026.</p>
             </div>
           </div>
         </section>
@@ -369,22 +368,25 @@ export default function HomePage() {
                 Adding the game to your Steam wishlist lets you receive a notification when it launches.
               </p>
               <p>
-                Our <Link href="/dear-passengers-release-date">complete release-date guide</Link>
+                Our <Link href="/dear-passengers-release-date">complete release-date guide</Link>{' '}
                 separates official timing from open launch questions. The dedicated{' '}
                 <Link href="/dear-passengers-platforms">platforms guide</Link> tracks PC, PS5, Xbox,
                 Nintendo, VR, mobile, controllers, and Steam Deck. You can also check the release window in{' '}
-                <Link href="/de/dear-passengers-release/" hrefLang="de" lang="de">Deutsch</Link> or{' '}
-                <Link href="/fr/dear-passengers-date-de-sortie/" hrefLang="fr" lang="fr">français</Link>.
+                <a href="/de/dear-passengers-release/" hrefLang="de" lang="de">Deutsch</a>,{' '}
+                <a href="/fr/dear-passengers-date-de-sortie/" hrefLang="fr" lang="fr">français</a>,{' '}
+                <a href="/ja/dear-passengers-release-date/" hrefLang="ja" lang="ja">日本語</a> or{' '}
+                <a href="/ko/dear-passengers-release-date/" hrefLang="ko" lang="ko">한국어</a>.
               </p>
               <p>
                 In its July interview, FLEXUS described a Gamescom build and a later public demo.
                 Gamescom ended on August 30; the event ending does not establish that a demo was released.
-                FLEXUS plans closed tests. As of December 27, Steam has no public demo or Playtest signup. Read the{' '}
+                FLEXUS plans closed tests. As of December 31, Steam has no public demo or Playtest signup. Read the{' '}
                 <Link href="/dear-passengers-demo/">Dear Passengers demo and Playtest status</Link> for sources and access updates.
                 For the official PC route, same-name Android listings, and installer checks, use the{' '}
                 <Link href="/dear-passengers-download">Dear Passengers download safety guide</Link>.
               </p>
               <Link className="text-link" href="/dear-passengers-release-date">Open the full release briefing →</Link>
+              <p>For a separate browser challenge, <Link href="/play/cabin-crisis/">play our unofficial 3D fan game</Link>. It gives no access to FLEXUS tests.</p>
             </div>
           </div>
         </section>

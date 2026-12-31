@@ -29,6 +29,8 @@ export const metadata: Metadata = {
       cs: '/cs/dear-passengers-datum-vydani/',
       it: '/it/dear-passengers-data-di-uscita/',
       fr: '/fr/dear-passengers-date-de-sortie/',
+      ja: '/ja/dear-passengers-release-date/',
+      ko: '/ko/dear-passengers-release-date/',
       'zh-CN': '/zh-cn/dear-passengers-release-date/',
       'x-default': '/dear-passengers-release-date/',
     },
@@ -104,7 +106,7 @@ const articleSchema = {
   description: 'Deutschsprachiger Faktencheck zum Dear Passengers Release im ersten Quartal 2027, zur Demo und zu den Plattformen.',
   mainEntityOfPage: PAGE_URL,
   datePublished: '2026-07-24',
-  dateModified: '2026-12-27',
+  dateModified: '2026-12-31',
   inLanguage: 'de',
   author: {
     '@type': 'Organization',
@@ -304,7 +306,7 @@ export default function GermanReleasePage() {
                   Derzeit zeigt Steam weder einen Demo-Button noch „Zugriff anfragen“ für einen Playtest. Es gibt keine
                   öffentliche Anmeldung, keine Startzeit, keine Laufzeit und keine bestätigte Plattform für die spätere
                   Testversion. Der <strong>Dear Passengers Release</strong> der Vollversion und die Demo sind daher zwei
-                  getrennte Termine. Unser <Link href="/de/dear-passengers-demo/">ausführlicher Demo-Status</Link>
+                  getrennte Termine. Unser <Link href="/de/dear-passengers-demo/">ausführlicher Demo-Status</Link>{' '}
                   erklärt, welche Hinweise einen echten FLEXUS-Download von inoffiziellen Angeboten unterscheiden.
                 </p>
                 <p>
@@ -325,7 +327,7 @@ export default function GermanReleasePage() {
                   die offiziell beschriebene Grundidee hinter dem <strong>Dear Passengers Release</strong>.
                 </p>
                 <p>
-                  In der <a href="https://store.steampowered.com/news/app/4534960/">Fragerunde vom 2. Oktober</a> nannte FLEXUS eine aktuelle Obergrenze von vier Personen. Auch zwei Personen können gemeinsam spielen. Der Beitritt erfolgt per Einladung oder Raumcode. Das Studio erwähnte zudem einen entfernungsabhängigen Sprachchat.
+                  In der <a href="https://store.steampowered.com/news/app/4534960/view/675133527946167235">Fragerunde vom 2. Oktober</a> nannte FLEXUS eine aktuelle Obergrenze von vier Personen. Auch zwei Personen können gemeinsam spielen. Der Beitritt erfolgt per Einladung oder Raumcode. Das Studio erwähnte zudem einen entfernungsabhängigen Sprachchat.
                 </p>
                 <p>
                   Der deutsche Guide zur <Link href="/de/dear-passengers-spielerzahl/">Dear Passengers Spielerzahl</Link> erklärt die Gruppenbildung. Lokaler Koop, Splitscreen, Crossplay und ein öffentlicher Serverbrowser sind bisher nicht bestätigt.
@@ -342,7 +344,7 @@ export default function GermanReleasePage() {
                   gelisteten Sprachen ebenfalls nicht markiert.
                 </p>
                 <p>
-                  Dieser deutschsprachige Guide ist also keine Aussage darüber, dass der <strong>Dear Passengers Release</strong>
+                  Dieser deutschsprachige Guide ist also keine Aussage darüber, dass der <strong>Dear Passengers Release</strong>{' '}
                   eine deutsche Lokalisierung enthält. Er beantwortet deutsche Suchfragen mit überprüften Quellen. Wer
                   für Menüs oder Aufgaben zwingend Deutsch benötigt, sollte vor dem Kauf erneut die offizielle
                   Sprachentabelle prüfen. Eine spätere Ergänzung ist möglich, aber nicht angekündigt.
@@ -353,7 +355,7 @@ export default function GermanReleasePage() {
                   Die Mindestanforderungen nennen Windows 10 in 64 Bit, einen Intel Core i5 mit 2,5 GHz oder ein
                   vergleichbares Modell, 8 GB Arbeitsspeicher, eine NVIDIA GeForce GTX 1060 oder AMD Radeon RX 6600 XT,
                   DirectX 12 und 4 GB freien Speicher. Empfohlene Anforderungen, Steam-Deck-Einstufung und konkrete
-                  Leistungsziele fehlen noch. Die Werte können sich bis zum <strong>Dear Passengers Release</strong>
+                  Leistungsziele fehlen noch. Die Werte können sich bis zum <strong>Dear Passengers Release</strong>{' '}
                   ändern. Details stehen im deutschen
                   <Link href="/de/dear-passengers-systemanforderungen/"> PC-Anforderungscheck</Link>.
                 </p>
@@ -432,9 +434,9 @@ export default function GermanReleasePage() {
                 <p>
                   Die <a href={STEAM_URL} target="_blank" rel="noopener noreferrer">deutsche Steam-Seite</a> ist die
                   Primärquelle für das geplante Quartal, Plattform, Spielmodi, Sprachen und Mindestanforderungen. Das
-                  <a href={DOU_RELEASE_INTERVIEW} target="_blank" rel="noopener noreferrer"> spätere DOU-Interview</a>
+                  <a href={DOU_RELEASE_INTERVIEW} target="_blank" rel="noopener noreferrer"> spätere DOU-Interview</a>{' '}
                   liefert die direkte Aussage, dass noch kein genaues Datum feststeht. Das
-                  <a href={DOU_STUDIO_INTERVIEW} target="_blank" rel="noopener noreferrer"> frühere Studio-Interview</a>
+                  <a href={DOU_STUDIO_INTERVIEW} target="_blank" rel="noopener noreferrer"> frühere Studio-Interview</a>{' '}
                   dokumentiert Herbst und Gamescom als Ziele im damaligen Entwicklungsstand.
                 </p>
                 <p>

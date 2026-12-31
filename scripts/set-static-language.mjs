@@ -26,6 +26,8 @@ async function updateHtmlLanguage(directory, language, direction) {
 }
 
 const localizedOutputs = [
+  { directory: join(process.cwd(), 'out', 'ja'), language: 'ja' },
+  { directory: join(process.cwd(), 'out', 'ko'), language: 'ko' },
   { directory: join(process.cwd(), 'out', 'fr'), language: 'fr' },
   { directory: join(process.cwd(), 'out', 'zh-cn'), language: 'zh-CN' },
   { directory: join(process.cwd(), 'out', 'de'), language: 'de' },

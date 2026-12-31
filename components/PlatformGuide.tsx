@@ -9,7 +9,7 @@ import GuideFigures from './GuideFigures';
 type GuideLink = [label: string, href: string];
 type Row = [string, string, string];
 export type Guide = {
-  lang: 'en' | 'fr' | 'pt-BR' | 'es' | 'it';
+  lang: 'en' | 'fr' | 'pt-BR' | 'es' | 'it' | 'ja' | 'ko';
   kind: 'ps5' | 'release' | 'price' | 'roblox';
   path: string;
   title: string;
@@ -29,10 +29,11 @@ export type Guide = {
 };
 
 const origin = 'https://dearpassengers.net';
-const review = '2026-12-27';
+const review = '2026-12-31';
 const families = {
   'ps5': {
     'en': '/dear-passengers-ps5/',
+    'fr': '/fr/dear-passengers-ps5/',
     'de': '/de/dear-passengers-ps5/',
     'tr': '/tr/dear-passengers-ps5/',
     'it': '/it/dear-passengers-ps5/',
@@ -59,20 +60,30 @@ const families = {
     'cs': '/cs/dear-passengers-datum-vydani/',
     'it': '/it/dear-passengers-data-di-uscita/',
     'zh-CN': '/zh-cn/dear-passengers-release-date/',
-    'fr': '/fr/dear-passengers-date-de-sortie/'
+    'fr': '/fr/dear-passengers-date-de-sortie/',
+    'ja': '/ja/dear-passengers-release-date/',
+    'ko': '/ko/dear-passengers-release-date/'
   },
   'roblox': {
     'en': '/dear-passengers-roblox/'
   }
 };
+const publicationDates: Record<string, string> = {
+  [families.ps5.fr]: '2026-12-31',
+  [families.release.ja]: '2026-12-31',
+  [families.release.ko]: '2026-12-31',
+};
+const published = (g: Guide) => publicationDates[g.path] ?? '2026-12-27';
 const copy = {
+  ja: ['目次', '発表内容の比較', 'Steam・Robloxのリンクを確認', 'よくある質問', '出典', '関連ガイド', '確認日', 'ホーム（英語）', ''],
+  ko: ['목차', '발표 내용 비교', 'Steam 및 Roblox 링크 확인', '자주 묻는 질문', '출처', '관련 가이드', '확인일', '홈(영어)', ''],
   en: ['On this page', 'Compare games', 'Check a listing', 'Questions', 'Sources', 'Related guides', 'Checked', 'Home', 'Platforms'],
   it: ['In questa guida', 'Confronto', 'Verifica link Steam e Roblox', 'Domande frequenti', 'Fonti', 'Altre guide', 'Verificato il', 'Home (EN)', 'Data di uscita'],
   es: ['En esta guía', 'Comparativa', 'Verifica enlaces de Steam y Roblox', 'Preguntas frecuentes', 'Fuentes', 'Guías relacionadas', 'Revisado el', 'Inicio', 'Fecha de lanzamiento'],
   'pt-BR': ['Neste guia', 'Comparação', 'Confira links da Steam e do Roblox', 'Perguntas frequentes', 'Fontes', 'Guias relacionados', 'Verificado em', 'Início', 'Data de lançamento'],
-  fr: ['Dans ce guide', 'Repères', 'Vérifier un lien Steam ou Roblox', 'Questions fréquentes', 'Sources', 'Guides associés', 'Vérifié le', 'Accueil (EN)', ''],
+  fr: ['Dans ce guide', 'Repères', 'Vérifier un lien Steam ou Roblox', 'Questions fréquentes', 'Sources', 'Guides associés', 'Vérifié le', 'Accueil (EN)', 'Date de sortie sur PC'],
 };
-const locale = { en: 'en_US', it: 'it_IT', es: 'es_ES', 'pt-BR': 'pt_BR', fr: 'fr_FR' };
+const locale = { en: 'en_US', it: 'it_IT', es: 'es_ES', 'pt-BR': 'pt_BR', fr: 'fr_FR', ja: 'ja_JP', ko: 'ko_KR' };
 const hero = '/images/hero-bg.webp';
 
 export function guideMetadata(g: Guide): Metadata {
@@ -83,7 +94,7 @@ export function guideMetadata(g: Guide): Metadata {
     alternates: { canonical: g.path, languages: { ...family, 'x-default': family.en } },
     openGraph: {
       url: origin + g.path, siteName: 'DearPassengers.net', locale: locale[g.lang], type: 'article',
-      title: g.title, description: g.description, images: [image], publishedTime: review, modifiedTime: review,
+      title: g.title, description: g.description, images: [image], publishedTime: published(g), modifiedTime: review,
     },
     twitter: { card: 'summary_large_image', title: g.title, description: g.description, images: [image] },
   };
@@ -91,7 +102,7 @@ export function guideMetadata(g: Guide): Metadata {
 
 function Reference({ item: [label, href], className }: { item: GuideLink; className?: string }) {
   const prefix = href.split('/')[1];
-  const hrefLang = href.startsWith('/') ? ({ 'pt-br': 'pt-BR', es: 'es', it: 'it', fr: 'fr' }[prefix] ?? 'en') : undefined;
+  const hrefLang = href.startsWith('/') ? ({ 'pt-br': 'pt-BR', es: 'es', it: 'it', fr: 'fr', ja: 'ja', ko: 'ko' }[prefix] ?? 'en') : undefined;
   return <a href={href} hrefLang={hrefLang} className={className}>{label}</a>;
 }
 
@@ -104,13 +115,13 @@ export default function PlatformGuide({ guide: g }: { guide: Guide }) {
   const [contents, compare, check, questions, sources, related, checked, home, parent] = copy[g.lang];
   const base = g.lang === 'pt-BR' ? '/pt-br/' : g.lang === 'es' ? '/es/' : '/';
   const crumbs: GuideLink[] = [[home, base]];
-  if (parent) crumbs.push([parent, g.lang === 'en' ? '/dear-passengers-platforms/' : families.release[g.lang]]);
+  if (parent && g.kind !== 'release') crumbs.push([parent, g.lang === 'en' ? '/dear-passengers-platforms/' : families.release[g.lang]]);
   const date = new Intl.DateTimeFormat(g.lang, { dateStyle: 'long', timeZone: 'UTC' }).format(new Date(review));
   const editorial = { '@type': 'Organization', name: 'DearPassengers.net', url: origin + '/' };
   return (
     <div lang={g.lang} className="guide-edition">
       <StructuredData value={{ '@type': 'Article', headline: g.heading, description: g.description, inLanguage: g.lang,
-        mainEntityOfPage: origin + g.path, datePublished: review, dateModified: review, author: editorial, publisher: editorial,
+        mainEntityOfPage: origin + g.path, datePublished: published(g), dateModified: review, author: editorial, publisher: editorial,
         image: origin + hero, citation: g.sources.map(([, url]) => url).filter(url => url.startsWith('https://')) }} />
       <StructuredData value={{ '@type': 'BreadcrumbList', itemListElement: [...crumbs, [g.heading, g.path]].map(([name, href], index) =>
         ({ '@type': 'ListItem', position: index + 1, name, item: origin + href })) }} />

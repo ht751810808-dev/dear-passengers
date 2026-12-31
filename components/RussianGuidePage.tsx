@@ -1,3 +1,4 @@
+import { officialUrls } from '@/lib/game-facts';
 import Image from 'next/image';
 import Link from 'next/link';
 import type { RussianGuide } from '@/app/ru/russian-content';
@@ -58,7 +59,7 @@ export default function RussianGuidePage({ guide, canonicalPath }: { guide: Russ
 
   return <>
     <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(articleSchema) }} />
-    <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(breadcrumbSchema) }} />
+    {guide.slug && <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(breadcrumbSchema) }} />}
     <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(faqSchema) }} />
     <Header locale="ru" languageHref={guide.englishPath || '/'} />
     <main id="main-content" lang="ru" className="russian-content">
@@ -118,7 +119,7 @@ export default function RussianGuidePage({ guide, canonicalPath }: { guide: Russ
               <p>DearPassengers.net — независимый неофициальный гид без связи с FLEXUS, Valve или Steam. Официальные изображения цитируются в редакционном контексте и принадлежат правообладателям. Исправление со ссылкой на источник можно отправить через <Link href="/contact" hrefLang="en">страницу контактов</Link>.</p>
             </section>
             <section id="faq"><span className="kicker">ЧАСТЫЕ ВОПРОСЫ</span><h2>Вопросы о {guide.keyword}</h2><p>Ответы сохраняют естественный русский язык и не заполняют пробелы догадками.</p><FAQ items={guide.faqs} /></section>
-            <section id="sources"><span className="kicker">ПЕРВОИСТОЧНИКИ</span><h2>Где проверить сведения самостоятельно?</h2><p><a href={STEAM_URL} target="_blank" rel="noopener noreferrer">Официальная карточка Dear Passengers в Steam</a> показывает платформу, режимы, языки и минимальные требования. <a href={FLEXUS_INTERVIEW} target="_blank" rel="noopener noreferrer">Прямое интервью с FLEXUS</a> объясняет план демоверсии. В <a href={STEAM_NEWS_URL} target="_blank" rel="noopener noreferrer">ответах FLEXUS от 2 октября</a> указаны лимит в четыре игрока и планы закрытых тестов.</p>{guide.slug === 'dear-passengers-demo' && <p>Дату последнего отдельного сообщения можно сверить в <a href={STEAM_NEWS_URL} target="_blank" rel="noopener noreferrer">ленте Dear Passengers в Steam</a>, а контекст участия FLEXUS в выставке — на сайте <a href={GAMES_FROM_UKRAINE_URL} target="_blank" rel="noopener noreferrer">Games From Ukraine</a>.</p>}</section>
+            <section id="sources"><span className="kicker">ПЕРВОИСТОЧНИКИ</span><h2>Где проверить сведения самостоятельно?</h2><p><a href={STEAM_URL} target="_blank" rel="noopener noreferrer">Официальная карточка Dear Passengers в Steam</a> показывает платформу, режимы, языки и минимальные требования. <a href={FLEXUS_INTERVIEW} target="_blank" rel="noopener noreferrer">Прямое интервью с FLEXUS</a> объясняет план демоверсии. В <a href={officialUrls.steamQA} target="_blank" rel="noopener noreferrer">ответах FLEXUS от 2 октября</a> указаны лимит в четыре игрока и планы закрытых тестов.</p>{guide.slug === 'dear-passengers-demo' && <p>Дату последнего отдельного сообщения можно сверить в <a href={STEAM_NEWS_URL} target="_blank" rel="noopener noreferrer">ленте Dear Passengers в Steam</a>, а контекст участия FLEXUS в выставке — на сайте <a href={GAMES_FROM_UKRAINE_URL} target="_blank" rel="noopener noreferrer">Games From Ukraine</a>.</p>}</section>
             <section className="related-guide"><span className="kicker">РУССКИЙ ГИД</span><h2>Другие темы о Dear Passengers</h2><p>Каждая страница отвечает на отдельную поисковую задачу, а контекстные ссылки помогают перейти к следующему решению без дублирования материалов.</p><div className="related-actions"><Link className="button" href="/ru/">Главная на русском →</Link>{guide.related.map((slug) => <Link className="button button-ghost" href={`/ru/${slug}/`} key={slug}>{labels[slug] || slug} →</Link>)}</div></section>
           </div>
         </div>

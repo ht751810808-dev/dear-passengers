@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "registryRevision": "2026-12-27",
-  "lastReviewedAt": "2026-12-27",
+  "registryRevision": "2026-12-31",
+  "lastReviewedAt": "2026-12-31",
   "game": {
     "name": "Dear Passengers",
     "steamAppId": "4534960",
@@ -19,13 +19,13 @@
       "label": "Official Dear Passengers Steam store",
       "kind": "official-store",
       "url": "https://store.steampowered.com/app/4534960/Dear_Passengers/",
-      "lastCheckedAt": "2026-12-27"
+      "lastCheckedAt": "2026-12-31"
     },
     "steam-news": {
       "label": "Official Dear Passengers Steam announcements",
       "kind": "official-developer-channel",
       "url": "https://steamcommunity.com/app/4534960/allnews/",
-      "lastCheckedAt": "2026-12-27"
+      "lastCheckedAt": "2026-12-31"
     },
     "flexus-interview": {
       "label": "GameDev DOU interview with FLEXUS founder Semen Kozyura",
@@ -91,7 +91,7 @@
       "label": "FLEXUS official October 2 Q&A",
       "kind": "official-developer-channel",
       "url": "https://store.steampowered.com/news/app/4534960/view/675133527946167235",
-      "lastCheckedAt": "2026-12-27"
+      "lastCheckedAt": "2026-12-31"
     }
   },
   "facts": {
@@ -135,7 +135,7 @@
       "shortValue": "Q1 2027",
       "summary": "Steam lists Q1 2027 for Windows PC. The previous window was 2026. No exact month or day is confirmed.",
       "sourceIds": ["steam-store"],
-      "verifiedAt": "2026-12-27",
+      "verifiedAt": "2026-12-31",
       "ownerRoutes": ["/dear-passengers-release-date/"],
       "affectedRoutes": ["/", "/dear-passengers-steam/", "/dear-passengers-download/", "/dear-passengers-demo/", "/dear-passengers-news/"]
     },
@@ -146,7 +146,7 @@
       "shortValue": "NOT ANNOUNCED",
       "summary": "No exact release month or day is shown by the official sources checked.",
       "sourceIds": ["steam-store", "steam-news"],
-      "verifiedAt": "2026-12-27",
+      "verifiedAt": "2026-12-31",
       "ownerRoutes": ["/dear-passengers-release-date/"],
       "affectedRoutes": ["/", "/dear-passengers-steam/", "/dear-passengers-news/"]
     },
@@ -157,7 +157,7 @@
       "shortValue": "NOT ANNOUNCED",
       "summary": "No official purchase price, preorder price, launch discount, or free-to-play confirmation is published.",
       "sourceIds": ["steam-store", "steam-news"],
-      "verifiedAt": "2026-12-27",
+      "verifiedAt": "2026-12-31",
       "ownerRoutes": ["/dear-passengers-release-date/", "/dear-passengers-download/"],
       "affectedRoutes": ["/", "/dear-passengers-steam/"]
     },
@@ -168,7 +168,7 @@
       "shortValue": "NOT LIVE",
       "summary": "The official Steam page is open for wishlisting and does not offer a public purchase or install action.",
       "sourceIds": ["steam-store"],
-      "verifiedAt": "2026-12-27",
+      "verifiedAt": "2026-12-31",
       "ownerRoutes": ["/dear-passengers-download/"],
       "affectedRoutes": ["/", "/dear-passengers-steam/", "/dear-passengers-release-date/", "/dear-passengers-demo/"]
     },
@@ -190,7 +190,7 @@
       "shortValue": "PLANNED",
       "summary": "FLEXUS plans closed tests before release and directs players to Discord for announcements. The Steam store has no open Playtest signup.",
       "sourceIds": ["steam-october-2-qa", "steam-store"],
-      "verifiedAt": "2026-12-27",
+      "verifiedAt": "2026-12-31",
       "ownerRoutes": ["/dear-passengers-demo/"],
       "affectedRoutes": ["/", "/dear-passengers-news/", "/dear-passengers-release-date/"]
     },
@@ -201,7 +201,7 @@
       "shortValue": "NOT LIVE",
       "summary": "The official Steam page has no public Download Demo button or Steam Playtest request panel as of December 27, 2026.",
       "sourceIds": ["steam-store"],
-      "verifiedAt": "2026-12-27",
+      "verifiedAt": "2026-12-31",
       "ownerRoutes": ["/dear-passengers-demo/"],
       "affectedRoutes": ["/", "/dear-passengers-steam/", "/dear-passengers-release-date/", "/dear-passengers-download/"]
     },
@@ -212,7 +212,7 @@
       "shortValue": "PC · STEAM",
       "summary": "Windows PC through Steam is the only confirmed platform.",
       "sourceIds": ["steam-store"],
-      "verifiedAt": "2026-12-27",
+      "verifiedAt": "2026-12-31",
       "ownerRoutes": ["/dear-passengers-platforms/"],
       "affectedRoutes": ["/", "/dear-passengers-steam/", "/dear-passengers-release-date/", "/dear-passengers-download/", "/dear-passengers-system-requirements/"]
     },
@@ -234,7 +234,7 @@
       "shortValue": "CONFIRMED",
       "summary": "Steam lists Single-player in the feature panel.",
       "sourceIds": ["steam-store"],
-      "verifiedAt": "2026-12-27",
+      "verifiedAt": "2026-12-31",
       "ownerRoutes": ["/dear-passengers-player-count/"],
       "affectedRoutes": ["/", "/dear-passengers-steam/", "/dear-passengers-gameplay/", "/dear-passengers-roles/"]
     },
@@ -245,7 +245,7 @@
       "shortValue": "CONFIRMED",
       "summary": "Steam lists Online Co-op in the feature panel.",
       "sourceIds": ["steam-store"],
-      "verifiedAt": "2026-12-27",
+      "verifiedAt": "2026-12-31",
       "ownerRoutes": ["/dear-passengers-player-count/"],
       "affectedRoutes": ["/", "/dear-passengers-steam/", "/dear-passengers-gameplay/", "/dear-passengers-roles/"]
     },
@@ -256,7 +256,7 @@
       "shortValue": "4 CURRENTLY",
       "summary": "FLEXUS states a current maximum of four players; larger lobbies are being explored but are not confirmed for release.",
       "sourceIds": ["steam-october-2-qa"],
-      "verifiedAt": "2026-12-27",
+      "verifiedAt": "2026-12-31",
       "ownerRoutes": ["/dear-passengers-player-count/"],
       "affectedRoutes": ["/", "/dear-passengers-steam/", "/dear-passengers-gameplay/", "/dear-passengers-roles/"]
     },
@@ -289,7 +289,7 @@
       "shortValue": "6 INTERFACE LANGUAGES",
       "summary": "Steam lists six interface languages; full audio and subtitles are not listed in the current table.",
       "sourceIds": ["steam-store"],
-      "verifiedAt": "2026-12-27",
+      "verifiedAt": "2026-12-31",
       "ownerRoutes": ["/dear-passengers-confirmed-features/"],
       "affectedRoutes": ["/", "/dear-passengers-steam/", "/dear-passengers-release-date/"]
     },
@@ -379,9 +379,9 @@
     }
   },
   "statusBoard": {
-    "revision": "2026-12-27",
-    "lastVerifiedAt": "2026-12-27",
-    "lastVerifiedLabel": "December 27, 2026",
+    "revision": "2026-12-31",
+    "lastVerifiedAt": "2026-12-31",
+    "lastVerifiedLabel": "December 31, 2026",
     "cards": [
       {
         "code": "DP-01",

@@ -24,6 +24,8 @@ export function generateMetadata({ params }: { params: { slug: string } }): Meta
   if (guide.englishPath === '/dear-passengers-release-date/') {
     languages.it = '/it/dear-passengers-data-di-uscita/';
     languages.fr = '/fr/dear-passengers-date-de-sortie/';
+    languages.ja = '/ja/dear-passengers-release-date/';
+    languages.ko = '/ko/dear-passengers-release-date/';
   }
   return {
     title: { absolute: guide.title }, description: guide.description, alternates: { canonical, languages },

@@ -2,6 +2,8 @@ import Image from 'next/image';
 import type { Guide } from './PlatformGuide';
 
 const terms = {
+  ja: ['1月', '2月', '3月', 'ソロ', 'オンライン協力', 'ストア', '開発元', '対応OS'],
+  ko: ['1월', '2월', '3월', '혼자 플레이', '온라인 협동', '상점', '개발사', '운영 체제'],
   en: ['JAN', 'FEB', 'MAR', 'Solo', 'Online co-op', 'Store', 'Developer', 'Platform'],
   fr: ['JANV.', 'FÉVR.', 'MARS', 'Solo', 'Coop en ligne', 'Boutique', 'Studio', 'Plateforme'],
   es: ['ENE', 'FEB', 'MAR', 'Individual', 'Coop. en línea', 'Tienda', 'Estudio', 'Plataforma'],

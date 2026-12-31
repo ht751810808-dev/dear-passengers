@@ -1,3 +1,4 @@
+import { officialUrls } from '@/lib/game-facts';
 import Image from 'next/image';
 import Link from 'next/link';
 import type { MyanmarGuide } from '@/app/my/myanmar-content';
@@ -83,7 +84,7 @@ export default function MyanmarGuidePage({ guide, canonicalPath }: { guide: Myan
   return (
     <>
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(articleSchema) }} />
-      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(breadcrumbSchema) }} />
+      {guide.slug && <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(breadcrumbSchema) }} />}
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(faqSchema) }} />
       <Header locale="my-MM" languageHref={guide.englishPath} />
       <main
@@ -176,7 +177,7 @@ export default function MyanmarGuidePage({ guide, canonicalPath }: { guide: Myan
                 <h2>မူရင်း source တွင် အချက်အလက်ကို ပြန်စစ်ပါ</h2>
                 <p>
                   <a href={STEAM_URL} target="_blank" rel="noopener noreferrer">Dear Passengers တရားဝင် Steam စာမျက်နှာ</a> တွင် platform၊ play mode၊ language table နှင့် minimum requirements ရှိသည်။{' '}
-                  <a href={FLEXUS_INTERVIEW} target="_blank" rel="noopener noreferrer">FLEXUS တိုက်ရိုက်အင်တာဗျူး</a> က demo plan ကို context ပေးသည်။ ကစားသမားအရေအတွက်နှင့် အစမ်းကစားခွင့်အစီအစဉ်ကို <a href={STEAM_NEWS_URL} target="_blank" rel="noopener noreferrer">အောက်တိုဘာ 2 ရက် FLEXUS အမေးအဖြေ</a> တွင် ဖတ်နိုင်သည်။
+                  <a href={FLEXUS_INTERVIEW} target="_blank" rel="noopener noreferrer">FLEXUS တိုက်ရိုက်အင်တာဗျူး</a> က demo plan ကို context ပေးသည်။ ကစားသမားအရေအတွက်နှင့် အစမ်းကစားခွင့်အစီအစဉ်ကို <a href={officialUrls.steamQA} target="_blank" rel="noopener noreferrer">အောက်တိုဘာ 2 ရက် FLEXUS အမေးအဖြေ</a> တွင် ဖတ်နိုင်သည်။
                 </p>
                 {['dear-passengers-news', 'dear-passengers-demo'].includes(guide.slug) && <p><a href={STEAM_NEWS_URL} target="_blank" rel="noopener noreferrer">Dear Passengers Steam news history</a> တွင် နောက်ဆုံး game-specific post ရက်ကို စစ်နိုင်ပြီး <a href={GAMES_FROM_UKRAINE_URL} target="_blank" rel="noopener noreferrer">Games From Ukraine</a> တွင် FLEXUS ၏ Gamescom ပါဝင်မှု context ကို ပြန်စစ်နိုင်သည်။</p>}
               </section>

@@ -1,3 +1,4 @@
+import { officialUrls } from '@/lib/game-facts';
 import Image from 'next/image';
 import Link from 'next/link';
 import type { PortugueseGuide } from '@/app/pt-br/portuguese-content';
@@ -7,7 +8,6 @@ import Footer from '@/components/Footer';
 import Header from '@/components/Header';
 
 const STEAM_URL = 'https://store.steampowered.com/app/4534960/Dear_Passengers/?l=brazilian';
-const STEAM_NEWS_URL = 'https://steamcommunity.com/app/4534960/allnews/';
 const FLEXUS_INTERVIEW = 'https://gamedev.dou.ua/articles/dear-passengers-interview/';
 const GAMESCOM_PARTICIPATION_URL = 'https://www.ggconference.com/en/conference/games-from-ukraine-2026/participants/';
 
@@ -74,7 +74,7 @@ export default function PortugueseGuidePage({
 
   return <>
     <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(articleSchema) }} />
-    <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(breadcrumbSchema) }} />
+    {guide.slug && <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(breadcrumbSchema) }} />}
     <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(faqSchema) }} />
     <Header locale="pt-BR" languageHref={guide.englishPath} />
     <main id="main-content" lang="pt-BR" className="portuguese-content">
@@ -95,7 +95,7 @@ export default function PortugueseGuidePage({
             <p>NESTE GUIA</p>
             <a href="#resposta">Resposta rápida</a>
             {guide.sections.map((section) => <a href={`#${section.id}`} key={section.id}>{section.heading}</a>)}
-            <a href="#busca-brasileira">Contexto de busca no Brasil</a>
+            <a href="#busca-brasileira">{guide.slug ? 'Contexto de busca no Brasil' : 'Como encontrar o jogo'}</a>
             <a href="#perguntas">Perguntas frequentes</a>
             <a className="toc-cta" href={STEAM_URL} target="_blank" rel="noopener noreferrer">Adicionar à lista de desejos</a>
           </aside>
@@ -126,7 +126,8 @@ export default function PortugueseGuidePage({
               )}
             </section>)}
             <section id="busca-brasileira">
-              <span className="kicker">CONTEXTO DE BUSCA NO BRASIL</span><h2>Por que usamos “{guide.keyword}”?</h2>
+              <span className="kicker">{guide.slug ? 'CONTEXTO DE BUSCA NO BRASIL' : 'STEAM BRASIL'}</span>
+              <h2>{guide.slug ? 'Por que usamos “' + guide.keyword + '”?' : 'Como encontrar o jogo certo na Steam?'}</h2>
               {guide.localContext.map((paragraph) => <p key={paragraph}><RichText text={paragraph} /></p>)}
             </section>
             <section id="verificacao">
@@ -144,7 +145,7 @@ export default function PortugueseGuidePage({
                 {guide.englishPath !== '/dear-passengers-release-date/' && <> A loja prevê o <Link href="/pt-br/dear-passengers-data-de-lancamento/">lançamento para o primeiro trimestre de 2027</Link>.</>}
               </p>
               <p>
-                A FLEXUS explicou o limite de jogadores e os planos para testes fechados nas <a href={STEAM_NEWS_URL} target="_blank" rel="noopener noreferrer">respostas de 2 de outubro</a>.
+                A FLEXUS explicou o limite de jogadores e os planos para testes fechados nas <a href={officialUrls.steamQA} target="_blank" rel="noopener noreferrer">respostas de 2 de outubro</a>.
                 A <a href={FLEXUS_INTERVIEW} target="_blank" rel="noopener noreferrer">entrevista de julho com a FLEXUS</a> detalha os planos iniciais para a demo.
               </p>
               {isNewsOrDemo && <p>A lista de <a href={GAMESCOM_PARTICIPATION_URL} target="_blank" rel="noopener noreferrer">participantes da Games From Ukraine</a> confirma a presença da equipe na Gamescom. A lista não informa se o público pôde jogar.</p>}

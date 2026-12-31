@@ -176,6 +176,10 @@ img, video { max-width: 100%; }
   right: 0;
   display: grid;
   width: 168px;
+  max-height: calc(100vh - 110px);
+  max-height: calc(100dvh - 110px);
+  overflow-y: auto;
+  overscroll-behavior: contain;
   padding: 7px;
   border: 1px solid rgba(255,255,255,.15);
   border-radius: 12px;
@@ -1420,6 +1424,20 @@ h1, h2, h3, h4 {
 
 /* Localized store guides */
 .guide-edition .guide-cover { min-height: 0; }
+.guide-edition[lang="ja"] .guide-cover h1 { word-break: keep-all; overflow-wrap: anywhere; }
+.guide-edition[lang="ko"] { word-break: keep-all; overflow-wrap: anywhere; }
+.guide-edition:is([lang="ja"], [lang="ko"]) .guide-cover h1 {
+  font-size: clamp(2.1rem, 5vw, 4.8rem);
+  line-height: 1.28;
+  text-transform: none;
+  hyphens: none;
+}
+.guide-edition:is([lang="ja"], [lang="ko"]) .article-prose h2 {
+  font-size: clamp(1.6rem, 3vw, 2.35rem);
+  line-height: 1.4;
+  text-transform: none;
+  hyphens: none;
+}
 .guide-cover .hero-shade { background: linear-gradient(95deg,#071324f7 0%,#071324cd 48%,#07132430 100%),linear-gradient(0deg,#091729 0%,transparent 55%); }
 .guide-cover .article-hero-content { padding-block: clamp(108px,10vw,150px) 46px; }
 .guide-cover .breadcrumbs { flex-wrap: wrap; margin-bottom: 24px; color: #d6e0e9; }

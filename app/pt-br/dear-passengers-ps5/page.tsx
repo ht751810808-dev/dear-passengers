@@ -125,7 +125,7 @@ const guide: Guide = {
   sources: [
     ['Steam em português do Brasil', 'https://store.steampowered.com/app/4534960/Dear_Passengers/?l=brazilian'],
     ['PlayStation Store Brasil', 'https://store.playstation.com/pt-br/search/dear%20passengers'],
-    ['Respostas da FLEXUS em 2 de outubro', 'https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1845383656386526'],
+    ['Respostas da FLEXUS em 2 de outubro', 'https://store.steampowered.com/news/app/4534960/view/675133527946167235'],
     ['Site do jogo e acesso ao Discord', 'https://dearpassengers.game/'],
   ],
   related: [

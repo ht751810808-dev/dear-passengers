@@ -17,7 +17,7 @@ const PAGE_URL = 'https://dearpassengers.net/dear-passengers-demo/';
 export const metadata: Metadata = {
   title: { absolute: 'Dear Passengers Demo: Public Demo & Playtest Status' },
   description:
-    'Check the post-Gamescom Dear Passengers demo status, unverified public showing, future public demo, Steam Playtest, and safe download guidance.',
+    'Is there a Dear Passengers demo? Check the FLEXUS Steam page, closed test plans and Discord updates, and identify the separate Bonkworks demo.',
   alternates: { canonical: '/dear-passengers-demo/', languages: { en: '/dear-passengers-demo/', ar: '/ar/dear-passengers-demo/', de: '/de/dear-passengers-demo/', tr: '/tr/dear-passengers-demo/', 'pt-BR': '/pt-br/dear-passengers-demo/', es: '/es/dear-passengers-demo/', 'my-MM': '/my/dear-passengers-demo/', ru: '/ru/dear-passengers-demo/', cs: '/cs/dear-passengers-demo/', 'x-default': '/dear-passengers-demo/' } },
   openGraph: {
     title: 'Dear Passengers Demo: What FLEXUS Has Confirmed',
@@ -38,7 +38,7 @@ const faqs: FaqItem[] = [
   {
     question: 'Is there a Dear Passengers demo?',
     answer:
-      'FLEXUS founder Semen Kozyura said in July that the team was preparing a Dear Passengers demo for Gamescom and intended to release a public demo later. Gamescom 2026 has ended, and FLEXUS participation in the Games From Ukraine B2B program is confirmed, but no first-party source checked through September 6 confirms that a Dear Passengers build was shown or offered for public hands-on play. The public demo is not downloadable from Steam.',
+      'FLEXUS founder Semen Kozyura said in July that the team was preparing a Dear Passengers demo for Gamescom and intended to release a public demo later. Gamescom 2026 has ended, and FLEXUS participation in the Games From Ukraine B2B program is confirmed, but the event records do not confirm that a Dear Passengers build was shown or offered for public hands-on play. The public demo is not downloadable from Steam.',
   },
   {
     question: 'When will the Dear Passengers public demo be released?',
@@ -58,7 +58,7 @@ const faqs: FaqItem[] = [
   {
     question: 'Is there a Dear Passengers beta or Steam Playtest?',
     answer:
-      'FLEXUS plans closed tests before the Windows release. Watch the official Discord for participation details. As of December 27, 2026, the Steam page has no public demo download or open Playtest signup.',
+      'FLEXUS plans closed tests before the Windows release. Watch the official Discord for participation details. As of December 31, 2026, the Steam page has no public demo download or open Playtest signup.',
   },
   {
     question: 'What will be included in the Dear Passengers demo?',
@@ -79,7 +79,7 @@ const articleSchema = {
   description: 'A sourced guide to the announced Dear Passengers Gamescom build, planned public demo, and access questions.',
   mainEntityOfPage: PAGE_URL,
   datePublished: '2026-07-17',
-  dateModified: '2026-12-27',
+  dateModified: '2026-12-31',
   author: { '@type': 'Organization', name: 'DearPassengers.net Editorial Team', url: 'https://dearpassengers.net/about/' },
   publisher: {
     '@type': 'Organization',
@@ -126,21 +126,20 @@ export default function DearPassengersDemoPage() {
               <nav className="breadcrumbs" aria-label="Breadcrumb">
                 <Link href="/">Dear Passengers Game</Link><span>/</span><span>Demo</span>
               </nav>
-              <div className="eyebrow"><span>●</span> TEST FLIGHT DESK · CHECKED DECEMBER 27, 2026</div>
+              <div className="eyebrow"><span>●</span> TEST FLIGHT DESK · CHECKED DECEMBER 31, 2026</div>
               <h1>Dear Passengers Demo:<br /><em>Public Demo & Playtest Status</em></h1>
               <p>
                 There is no public <strong>Dear Passengers demo</strong> to download from Steam. FLEXUS
                 described a Gamescom build in July and plans closed tests ahead of the Q1 2027 launch.
-                The <a href="https://store.steampowered.com/news/app/4534960/">October 2 Q&amp;A</a> directs
+                The <a href="https://store.steampowered.com/news/app/4534960/view/675133527946167235">October 2 Q&amp;A</a> directs
                 players to Discord for test announcements. There is no open Steam Playtest signup.
               </p>
               <div className="hero-actions">
-                <Link className="button" href="/play/cabin-crisis/">Play the 3D fan game →</Link>
-                <a className="button button-ghost" href={STEAM_URL} target="_blank" rel="noopener noreferrer">Check official Steam page</a>
-                <Link className="button button-ghost" href="/dear-passengers-news">Read verified news →</Link>
+                <a className="button" href={STEAM_URL}>Check Steam for a demo</a>
+                <Link className="button button-ghost" href="/dear-passengers-developer-flexus/#official-channels">Find the official Discord</Link>
               </div>
               <div className="article-meta">
-                <span>Updated December 27, 2026</span><span>Public download: not live</span><span>Event hands-on: unverified</span>
+                <span>Updated December 31, 2026</span><span>Public download: not live</span><span>Event hands-on: unverified</span>
               </div>
             </div>
           </header>
@@ -159,7 +158,7 @@ export default function DearPassengersDemoPage() {
             </aside>
 
             <div className="article-prose prose">
-              <EditorialNote checked="December 27, 2026" note="We treat the founder's Gamescom-build and later public-demo statement as a confirmed plan. Gamescom has ended, and the event sources confirm FLEXUS in the Games From Ukraine B2B program, not a public Dear Passengers showing or hands-on session. Dates, content, player limits, and performance remain unconfirmed." />
+              <EditorialNote checked="December 31, 2026" note="We treat the founder's Gamescom-build and later public-demo statement as a confirmed plan. Gamescom has ended, and the event sources confirm FLEXUS in the Games From Ukraine B2B program, not a public Dear Passengers showing or hands-on session. Dates, content, player limits, and performance remain unconfirmed." />
 
               <section id="status">
                 <span className="kicker">CURRENT ANSWER</span>
@@ -167,15 +166,20 @@ export default function DearPassengersDemoPage() {
                 <p className="snippet-answer">
                   FLEXUS announced a <strong>Dear Passengers demo</strong> build for Gamescom in founder Semen
                   Kozyura&apos;s July 15 comment to dev.ua. Gamescom 2026 has ended, and FLEXUS participation in the Games
-                  From Ukraine B2B program is confirmed, but no first-party source checked through September 6 confirms
+                  From Ukraine B2B program is confirmed, but the event records do not confirm
                   that a Dear Passengers build was shown or offered for public hands-on play. The public demo is not live
                   on Steam, and no date, registration form, or access window has been announced.
                 </p>
                 <p>
-                  That distinction matters. A confirmed plan is meaningful news, but it is not the same as an available
-                  build. The current Dear Passengers Steam listing offers wishlisting and following. It does not display
-                  a Download Demo button, Steam Playtest request panel, beta branch instructions, price, or purchase option.
-                  Anyone searching for a Dear Passengers demo today should therefore expect an update page, not an installer.
+                  <strong>Did a friend send you a playable demo?</strong> Check the number after /app/ in the Steam link.
+                  <a href="https://store.steampowered.com/app/5734740/"> ALL PASSENGERS BUCKLE UP Demo (5734740)</a> is a
+                  separate game by Bonkworks for one to six players. Its full game, app 5604610, lists January 12, 2027.
+                  The FLEXUS game is <a href={STEAM_URL}>app 4534960</a>.
+                </p>
+                <p>
+                  Paste the link into our <Link href="/dear-passengers-roblox/#check">Steam and Roblox link checker</Link> or
+                  <Link href="/dear-passengers-steam/#compare-games"> compare the games by studio and app ID</Link>.
+                  For a Roblox link, the number after /games/ identifies a place on Roblox.
                 </p>
                 <p>
                   The source behind the build plan is a direct founder comment published by dev.ua, not a rumor copied
@@ -348,7 +352,7 @@ export default function DearPassengersDemoPage() {
                 <p>
                   The official minimum baseline is Windows 10 64-bit, an Intel Core i5 at 2.5 GHz or equivalent, 8 GB
                   RAM, a GTX 1060 or RX 6600 XT, DirectX 12, and 4 GB of available storage. Recommended settings are not
-                  listed. See our <Link href="/dear-passengers-system-requirements">Dear Passengers system requirements</Link>
+                  listed. See our <Link href="/dear-passengers-system-requirements">Dear Passengers system requirements</Link>{' '}
                   page for laptop, Steam Deck, storage, and language context. A demo may help with personal testing, but
                   an early build is not necessarily representative of final optimization.
                 </p>
@@ -371,17 +375,16 @@ export default function DearPassengersDemoPage() {
                   space. Update Windows and graphics drivers, and confirm that your account security uses Steam Guard.
                   None of these steps guarantees entry; they simply remove common setup problems when access arrives.
                 </p>
-                <h3>Where We Will Record the Next Update</h3>
+                <h3>How can I play Dear Passengers early?</h3>
                 <p>
-                  This guide owns detailed demo, beta, Playtest, and download questions. The{' '}
-                  <Link href="/dear-passengers-release-date">Dear Passengers release date page</Link> keeps only a concise
-                  access summary, while the <Link href="/dear-passengers-news">Dear Passengers news page</Link> logs each
-                  dated announcement. That structure prevents conflicting answers and gives every status change one clear home.
+                  Watch for a dated invitation from FLEXUS on Discord. Check who can join, when the test runs and how to get the build.
+                  A wishlist entry cannot reserve a place. Check the <Link href="/dear-passengers-news/">news timeline</Link> for
+                  changes to testing and the <Link href="/dear-passengers-release-date/">release guide</Link> for the full game.
                 </p>
                 <p>
                   The <Link href="/dear-passengers-developer-flexus">Dear Passengers developer profile</Link> explains
                   who FLEXUS is and connects the demo sequence to the studio&apos;s release comments. The{' '}
-                  <a href={DOU_INTERVIEW_URL} target="_blank" rel="noopener noreferrer">GameDev DOU interview</a>
+                  <a href={DOU_INTERVIEW_URL} target="_blank" rel="noopener noreferrer">GameDev DOU interview</a>{' '}
                   remains the source for the demo-to-streamer-to-release sequence.
                 </p>
               </section>

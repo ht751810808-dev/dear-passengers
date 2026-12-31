@@ -105,7 +105,7 @@ const articleSchema = {
     'A sourced studio profile covering the Dear Passengers developer, previous FLEXUS games, development comments, demo plans, and release status.',
   mainEntityOfPage: PAGE_URL,
   datePublished: '2026-07-19',
-  dateModified: '2026-12-27',
+  dateModified: '2026-12-31',
   author: {
     '@type': 'Organization',
     name: 'DearPassengers.net Editorial Team',
@@ -168,7 +168,7 @@ export default function DearPassengersDeveloperPage() {
               <nav className="breadcrumbs" aria-label="Breadcrumb">
                 <Link href="/">Dear Passengers Game</Link><span>/</span><span>Developer</span>
               </nav>
-              <div className="eyebrow"><span>●</span> STUDIO MANIFEST · VERIFIED DECEMBER 27, 2026</div>
+              <div className="eyebrow"><span>●</span> STUDIO MANIFEST · VERIFIED DECEMBER 31, 2026</div>
               <h1>Dear Passengers Developer:<br /><em>Who Is FLEXUS Games?</em></h1>
               <p>
                 The <strong>Dear Passengers developer</strong> is FLEXUS Games, a Kyiv-based studio that Steam lists as
@@ -202,7 +202,7 @@ export default function DearPassengersDeveloperPage() {
             </aside>
 
             <div className="article-prose prose">
-              <EditorialNote checked="December 27, 2026" note="Studio facts come from FLEXUS and Steam. Production, wishlist, trailer-view, demo, and release comments are attributed to dated developer posts or named interviews rather than presented as independently audited statistics." />
+              <EditorialNote checked="December 31, 2026" note="Studio facts come from FLEXUS and Steam. Production, wishlist, trailer-view, demo, and release comments are attributed to dated developer posts or named interviews rather than presented as independently audited statistics." />
 
               <section id="answer">
                 <span className="kicker">QUICK ANSWER</span>
@@ -322,7 +322,7 @@ export default function DearPassengersDeveloperPage() {
                   Top 25 most-wishlisted games. The studio said this happened without paid advertising, paid creator
                   promotion, or an established PC audience. GameDev DOU&apos;s July 17 interview records a later
                   snapshot of about 1.2 million wishlists. FLEXUS then reported 1.5 million on July 19 and{' '}
-                  <a href={STEAM_NEWS_URL} target="_blank" rel="noopener noreferrer">two million on July 31</a>.
+                  <a href="https://steamcommunity.com/ogg/4534960/announcements/detail/692016318956701189" target="_blank" rel="noopener noreferrer">two million on July 31</a>.
                 </p>
                 <p>
                   Kozyura said he published the Dear Passengers Steam page and went to sleep, then woke to messages about
@@ -361,8 +361,9 @@ export default function DearPassengersDeveloperPage() {
                   <Link href="/dear-passengers-release-date">Dear Passengers release-date guide</Link> tracks the current listing.
                 </p>
                 <p>
-                  The new window covers January through March. FLEXUS has yet to name a launch day or
-                  explain the schedule change in its Steam announcements.
+                  In a <a href="https://outsidergaming.com/dear-passengers-copycat-steam/">December 16 interview</a>,
+                  FLEXUS operations lead Kiryl said the response to the trailer raised expectations and the team wanted
+                  to improve the game. The new window runs from January through March. No day has been announced.
                 </p>
               </section>
 
@@ -419,7 +420,7 @@ export default function DearPassengersDeveloperPage() {
                 <span className="kicker">STUDIO QUESTIONS</span>
                 <h2>Dear Passengers Developer FAQ</h2>
                 <p>
-                  These answers summarize the most reliable Dear Passengers developer information available on December 27,
+                  These answers summarize the most reliable Dear Passengers developer information available on December 31,
                   2026. Studio totals remain labeled as FLEXUS figures, interview numbers remain attributed, and missing
                   product details are not filled with assumptions.
                 </p>

@@ -450,7 +450,7 @@ export const myanmarGuides: MyanmarGuide[] = [
   {
     slug: 'dear-passengers-news',
     englishPath: '/dear-passengers-news/',
-    modifiedDate: '2026-12-27', verifiedDate: '2026 ဒီဇင်ဘာ 27 ရက်',
+    modifiedDate: '2026-12-31', verifiedDate: '2026 ဒီဇင်ဘာ 27 ရက်',
     keyword: 'Dear Passengers သတင်း',
     title: 'Dear Passengers နောက်ဆုံးသတင်း၊ Wishlist နှင့် Release Update',
     description: 'Dear Passengers နောက်ဆုံးသတင်း။ Steam တွင် ထွက်မည့်ကာလကို 2027 ပထမသုံးလပတ်သို့ ပြောင်းထားသည်။ လေးဦးအထိ အတူကစားနိုင်မည့် အစီအစဉ်နှင့် အစမ်းကစားခွင့်။',
@@ -479,7 +479,7 @@ export const myanmarGuides: MyanmarGuide[] = [
         kicker: 'WISHLIST MILESTONE',
         heading: 'Dear Passengers wishlist ဘယ်လောက်ရှိသလဲ',
         paragraphs: [
-          'FLEXUS က ဇူလိုင် 15 ရက်တွင် 700,000၊ ဇူလိုင် 17 ရက်တွင် one million နှင့် ဇူလိုင် 19 ရက်တွင် 1.5 million wishlist ရောက်ကြောင်း Steam announcement များတွင် ပြောခဲ့သည်။ ထို့နောက် ဇူလိုင် 31 ရက် Dear Passengers-specific Steam news တွင် wishlist နှစ်သန်းရောက်ပြီဟု developer က ထုတ်ပြန်ခဲ့သည်။',
+          'FLEXUS က ဇူလိုင်လတွင် ဂိမ်းကို မိတ်ဆက်ပြီး ၃၆ နာရီအတွင်း ဆန္ဒစာရင်းထည့်သူ ၇ သိန်း၊ နှစ်ရက်အတွင်း ၁ သန်းနှင့် ဇူလိုင် ၁၉ ရက်တွင် ၁.၅ သန်း ရှိလာကြောင်း ပြောခဲ့သည်။ ထို့နောက် ဇူလိုင် 31 ရက် Dear Passengers-specific Steam news တွင် wishlist နှစ်သန်းရောက်ပြီဟု developer က ထုတ်ပြန်ခဲ့သည်။',
           `[[${officialUrls.kyivWishlists}|Games Gathering Kyiv ကြေညာချက်]] တွင် Steam ဆန္ဒစာရင်းထဲသို့ Dear Passengers ကို ထည့်သွင်းမှု 3 သန်းကျော်သွားပြီဟု FLEXUS က ပြောခဲ့သည်။ ဝယ်ယူသူ သို့မဟုတ် လက်ရှိကစားနေသူ အရေအတွက်ကို ဒီကိန်းဂဏန်းမှ သိနိုင်မည်မဟုတ်ပါ။`,
           `စက်တင်ဘာ 2 ရက်တွင် အဆင့် 4 ရှိခဲ့ပြီး 2026 ဒီဇင်ဘာ 27 ရက်၌ [[${officialUrls.steamTopWishlists}|Steam Top Wishlists]] ကို စစ်ဆေးချိန်တွင် Deadlock နှင့် Light No Fire ကြား အဆင့် 2 သို့ တက်လာခဲ့သည်။ စစ်ဆေးသည့်နေ့နောက်ပိုင်း အဆင့်ပြောင်းလဲနိုင်သည်။`,
         ],

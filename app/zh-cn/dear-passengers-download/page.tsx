@@ -9,7 +9,7 @@ import Header from '@/components/Header';
 const STEAM_URL = 'https://store.steampowered.com/app/4534960/Dear_Passengers/';
 const OFFICIAL_SITE_URL = 'https://dearpassengers.game/';
 const STEAM_NEWS_URL = 'https://steamcommunity.com/app/4534960/allnews/';
-const ROUGH_AIR_PLAY_URL = 'https://play.google.com/store/apps/details?id=com.dearpassenger';
+const STEAM_QA_URL = 'https://store.steampowered.com/news/app/4534960/view/675133527946167235';
 const INTERVIEW_URL = 'https://dev.ua/en/news/dear-passengers-1784100084';
 const PAGE_URL = 'https://dearpassengers.net/zh-cn/dear-passengers-download/';
 
@@ -75,7 +75,7 @@ const faqs: FaqItem[] = [
   {
     question: 'Dear Passengers: Rough Air 是正版手机版吗？',
     answer:
-      '没有第一方资料能证明它是 FLEXUS 游戏的手机版。Google Play 将 Dear Passengers: Rough Air 的开发商列为 Kusya Games，而正版 PC 游戏的 Steam 页面将开发商和发行商都列为 FLEXUS。开发者身份不同，应该视为不同产品；这不等于对该应用的安全性作结论。',
+      '没有找到它与 FLEXUS 的官方关联。Google Play 早期记录中的开发者是 Kusya Games，包名为 com.dearpassenger。12 月 31 日复查时未找到该条目，旧预约截图无法说明现在能否安装。',
   },
   {
     question: 'Dear Passengers Demo 可以下载了吗？',
@@ -106,7 +106,7 @@ const articleSchema = {
   description: 'Dear Passengers 正版下载状态、Steam 入口、Demo、APK 与同名移动应用的中文核验指南。',
   mainEntityOfPage: PAGE_URL,
   datePublished: '2026-08-20',
-  dateModified: '2026-12-27',
+  dateModified: '2026-12-31',
   inLanguage: 'zh-CN',
   author: {
     '@type': 'Organization',
@@ -164,7 +164,7 @@ export default function ChineseDearPassengersDownloadPage() {
               <nav className="breadcrumbs" aria-label="面包屑导航">
                 <Link href="/zh-cn/">Dear Passengers 中文指南</Link><span>/</span><span>下载与安装</span>
               </nav>
-              <div className="eyebrow"><span>●</span> 正版入口检查 · 2026 年 12 月 27 日核验</div>
+              <div className="eyebrow"><span>●</span> 正版入口检查 · 2026 年 12 月 31 日核验</div>
               <h1>Dear Passengers<br />下载：<br /><em>Steam 正版、<br className="mobile-only-break" />Demo 与 APK<br className="mobile-only-break" />安全指南</em></h1>
               <p>
                 官方 <strong>Dear Passengers 下载</strong>目前还没有开放。这里直接说明正版 PC 游戏在哪里、
@@ -201,7 +201,7 @@ export default function ChineseDearPassengersDownloadPage() {
             <div className="article-prose prose">
               <EditorialNote
                 locale="zh-CN"
-                checked="2026 年 12 月 27 日"
+                checked="2026 年 12 月 31 日"
                 note="页面主图是原创编辑示意图，不是官方游戏截图或下载界面。正式版、平台、语言和配置以 Steam App 4534960 为准；同名移动应用只按各自商店显示的开发者身份进行区分。本站不托管、不运行，也不推荐第三方安装包。"
               />
 
@@ -278,20 +278,20 @@ export default function ChineseDearPassengersDownloadPage() {
 
               <section id="apk">
                 <span className="kicker">名称冲突</span>
-                <h2>Dear Passengers APK 和安卓版是官网吗？</h2>
+                <h2>Dear Passengers 有官方 APK 或安卓下载入口吗？</h2>
                 <p>
                   FLEXUS 没有公布 Dear Passengers 安卓版、iPhone 版、移动测试或官方 APK。Google、应用目录或下载站出现同名结果，
                   只能证明有页面使用这个名称，不能证明它是 Steam 游戏的移动移植。判断产品身份要比较开发者、包名、商店记录、平台和官方互链。
                 </p>
                 <p>
-                  例如 <a href={ROUGH_AIR_PLAY_URL} target="_blank" rel="noopener noreferrer">Google Play 上的 Dear Passengers: Rough Air</a>
-                  显示开发商为 Kusya Games，而 Steam 上的 Dear Passengers 显示开发商和发行商都是 FLEXUS。
-                  两者开发者身份不同，也没有找到 FLEXUS 第一方页面把这个移动应用称为官方端口，因此应当按不同产品理解。
+                  看到标有「最新版」的 Dear Passengers APK，先核对包名和版本号。FLEXUS 尚未公布安卓包名或版本记录，下载页自行标注的数字无从与官方比对。
+                  例如，Google Play 上包名为 <code>com.dearpassenger</code> 的应用曾显示为 Dear Passengers: Rough Air，后来使用 Devoted Passengers: Rough Air 这个名称，开发者为 Kusya Games。
+                  12 月 31 日复查时未找到该条目，过去的预约按钮不能说明现在是否可以安装。
                 </p>
                 <div className="platform-table" role="table" aria-label="Dear Passengers Steam 与同名 Android 应用身份对比">
                   <div className="platform-head" role="row"><span role="columnheader">商店记录</span><span role="columnheader">开发者</span><span role="columnheader">结论</span></div>
                   <div role="row"><strong role="cell">Dear Passengers · Steam 4534960</strong><span className="status-confirmed" role="cell">FLEXUS</span><span role="cell">确认的正版 PC 游戏</span></div>
-                  <div role="row"><strong role="cell">Dear Passengers: Rough Air · Google Play</strong><span className="status-open" role="cell">Kusya Games</span><span role="cell">不同开发者；未证实为 FLEXUS 端口</span></div>
+                  <div role="row"><strong role="cell">Rough Air · com.dearpassenger</strong><span className="status-open" role="cell">Kusya Games</span><span role="cell">历史记录，未证实与 FLEXUS 有关</span></div>
                 </div>
                 <p>
                   上述对比只回答“是不是同一款游戏”，并不把另一个应用认定为恶意软件。反过来，第三方 APK 站写着“安全”“最新版”或给出版本号，
@@ -365,7 +365,7 @@ export default function ChineseDearPassengersDownloadPage() {
                 <span className="kicker">玩家常见问题</span>
                 <h2>Dear Passengers 下载 FAQ</h2>
                 <p>
-                  以下回答只针对 FLEXUS 的 Dear Passengers，并以 2026 年 12 月 27 日可核验的官方状态为准。
+                  以下回答只针对 FLEXUS 的 Dear Passengers，并以 2026 年 12 月 31 日可核验的官方状态为准。
                   新的安装、Demo、平台或价格必须先在 Steam 或 FLEXUS 第一方渠道出现。
                 </p>
                 <FAQ items={faqs} />
@@ -379,7 +379,7 @@ export default function ChineseDearPassengersDownloadPage() {
                   <li><a href={OFFICIAL_SITE_URL} target="_blank" rel="noopener noreferrer">Dear Passengers 官方站</a>：第一方产品介绍与通往正版商店的入口。</li>
                   <li><a href={STEAM_NEWS_URL} target="_blank" rel="noopener noreferrer">Steam 官方新闻中心</a>：FLEXUS 发布的后续更新。</li>
                   <li><a href={INTERVIEW_URL} target="_blank" rel="noopener noreferrer">开发者采访</a>：Gamescom 版本与之后公开 Demo 的计划。</li>
-                  <li><a href={ROUGH_AIR_PLAY_URL} target="_blank" rel="noopener noreferrer">Google Play 产品记录</a>：只用于核对同名应用显示的开发者身份。</li>
+                  <li><a href={STEAM_QA_URL}>FLEXUS 10 月 2 日答疑</a>说明了封闭测试计划及公布参与方式的渠道。</li>
                 </ul>
                 <p>
                   页面不使用下载站自行填写的版本号、文件大小、评分或“已验证”标签来确认 FLEXUS 产品。

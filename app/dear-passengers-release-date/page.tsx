@@ -7,7 +7,6 @@ import Footer from '@/components/Footer';
 import Header from '@/components/Header';
 
 const STEAM_URL = 'https://store.steampowered.com/app/4534960/Dear_Passengers/';
-const STEAM_NEWS_URL = 'https://steamcommunity.com/app/4534960/allnews/';
 const DOU_INTERVIEW_URL = 'https://gamedev.dou.ua/articles/dear-passengers-interview/?from=community_widget_post';
 const PAGE_URL = 'https://dearpassengers.net/dear-passengers-release-date/';
 
@@ -29,6 +28,8 @@ export const metadata: Metadata = {
       cs: '/cs/dear-passengers-datum-vydani/',
       it: '/it/dear-passengers-data-di-uscita/',
       fr: '/fr/dear-passengers-date-de-sortie/',
+      ja: '/ja/dear-passengers-release-date/',
+      ko: '/ko/dear-passengers-release-date/',
       'zh-CN': '/zh-cn/dear-passengers-release-date/',
       'x-default': '/dear-passengers-release-date/',
     },
@@ -80,7 +81,7 @@ const faqs: FaqItem[] = [
   {
     question: 'Is there a Dear Passengers demo, beta, or playtest?',
     answer:
-      'FLEXUS described plans for a public demo in July and closed tests in October. As of December 27, Steam has no public demo download or open Playtest signup. The studio directs players to Discord for testing announcements.',
+      'FLEXUS described plans for a public demo in July and closed tests in October. As of December 31, Steam has no public demo download or open Playtest signup. The studio directs players to Discord for testing announcements.',
   },
   {
     question: 'How much will Dear Passengers cost?',
@@ -107,7 +108,7 @@ const articleSchema = {
     'An independent, source-backed guide to the Dear Passengers release window, price status, free-to-play claim, platforms, and demo plan.',
   mainEntityOfPage: PAGE_URL,
   datePublished: '2026-07-15',
-  dateModified: '2026-12-27',
+  dateModified: '2026-12-31',
   author: { '@type': 'Organization', name: 'DearPassengers.net Editorial Team', url: 'https://dearpassengers.net/about/' },
   publisher: {
     '@type': 'Organization',
@@ -165,15 +166,14 @@ export default function ReleaseDatePage() {
               <p>
                 The <strong>Dear Passengers release date</strong> is now planned for Q1 2027 on Windows PC through
                 Steam. FLEXUS has not announced an exact month or day, a price, or whether the game will be free to
-                play. This briefing separates official release, demo, platform, and access facts from community tags
-                and speculation.
+                play. The January 12 date belongs to ALL PASSENGERS BUCKLE UP, a different game by Bonkworks.
               </p>
               <div className="hero-actions">
                 <a className="button" href={STEAM_URL} target="_blank" rel="noopener noreferrer">Wishlist on Steam</a>
                 <Link className="button button-ghost" href="/">Explore the game guide →</Link>
               </div>
               <div className="article-meta">
-                <span>Published July 15, 2026</span><span>Last checked December 27, 2026</span><span>Planned window: Q1 2027</span>
+                <span>Published July 15, 2026</span><span>Last checked December 31, 2026</span><span>Planned window: Q1 2027</span>
               </div>
             </div>
           </header>
@@ -193,7 +193,7 @@ export default function ReleaseDatePage() {
 
             <div className="article-prose prose">
               <EditorialNote
-                checked="December 27, 2026"
+                checked="December 31, 2026"
                 note="Dear Passengers release claims are checked against Steam; community tags, questions, and editorial expectations are labeled separately."
               />
               <section id="confirmed">
@@ -212,13 +212,18 @@ export default function ReleaseDatePage() {
                 <p>
                   Older reports refer to 2026. In a July 17 interview, FLEXUS founder Semen Kozyura described
                   that target and said the team wanted time to polish the game. The Steam listing now shows
-                  Q1 2027. FLEXUS has not given a specific reason for the change in its Steam announcements.
+                  Q1 2027.
+                </p>
+                <h3>Why was Dear Passengers delayed?</h3>
+                <p>
+                  In a <a href="https://outsidergaming.com/dear-passengers-copycat-steam/">December 16 interview with Outsider Gaming</a>,
+                  FLEXUS operations lead Kiryl said the trailer had raised expectations beyond what the team anticipated.
+                  The studio wanted more time to improve the game. The interview gives context for the change, without setting a launch day.
                 </p>
                 <p>
-                  The Dear Passengers Steam page uses the planned release label and does not offer a purchase button. There is no public
-                  launch price, launch discount, preorder package, edition comparison, or preload time. Search pages
-                  that provide those details without an official source are filling gaps rather than reporting confirmed
-                  information. This page will update its answer and modification date when the store listing changes.
+                  If you saw a demo button alongside a January date, check the developer.
+                  <a href="https://store.steampowered.com/app/5604610/"> Bonkworks lists January 12 for its own game</a>.
+                  The <Link href="/dear-passengers-steam/#compare-games">Steam comparison</Link> shows both app numbers and the separate demo.
                 </p>
 
                 <div className="fact-callout">
@@ -259,10 +264,8 @@ export default function ReleaseDatePage() {
                   model and regional pricing therefore remain unknown.
                 </p>
                 <p>
-                  The dedicated <Link href="/dear-passengers-price/">Dear Passengers price guide</Link> now owns the
-                  numeric cost, free-to-play tag, regional currency, editions, preorder and discount checks. This
-                  release page keeps the concise answer so timing and access remain understandable without competing
-                  with that narrower commercial task.
+                  Before budgeting for your group, check the <Link href="/dear-passengers-price/">Dear Passengers price guide</Link> for
+                  regional prices, editions and discounts. An empty price field does not mean the game will be free.
                 </p>
                 <p>
                   Steam may show “Free to Play” among the popular user-defined tags attached to Dear Passengers. That is
@@ -271,7 +274,7 @@ export default function ReleaseDatePage() {
                   or a FLEXUS announcement. Calling Dear Passengers free based only on that tag would turn an inference
                   into a fact.
                 </p>
-                <div className="platform-table" role="table" aria-label="Dear Passengers release, price, demo, and access status on December 27, 2026">
+                <div className="platform-table" role="table" aria-label="Dear Passengers release, price, demo, and access status on December 31, 2026">
                   <div className="platform-head" role="row"><span role="columnheader">Item</span><span role="columnheader">Status</span><span role="columnheader">Evidence</span></div>
                   <div role="row"><strong role="cell">Release window</strong><span className="status-confirmed" role="cell">Q1 2027 planned</span><span role="cell">Official Steam page</span></div>
                   <div role="row"><strong role="cell">Exact date</strong><span className="status-open" role="cell">Not announced</span><span role="cell">No month or day listed</span></div>
@@ -309,7 +312,7 @@ export default function ReleaseDatePage() {
                   hardware-specific evidence. PlayStation players can use the{' '}
                   <Link href="/dear-passengers-playstation/">Dear Passengers PlayStation status guide</Link> for PS5,
                   PS4 and the broader Sony ecosystem. The <Link href="/dear-passengers-ps5/">Dear Passengers PS5 release status</Link>{' '}
-                  owns the current-generation Store, date, price and hardware-feature check. The{' '}
+                  covers the store listing, timing, price and controller support. The{' '}
                   <Link href="/dear-passengers-xbox/">Dear Passengers Xbox release status</Link> separately checks
                   Microsoft Store, Game Pass, cloud and Xbox hardware fields, while this guide stays focused on PC timing and access.
                 </p>
@@ -351,10 +354,10 @@ export default function ReleaseDatePage() {
                   {' '}its conclusion does not establish that a public build was released.
                 </p>
                 <p>
-                  Demo access checked December 27, 2026: the{' '}
+                  Demo access checked December 31, 2026: the{' '}
                   <a href={STEAM_URL} target="_blank" rel="noopener noreferrer">official Steam listing</a>
                   {' '}still shows the game as unavailable and provides no Download Demo button or Playtest request panel.
-                  In the <a href={STEAM_NEWS_URL} target="_blank" rel="noopener noreferrer">October 2 Q&amp;A</a>,
+                  In the <a href="https://store.steampowered.com/news/app/4534960/view/675133527946167235" target="_blank" rel="noopener noreferrer">October 2 Q&amp;A</a>,
                   FLEXUS said it plans closed tests and will share participation news on Discord.
                 </p>
                 <p>
@@ -383,9 +386,9 @@ export default function ReleaseDatePage() {
                 <div className="timeline">
                   <div><time>JUL 14<br />2026</time><p><strong>Steam page and public reveal coverage appear.</strong> Dear Passengers is introduced as a physics-based airline crew experience planned for 2026.</p></div>
                   <div><time>JUL 15<br />2026</time><p><strong>FLEXUS confirms playable demo plans.</strong> Founder Semen Kozyura says a Gamescom build is in preparation and a public Dear Passengers demo will follow later.</p></div>
-                  <div><time>JUL 16<br />2026</time><p><strong>FLEXUS reports 700,000 wishlists in 36 hours.</strong> The milestone is developer-reported and does not change the broad 2026 release window.</p></div>
-                  <div><time>JUL 17<br />2026</time><p><strong>Dear Passengers reaches one million wishlists in two days.</strong> A founder interview later records about 1.2 million and confirms that FLEXUS still targets 2026 without rushing an unpolished release.</p></div>
-                  <div><time>JUL 31<br />2026</time><p><strong>FLEXUS reports two million wishlists and full plane control.</strong> Its <a href={STEAM_NEWS_URL} target="_blank" rel="noopener noreferrer">official Steam update</a> also says an actual-flight video is in production, but does not add an exact release date or price. The wishlist figure is developer-reported, not sales or active-player data.</p></div>
+                  <div><time dateTime="2026-07">JUL<br />2026</time><p><strong>FLEXUS reports 700,000 wishlists in 36 hours.</strong> The milestone is developer-reported and does not change the broad 2026 release window.</p></div>
+                  <div><time dateTime="2026-07">JUL<br />2026</time><p><strong>Dear Passengers reaches one million wishlists in two days.</strong> A founder interview later records about 1.2 million and confirms that FLEXUS still targets 2026 without rushing an unpolished release.</p></div>
+                  <div><time>JUL 31<br />2026</time><p><strong>FLEXUS reports two million wishlists and full plane control.</strong> Its <a href="https://steamcommunity.com/ogg/4534960/announcements/detail/692016318956701189" target="_blank" rel="noopener noreferrer">official Steam update</a> also says an actual-flight video is in production, but does not add an exact release date or price. The wishlist figure is developer-reported, not sales or active-player data.</p></div>
                   <div><time>OCT 2<br />2026</time><p><strong>FLEXUS outlines closed tests.</strong> The team directs players to Discord and confirms a current maximum of four players.</p></div>
                   <div><time dateTime="2026-12-27">DEC 27<br />2026</time><p><strong>Steam listing checked.</strong> The planned release has moved from 2026 to Q1 2027. This is the date we checked the listing. Steam gives no exact launch day.</p></div>
                 </div>
@@ -420,7 +423,7 @@ export default function ReleaseDatePage() {
                 <p>
                   The most likely official store updates before launch are an exact date, price, possible language
                   additions, recommended requirements, and input support. That statement is an editorial expectation based
-                  on typical store completion, not a FLEXUS promise. When an exact <strong>Dear Passengers release date</strong>
+                  on typical store completion, not a FLEXUS promise. When an exact <strong>Dear Passengers release date</strong>{' '}
                   appears, this page should also verify timezone, launch format, regional pricing, and whether a demo or
                   preload accompanies it.
                 </p>
@@ -447,7 +450,7 @@ export default function ReleaseDatePage() {
                 <span className="kicker">CONTINUE YOUR BRIEFING</span>
                 <h2>Learn More About the Dear Passengers Game</h2>
                 <p>
-                  Release timing is only one part of the story. Our <Link href="/">complete Dear Passengers game guide</Link>
+                  Release timing is only one part of the story. Our <Link href="/">complete Dear Passengers game guide</Link>{' '}
                   explains the confirmed gameplay loop, pilot and cabin roles, multiplayer status, system requirements,
                   supported language, short gameplay clips, and similar cooperative games. The homepage also links back
                   to this briefing from its navigation, release section, FAQ, and footer so neither page is isolated.
@@ -464,6 +467,8 @@ export default function ReleaseDatePage() {
                   <Link className="button button-ghost" href="/de/dear-passengers-release/" hrefLang="de">Deutscher Release-Guide →</Link>
                   <Link className="button button-ghost" href="/zh-cn/dear-passengers-release-date" hrefLang="zh-CN">中文发售指南 →</Link>
                   <Link className="button button-ghost" href="/it/dear-passengers-data-di-uscita/" hrefLang="it">Guida italiana all’uscita →</Link>
+                  <a className="button button-ghost" href="/ja/dear-passengers-release-date/" hrefLang="ja" lang="ja">発売日と日本語対応</a>
+                  <a className="button button-ghost" href="/ko/dear-passengers-release-date/" hrefLang="ko" lang="ko">출시일과 한국어 지원</a>
                   <Link className="button button-ghost" href="/fr/dear-passengers-date-de-sortie/" hrefLang="fr" lang="fr">Date de sortie en France</Link>
                 </div>
               </section>

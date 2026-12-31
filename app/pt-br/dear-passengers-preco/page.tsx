@@ -10,7 +10,7 @@ const guide: Guide = {
   description: 'Dear Passengers: preço em reais ainda não divulgado pela FLEXUS. Entenda o marcador de jogo grátis e confira o app 4534960 na Steam antes de comprar.',
   heading: 'Dear Passengers: preço no Brasil e pré-venda',
   eyebrow: 'Guia de compra para PC',
-  intro: 'Ainda não há um valor oficial para o Brasil. Em 27 de dezembro de 2026, conferimos a página de Dear Passengers. Preço em reais e pré-venda seguem sem anúncio. Você já pode adicionar o jogo à lista de desejos da Steam de graça. Isso não reserva uma cópia nem garante que o jogo será gratuito.',
+  intro: 'Ainda não há um valor oficial para o Brasil. Em 31 de dezembro de 2026, conferimos a página de Dear Passengers. Preço em reais e pré-venda seguem sem anúncio. Você já pode adicionar o jogo à lista de desejos da Steam de graça. Isso não reserva uma cópia nem garante que o jogo será gratuito.',
   imageAlt: 'Avião com malas voando pela cabine na capa do guia “Dear Passengers: preço no Brasil”',
   stats: [
     ['Valor em R$', 'A divulgar'],
@@ -26,7 +26,7 @@ const guide: Guide = {
       ['Lista de desejos', 'Você pode acompanhar o jogo sem pagar.', 'Salve a página da FLEXUS para voltar à mesma ficha.'],
       ['Marcador “Gratuito para jogar”', 'A comunidade pode sugerir esse marcador.', 'Espere a oferta da loja para saber se haverá uma versão gratuita.'],
       ['Valor em dólar em uma matéria', 'Pode ser uma estimativa com base em outros jogos.', 'Espere o valor em R$ na sua conta brasileira.'],
-      ['Anúncio de Airline Chaos', 'O produto da FLYFISH tem outra ficha.', 'Confira o nome do estúdio e o número do aplicativo.'],
+      ['Anúncio de Airline Chaos', 'O anúncio se refere a outro jogo, da FLYFISH.', 'Confira o nome do estúdio e o número do aplicativo.'],
       ['Previsão para 2027', 'O lançamento está previsto para janeiro a março.', 'Ainda não há dia marcado para comprar ou jogar.'],
     ],
   },
@@ -45,7 +45,7 @@ const guide: Guide = {
       title: 'É o jogo da FLEXUS ou Dear Passengers: Airline Chaos?',
       paragraphs: [
         'Antes de levar uma oferta ao grupo, abra o link e procure o nome do estúdio. No jogo de tripulação que acompanhamos aqui, a FLEXUS aparece como desenvolvedora e distribuidora. Na barra de endereços, o número logo depois de /app/ é 4534960. Esse trecho continua igual mesmo quando você troca o idioma da loja.',
-        'Já Dear Passengers: Airline Chaos tem a FLYFISH como desenvolvedora e outro número na Steam, 5303060. Uma oferta desse produto vale só para ele. Se alguém mandar uma captura de tela cortada com o título Dear Passengers, peça o link completo antes de comparar valores. A imagem de um avião e as duas primeiras palavras do título podem coincidir.',
+        'O número 5303060 identifica Dear Passengers: Airline Chaos, da FLYFISH. Encontramos o registro na Comunidade Steam, mas a página da loja não abriu na consulta de dezembro. Uma oferta antiga vale só para aquele jogo. Se alguém mandar uma captura de tela cortada com o título Dear Passengers, peça o link completo antes de comparar valores. A imagem de um avião e as duas primeiras palavras do título podem coincidir.',
       ],
       link: ['Comparar as fichas dos dois jogos na Steam (em inglês)', '/dear-passengers-steam/#compare-games'],
       caption: 'Dear Passengers: preço da versão da FLEXUS deve ser conferido no app 4534960.',
@@ -75,7 +75,7 @@ const guide: Guide = {
       id: 'acesso-gratis',
       title: 'O que fazer se aparecer um link para jogar de graça?',
       paragraphs: [
-        'Abra a Steam pelo aplicativo ou pelo endereço que você salvou e procure uma opção para instalar, testar ou solicitar acesso. Na consulta de 27 de dezembro, não havia demo pública nem inscrição aberta no Steam Playtest. A FLEXUS comentou planos de testes fechados e indicou o Discord para acompanhar novidades.',
+        'Abra a Steam pelo aplicativo ou pelo endereço que você salvou e procure uma opção para instalar, testar ou solicitar acesso. Na consulta de 31 de dezembro, não havia demo pública nem inscrição aberta no Steam Playtest. A FLEXUS comentou planos de testes fechados e indicou o Discord para acompanhar novidades.',
         'Em anúncios de Dear Passengers, preço zero pode se referir a outra experiência. Um exemplo é Cabin Crisis, minijogo gratuito deste site que roda no navegador. Ele foi criado de forma independente e não dá acesso ao jogo da FLEXUS.',
         'Se uma página oferecer uma chave em troca de um pagamento para entrar no teste, volte aos canais do estúdio e confira as condições. Evite baixar instaladores de terceiros ou informar a senha da Steam no formulário.',
       ],
@@ -108,7 +108,7 @@ const guide: Guide = {
     },
     {
       question: 'O marcador “Gratuito para jogar” confirma que o jogo será grátis?',
-      answer: 'Não. Esse marcador aparece entre as sugestões da comunidade. Para contar com acesso gratuito, espere o anúncio da FLEXUS ou uma opção da própria loja que permita obter o jogo completo sem pagar.',
+      answer: 'Não. Se aparecer na Steam, o marcador pode ter sido sugerido pelos jogadores. Para contar com acesso gratuito, espere o anúncio da FLEXUS ou uma opção da própria loja que permita obter o jogo completo sem pagar.',
     },
     {
       question: 'A lista de desejos garante o valor de lançamento?',
@@ -130,8 +130,8 @@ const guide: Guide = {
   sources: [
     ['Dear Passengers: preço e disponibilidade na Steam brasileira', steam],
     ['Discussão sobre Dear Passengers: preço comentado pela moderação (em inglês)', 'https://steamcommunity.com/app/4534960/discussions/0/579425364008468733/'],
-    ['Respostas da FLEXUS de 2 de outubro e outros comunicados', 'https://steamcommunity.com/app/4534960/allnews/'],
-    ['Dear Passengers: Airline Chaos na Comunidade Steam', 'https://steamcommunity.com/app/5303060'],
+    ['Respostas da FLEXUS de 2 de outubro', 'https://store.steampowered.com/news/app/4534960/view/675133527946167235'],
+    ['Dear Passengers: Airline Chaos na Comunidade Steam', 'https://steamcommunity.com/app/5303060/'],
     ['Site da FLEXUS para Dear Passengers', 'https://dearpassengers.game/'],
   ],
   related: [

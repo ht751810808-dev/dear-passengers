@@ -1,3 +1,4 @@
+import { officialUrls } from '@/lib/game-facts';
 import Image from 'next/image';
 import Link from 'next/link';
 import EditorialNote from '@/components/EditorialNote';
@@ -322,8 +323,8 @@ export default function GermanGuidePage({
                 <p>
                   Die <a href={STEAM_URL} target="_blank" rel="noopener noreferrer">deutsche Steam-Seite</a> ist die
                   Ausgangsquelle für Plattform, Modi, Sprachen, Anforderungen und den beschriebenen Spielablauf. Das
-                  <a href={DOU_RELEASE_INTERVIEW} target="_blank" rel="noopener noreferrer"> direkte FLEXUS-Interview</a>
-                  liefert Kontext zu Entwicklung und Demo. Die <a href={STEAM_NEWS_URL} target="_blank" rel="noopener noreferrer">Fragerunde vom 2. Oktober</a> erläutert Koop und geplante Tests. Medienberichte helfen bei deutscher Terminologie,
+                  <a href={DOU_RELEASE_INTERVIEW} target="_blank" rel="noopener noreferrer"> direkte FLEXUS-Interview</a>{' '}
+                  liefert Kontext zu Entwicklung und Demo. Die <a href={officialUrls.steamQA} target="_blank" rel="noopener noreferrer">Fragerunde vom 2. Oktober</a> erläutert Koop und geplante Tests. Medienberichte helfen bei deutscher Terminologie,
                   ersetzen aber keine Produktbestätigung.
                 </p>
                 {isNewsOrDemo && <p>

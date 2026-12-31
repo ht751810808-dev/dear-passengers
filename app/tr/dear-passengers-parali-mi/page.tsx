@@ -12,7 +12,7 @@ const faqs = [
   { question: 'Dear Passengers paralı mı, demo ücretsiz olacak mı?', answer: 'Dear Passengers paralı mı bilgisi ile demo koşulları ayrıdır. Demo planlandı, ancak erişim ve ücret açıklanmadı.' },
   { question: 'Dear Passengers kaç TL olacak?', answer: 'Türkiye fiyatı yayımlanmadı. Resmî bir temel tutar olmadan kur çevrimi yapmak güvenilir sonuç vermez.' },
   { question: 'Dear Passengers için ön sipariş var mı?', answer: 'Hayır. Steam’de ön sipariş, paket, sürüm veya ödeme alanı bulunmuyor.' },
-  { question: 'Free to Play etiketi oyunun ücretsiz olduğunu kanıtlar mı?', answer: 'Hayır. Steam bunu popüler kullanıcı etiketi olarak gösteriyor; satın alma alanında ücretsiz lisans yer almıyor.' },
+  { question: 'Free to Play etiketi oyunun ücretsiz olduğunu kanıtlar mı?', answer: 'Hayır. Etiketi oyuncular önerebilir. Ücretsiz erişim için yayıncının duyurusunu veya Steam’deki lisans koşullarını bekleyin.' },
 ];
 
 export const metadata: Metadata = {
@@ -26,7 +26,7 @@ export const metadata: Metadata = {
 const articleSchema = {
   '@context': 'https://schema.org', '@type': 'Article', inLanguage: 'tr-TR', headline: 'Dear Passengers Paralı mı? Fiyat ve Ücretsiz Durumu',
   description: 'Dear Passengers iş modeli, Türkiye fiyatı, Free to Play etiketi, sürümler ve ön sipariş için kaynaklı durum rehberi.',
-  mainEntityOfPage: PAGE_URL, datePublished: '2026-09-07', dateModified: '2026-12-27',
+  mainEntityOfPage: PAGE_URL, datePublished: '2026-09-07', dateModified: '2026-12-31',
   author: { '@type': 'Organization', name: 'DearPassengers.net Türkçe Editörleri', url: 'https://dearpassengers.net/tr/hakkimizda/' },
   publisher: { '@type': 'Organization', name: 'DearPassengers.net', url: 'https://dearpassengers.net/', logo: { '@type': 'ImageObject', url: 'https://dearpassengers.net/images/logo.png' } },
   image: 'https://dearpassengers.net/images/og-image.png', citation: [STEAM_URL, COMMUNITY_URL],
@@ -47,13 +47,13 @@ export default function TurkishPricePage() {
       locale="tr" languageHref="/dear-passengers-price/" eyebrow="FİYAT · RESMÎ MAĞAZA ALANLARI"
       h1="Dear Passengers paralı mı? Fiyat ve ücretsiz durumu"
       intro={<><strong>Dear Passengers paralı mı sorusunun yanıtı henüz bilinmiyor.</strong> Steam fiyat, ücretsiz lisans veya satın alma düğmesi göstermiyor. Dear Passengers paralı mı kontrolü, kullanıcı etiketini resmî iş modelinden ayırır.</>}
-      checked="27 Aralık 2026" note="Dear Passengers paralı mı yanıtı yalnız FLEXUS açıklaması veya yayıncı denetimindeki Steam satış alanı değiştiğinde güncellenir."
+      checked="31 Aralık 2026" note="Dear Passengers paralı mı yanıtı yalnız FLEXUS açıklaması veya yayıncı denetimindeki Steam satış alanı değiştiğinde güncellenir."
       breadcrumbHome="Dear Passengers" homeHref="/tr/" homeHrefLang="tr" breadcrumbParent="Çıkış tarihi" parentHref="/tr/dear-passengers-cikis-tarihi/" parentHrefLang="tr" pageLabel="Fiyat"
       meta={['Yayımlanma: 7 Eylül 2026', 'Türkiye fiyatı: bilinmiyor', 'Erişim: istek listesi']} tocLabel="FİYAT KONTROLÜ"
       statusHeading="Türkiye için güncel mağaza durumu" statusHeaders={['Alan', 'Durum', 'Kanıt']} statusRows={[
         { label: 'Steam fiyatı', status: 'Yayımlanmadı', evidence: 'Satın alma alanı yok' },
         { label: 'Ücretli model', status: 'Doğrulanmadı', evidence: 'FLEXUS açıklaması yok' },
-        { label: 'Free to Play', status: 'Doğrulanmadı', evidence: 'Yalnız kullanıcı etiketi' },
+        { label: 'Free to Play', status: 'Doğrulanmadı', evidence: 'Ücretsiz lisans yok' },
         { label: 'Türkiye tutarı', status: 'Yayımlanmadı', evidence: 'Etkin paket yok' },
       ]}
       confirmedLabel="DOĞRULANDI" confirmedTitle="Steam kaydı" confirmed={['Steam App 4534960', 'FLEXUS geliştirici ve yayıncıdır', 'Planlanan çıkış: 2027’nin ilk çeyreği']}
@@ -64,7 +64,7 @@ export default function TurkishPricePage() {
           <>FLEXUS fiyatın benzer oyunların pazar düzeyine yakın olacağını belirtti, fakat rakam vermedi. Bu, Dear Passengers paralı mı sorusuna kesin ücret veya model sağlamaz.</>,
         ]},
         { id: 'etiket', kicker: 'KULLANICI ETİKETİ', heading: 'Dear Passengers paralı mı ve Steam kullanıcı etiketi', paragraphs: [
-          <>Free to Play, Steam’de popüler kullanıcı etiketi olarak görünüyor. Oyuncuların eklediği bu etiket, yayıncı denetimindeki fiyat alanından ayrıdır ve yalnız gözlem sayılır.</>,
+          <>Steam’de Free to Play etiketini görürseniz bunu oyuncuların da önerebildiğini unutmayın. Oyunun fiyatını yayıncı belirler. İstek listesine eklemek ücretsizdir.</>,
           <>Ücretsiz tam oyun için mağazada ücretsiz lisans veya FLEXUS duyurusu gerekir. Bunlar yokken Dear Passengers paralı mı sorusunu “ücretsiz” diye yanıtlamak doğru değildir.</>,
         ]},
         { id: 'turkiye', kicker: 'TÜRKİYE FİYATI', heading: 'Türkiye fiyatı kaç TL olacak?', paragraphs: [
@@ -84,7 +84,7 @@ export default function TurkishPricePage() {
         { href: '/tr/dear-passengers-steam/', label: 'Steam kimliği', hrefLang: 'tr' },
         { href: '/tr/dear-passengers-indir/', label: 'Güvenli indirme', hrefLang: 'tr' },
       ]}
-      steamLabel="Steam’de doğrula" parentLabel="Çıkış tarihine dön" heroAlt="An airliner in flight with the Dear Passengers crew and luggage tumbling from the cabin"
+      steamLabel="Steam’de doğrula" parentLabel="Çıkış tarihine dön" heroAlt="Dear Passengers ekibi ve bavullar uçuş sırasında kabinden dışarı savruluyor"
     />
   </>;
 }

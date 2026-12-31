@@ -30,6 +30,8 @@ export const metadata: Metadata = {
       cs: '/cs/dear-passengers-datum-vydani/',
       it: '/it/dear-passengers-data-di-uscita/',
       fr: '/fr/dear-passengers-date-de-sortie/',
+      ja: '/ja/dear-passengers-release-date/',
+      ko: '/ko/dear-passengers-release-date/',
       'zh-CN': '/zh-cn/dear-passengers-release-date/',
       'x-default': '/dear-passengers-release-date/',
     },
@@ -157,7 +159,7 @@ export default function ItalianReleaseDatePage() {
               <div className="eyebrow"><span>●</span> USCITA PREVISTA · 1° TRIMESTRE 2027 · FONTI UFFICIALI</div>
               <h1>Dear Passengers:<br /><em>uscita prevista nel primo trimestre 2027</em></h1>
               <p>
-                <strong>Steam ha spostato la previsione di uscita di Dear Passengers dal 2026 al primo trimestre del 2027.</strong>
+                <strong>Steam ha spostato la previsione di uscita di Dear Passengers dal 2026 al primo trimestre del 2027.</strong>{' '}
                 Il gioco è in arrivo su PC Windows. FLEXUS non ha ancora comunicato una data precisa, il prezzo in euro
                 o il giorno in cui sarà possibile scaricare una demo pubblica.
               </p>
@@ -325,7 +327,7 @@ export default function ItalianReleaseDatePage() {
                   <li><span>04</span><p>Non installare APK, launcher o archivi presentati come demo PC prima di una conferma ufficiale.</p></li>
                 </ol>
                 <p>
-                  La <Link href="/dear-passengers-demo/" hrefLang="en">pagina dedicata alla demo di Dear Passengers</Link>
+                  La <Link href="/dear-passengers-demo/" hrefLang="en">pagina dedicata alla demo di Dear Passengers</Link>{' '}
                   raccoglie in inglese le notizie sui test. Per il gioco completo FLEXUS ha confermato un massimo attuale
                   di quattro persone per partita online. Si può giocare anche in due e invitare gli amici con un codice.
                   Non sappiamo ancora quali modalità saranno disponibili in un’eventuale demo.
@@ -396,7 +398,7 @@ export default function ItalianReleaseDatePage() {
                 <span className="kicker">DOMANDE FREQUENTI</span>
                 <h2>Dear Passengers: uscita, prezzo e demo</h2>
                 <p>
-                  Le risposte seguenti riassumono lo stato verificato per chi cerca quando esce <strong>Dear Passengers</strong>
+                  Le risposte seguenti riassumono lo stato verificato per chi cerca quando esce <strong>Dear Passengers</strong>{' '}
                   in Italia. “Non annunciato” significa che manca una fonte affidabile, non che una funzione sia stata
                   cancellata o esclusa per sempre.
                 </p>

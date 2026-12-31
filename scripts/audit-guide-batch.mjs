@@ -6,6 +6,9 @@ import { fileURLToPath } from 'node:url';
 const out = fileURLToPath(new URL('../out', import.meta.url));
 const origin = 'https://dearpassengers.net';
 const pages = [
+  ['/fr/dear-passengers-ps5/', 'fr', 'dear passengers ps5'],
+  ['/ko/dear-passengers-release-date/', 'ko', 'dear passengers 출시일'],
+  ['/ja/dear-passengers-release-date/', 'ja', 'dear passengers 発売日'],
   ['/dear-passengers-roblox/', 'en', 'dear passengers roblox'],
   ['/fr/dear-passengers-date-de-sortie/', 'fr', 'dear passengers date de sortie'],
   ['/pt-br/dear-passengers-preco/', 'pt-BR', 'dear passengers preço'],
@@ -18,7 +21,7 @@ const entities = { amp: '&', lt: '<', gt: '>', quot: '"', apos: "'", nbsp: ' ' }
 const decode = value => value.replace(/&(#x[\da-f]+|#\d+|\w+);/gi, (match, key) =>
   key.startsWith('#') ? String.fromCodePoint(Number(key.slice(1).replace(/^x/i, '0x'))) : entities[key] ?? match);
 const normalize = value => (value ?? '').normalize('NFC').replace(/\s+/g, ' ').trim();
-const words = value => normalize(value).toLowerCase().match(/[\p{L}\p{N}]+(?:[’'._-][\p{L}\p{N}]+)*/gu) ?? [];
+const latinWords = value => normalize(value).toLowerCase().match(/[\p{L}\p{N}]+(?:[’'._-][\p{L}\p{N}]+)*/gu) ?? [];
 
 // Read the explicit tags emitted by React. Keep raw JSON-LD separate from the
 // content, in particular from the serialized duplicate text in Next's scripts.
@@ -71,7 +74,13 @@ function blocks(node) {
   return node.children.flatMap(blocks);
 }
 
-function stats(article, keyword, check) {
+function stats(article, keyword, check, lang) {
+  const range = { ja: [750, 1150], ko: [480, 800] }[lang];
+  const [min, max] = range ?? [1000, 2000];
+  const segmenter = range && new Intl.Segmenter(lang, { granularity: 'word' });
+  const words = segmenter
+    ? value => [...segmenter.segment(normalize(value).toLowerCase())].filter(t => t.isWordLike).map(t => t.segment)
+    : latinWords;
   const phrase = words(keyword);
   const matches = tokens => tokens.reduce((sum, word, i) =>
     sum + Number(word === phrase[0] && phrase.every((part, j) => part === tokens[i + j])), 0);
@@ -81,7 +90,7 @@ function stats(article, keyword, check) {
   const hits = segments.reduce((sum, segment) => sum + matches(segment), 0);
   const percent = n => total ? Number((100 * n / total).toFixed(3)) : 0;
   const covered = hits * phrase.length;
-  check(total >= 1000 && total <= 2000, 'Body outside 1000–2000 words');
+  check(total >= min && total <= max, 'Body outside ' + min + '–' + max + ' units');
   check(covered * 100 >= total * 3 && covered * 100 <= total * 5 && total > 0,
     'Coverage outside 3–5%, expected ' + Math.ceil(total * 3 / (100 * phrase.length)) + '–'
     + Math.floor(total * 5 / (100 * phrase.length)) + ' occurrences');
@@ -146,7 +155,7 @@ function audit(route, lang, keyword) {
   const byTag = tag => nodes.filter(n => n.tag === tag);
   const article = find(byId('main-content'), 'article')[0];
   check(article, 'Missing main article');
-  const { counts, contains } = stats(article, keyword, check);
+  const { counts, contains } = stats(article, keyword, check, lang);
   const titles = byTag('title');
   const descriptions = byTag('meta').filter(n => n.attr.name === 'description');
   const description = descriptions[0]?.attr.content;

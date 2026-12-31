@@ -113,7 +113,7 @@ const articleSchema = {
   description: 'A source-backed verification guide to the official Dear Passengers Steam record and current access state.',
   mainEntityOfPage: PAGE_URL,
   datePublished: '2026-08-20',
-  dateModified: '2026-12-27',
+  dateModified: '2026-12-31',
   inLanguage: 'en',
   author: {
     '@type': 'Organization',
@@ -184,8 +184,7 @@ export default function DearPassengersSteamPage() {
                   <p>
                     The official Dear Passengers Steam listing is app <strong>{game.steamAppId}</strong>, published by
                     FLEXUS for Windows PC. The game can be added to a Steam wishlist now, but there is no purchase, install, public
-                    demo, Playtest, price, or exact launch date. This independent desk explains every current store
-                    action without turning user tags or third-party downloads into official facts.
+                    demo, Playtest, price, or exact launch date. Compare the Dear Passengers Steam ID with the playable Bonkworks demo below.
                   </p>
                   <div className="hero-actions">
                     <a className="button" href={STEAM_URL} target="_blank" rel="noopener noreferrer">
@@ -213,7 +212,7 @@ export default function DearPassengersSteamPage() {
               <p>STORE CHECK</p>
               <a href="#answer">Direct answer</a>
               <a href="#identity">Official App ID</a>
-              <a href="#compare-games">Airline Chaos comparison</a>
+              <a href="#compare-games">Compare game IDs</a>
               <a href="#actions">Wishlist & access</a>
               <a href="#fields">Store fields</a>
               <a href="#labels">Official vs user labels</a>
@@ -225,7 +224,7 @@ export default function DearPassengersSteamPage() {
 
             <div className="article-prose prose">
               <EditorialNote
-                checked="December 27, 2026"
+                checked="December 31, 2026"
                 note="Check your Dear Passengers Steam link against the app number and studio below. Similar titles have separate release dates, prices and downloads."
               />
 
@@ -294,7 +293,7 @@ export default function DearPassengersSteamPage() {
               </section>
 
               <section id="compare-games">
-                <span className="kicker">TWO STORE RECORDS</span>
+                <span className="kicker">GAME AND DEMO IDS</span>
                 <h2>Dear Passengers Steam listings compared</h2>
                 <div className="status-grid">
                   <div className="fact-callout">
@@ -305,10 +304,21 @@ export default function DearPassengersSteamPage() {
                   <div className="fact-callout">
                     <span>FLYFISH</span>
                     <strong>Dear Passengers: Airline Chaos</strong>
-                    <p><a href="https://steamcommunity.com/app/5303060/">Steam app 5303060</a> has its own announcements. Its December 10 release news applies only to Airline Chaos.</p>
+                    <p><a href="https://steamcommunity.com/app/5303060/">Community hub 5303060</a>. The store page is gone.
+                      FLEXUS told <a href="https://outsidergaming.com/dear-passengers-copycat-steam/">Outsider Gaming</a> it had filed a trademark complaint.</p>
+                  </div>
+                  <div className="fact-callout">
+                    <span>Bonkworks</span>
+                    <strong>ALL PASSENGERS BUCKLE UP</strong>
+                    <p><a href="https://store.steampowered.com/app/5604610/">Steam app 5604610</a> lists January 12, 2027 for one to six players.</p>
+                  </div>
+                  <div className="fact-callout">
+                    <span>Bonkworks</span>
+                    <strong>ALL PASSENGERS BUCKLE UP Demo</strong>
+                    <p><a href="https://store.steampowered.com/app/5734740/">Playable demo 5734740</a> belongs to Bonkworks. The Dear Passengers Steam page has no demo button.</p>
                   </div>
                 </div>
-                <p>Before sharing a Dear Passengers Steam link, compare the number after /app/. A link containing /games/ on Roblox points to a different platform. <Link href="/dear-passengers-roblox/">Check the Roblox creator and place ID</Link>.</p>
+                <p>Check a Dear Passengers Steam URL by matching the number after /app/, or <Link href="/dear-passengers-roblox/#check">paste a Steam or Roblox link</Link> to identify the creator.</p>
               </section>
 
               <section id="actions">
@@ -375,7 +385,7 @@ export default function DearPassengersSteamPage() {
                 <p>
                   Dear Passengers Steam combines publisher-controlled fields with popular user-defined tags. Tags can
                   help discovery, but cannot confirm price, platform support, release timing, or a finished feature.
-                  The store shows a Free to Play user tag; FLEXUS has not confirmed that business model or a price.
+                  Even a Free to Play tag would be a player suggestion. FLEXUS has yet to announce a price.
                 </p>
                 <p>
                   For Dear Passengers Steam, the accurate wording is “price and business model not announced.” The Dear
@@ -421,8 +431,8 @@ export default function DearPassengersSteamPage() {
                   A screenshot, wishlist milestone, or community request does not change those fields.
                 </p>
                 <p>
-                  The <a href="https://store.steampowered.com/news/app/4534960/">Dear Passengers Steam news hub</a>{' '}
-                  includes the October 2 Q&amp;A on closed tests and an October 30 Halloween greeting.
+                  The <a href={officialUrls.steamNews}>Dear Passengers Steam news hub</a>{' '}
+                  includes the <a href={officialUrls.steamQA}>October 2 Q&amp;A</a> on closed tests and an October 30 Halloween greeting.
                   The <Link href="/dear-passengers-news">news timeline</Link> also tracks changes to the store listing.
                 </p>
                 <p>
@@ -442,7 +452,7 @@ export default function DearPassengersSteamPage() {
                 <span className="kicker">PASSENGER QUESTIONS</span>
                 <h2>Dear Passengers Steam FAQ</h2>
                 <p>
-                  These answers reflect the live store and official news checked December 27, 2026. They describe the
+                  These answers reflect the live store and official news checked December 31, 2026. They describe the
                   FLEXUS Windows product, not a similarly named mobile app, VR listing, fan page, or unofficial file.
                 </p>
                 <FAQ items={faqs} />

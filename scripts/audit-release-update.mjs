@@ -28,12 +28,17 @@ function group(route, minimum) {
   return translations;
 }
 
-const releases = group('/dear-passengers-release-date/', 12);
+const releases = group('/dear-passengers-release-date/', 14);
 const homes = group('/', 10);
 const news = group('/dear-passengers-news/', 7);
 const players = group('/dear-passengers-player-count/', 10);
 const demos = group('/dear-passengers-demo/', 9);
 const llms = read('out/llms.txt');
+const ps5Guides = group('/dear-passengers-ps5/', 7);
+if (ps5Guides.get('fr') !== '/fr/dear-passengers-ps5/' ||
+    !llms.includes('https://dearpassengers.net/fr/dear-passengers-ps5/')) {
+  errors.push('French PS5 guide missing from the PS5 translations or llms.txt');
+}
 const release = facts['release.window'].value;
 const ranking = facts['interest.topWishlistsSnapshot'];
 if (release !== 'Q1 2027' || facts['release.exactDate'].value !== null ||
@@ -42,7 +47,7 @@ if (release !== 'Q1 2027' || facts['release.exactDate'].value !== null ||
   errors.push('Release facts changed. Review the matching translations and update this audit.');
 }
 
-const quarter = /Q1|الربع الأول|první čtvrtletí|erste[sn]? Quartal|primer trimestre|janvier et mars|primo trimestre|ပထမသုံးလပတ်|primeiro trimestre|первый квартал|ilk çeyre|第一季度/i;
+const quarter = /Q1|الربع الأول|první čtvrtletí|erste[sn]? Quartal|primer trimestre|janvier et mars|primo trimestre|ပထမသုံးလပတ်|primeiro trimestre|первый квартал|ilk çeyre|第一季度|第1四半期|1\s*분기/i;
 for (const route of releases.values()) {
   const lead = pages.get(route).body.slice(0, 650);
   if (!/2027|၂၀၂၇|٢٠٢٧/.test(lead) || !quarter.test(lead)) errors.push(route + ' release window');
@@ -62,8 +67,8 @@ for (const route of demos.values()) {
 // Use a country's release guide when it has no dedicated home page.
 const landing = [...releases].map(([lang, route]) => homes.get(lang) ?? route);
 const reports = new Set([...landing, ...news.values(), '/dear-passengers-steam/', '/zh-cn/dear-passengers-steam/']);
-const total = /3 million|300 万|3 ملايين|3 သန်း|3 миллион|3 milion|drei Millionen|tres millones|três milhões|üç milyon/i;
-const second = /No\. 2|第 2|المركز الثاني|2\. místě|Platz 2|segundo puesto|deuxième place|secondo posto|အဆင့် 2|2º lugar|2-е место|ikinci sıra/i;
+const total = /3 million|300\s*[万만]|3 ملايين|3 သန်း|3 миллион|3 milion|drei Millionen|tres millones|três milhões|üç milyon/i;
+const second = /No\. 2|第 2|2\s*[位위]|المركز الثاني|2\. místě|Platz 2|segundo puesto|deuxième place|secondo posto|အဆင့် 2|2º lugar|2-е место|ikinci sıra/i;
 for (const route of reports) {
   const { body, links } = pages.get(route);
   if (!total.test(body) || !second.test(body) || !/27.{0,17}2026|2026.{0,16}27|December 27, 2026/.test(body)) {

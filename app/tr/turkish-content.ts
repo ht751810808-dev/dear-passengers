@@ -97,10 +97,10 @@ export const turkishGuides: TurkishGuide[] = [
     ], related: ['dear-passengers-oynanis', 'dear-passengers-rolleri', 'dear-passengers-demo', 'dear-passengers-cikis-tarihi'],
   },
   {
-    slug: 'dear-passengers-cikis-tarihi', englishPath: '/dear-passengers-release-date/', germanPath: '/de/dear-passengers-release/', arabicPath: '/ar/dear-passengers-release/', chinesePath: '/zh-cn/dear-passengers-release-date/',
+    modifiedDate: '2026-12-31', verifiedDate: '31 Aralık 2026', slug: 'dear-passengers-cikis-tarihi', englishPath: '/dear-passengers-release-date/', germanPath: '/de/dear-passengers-release/', arabicPath: '/ar/dear-passengers-release/', chinesePath: '/zh-cn/dear-passengers-release-date/',
     keyword: 'Dear Passengers çıkış tarihi', title: 'Dear Passengers Çıkış Tarihi: Ne Zaman Çıkacak?',
     description: 'Dear Passengers çıkış tarihi için güncel resmî durum: 2027’nin ilk çeyreği, Windows platformu, Türkiye saati, fiyat ve konsol sorularındaki bilinmeyenler.',
-    eyebrow: 'ÇIKIŞ TAKİBİ · 27 ARALIK 2026', h1: 'Dear Passengers çıkış tarihi: oyun ne zaman çıkacak?',
+    eyebrow: 'ÇIKIŞ TAKİBİ · 31 ARALIK 2026', h1: 'Dear Passengers çıkış tarihi: oyun ne zaman çıkacak?',
     intro: 'Steam’deki çıkış hedefi 2026’dan 2027’nin ilk çeyreğine alındı. Bu dönem ocak, şubat ve mart aylarını kapsıyor. Dear Passengers henüz satışa çıkmadı.',
     answer: 'Dear Passengers’ın Windows PC sürümünün 2027’nin ilk çeyreğinde Steam’de çıkması planlanıyor. Kesin gün, Türkiye saati ve fiyat açıklanmadı. Konsol ve mobil sürümler henüz duyurulmadı.',
     note: 'Tarih yalnızca resmî Steam alanı veya açık FLEXUS duyurusuyla güncellenir. Mağaza dışı veri tabanlarının 31 Aralık gibi yıl sonu değerleri genellikle yer tutucudur.',
@@ -108,8 +108,8 @@ export const turkishGuides: TurkishGuide[] = [
     confirmed: ['2027’nin ilk çeyreği', 'Windows PC ve Steam', 'FLEXUS geliştirici ve yayıncı', 'Türkçe arayüz desteği'], unknown: ['Kesin ay, gün ve saat', 'Türkiye fiyatı', 'Konsol ve mobil sürümler', 'Early Access olup olmayacağı'],
     sections: [
       { id: 'tarih', kicker: 'GÜNCEL TARİH', heading: 'Dear Passengers ne zaman çıkacak?', paragraphs: [
-        '27 Aralık 2026’da kontrol ettiğimiz Steam sayfasında 2027’nin ilk çeyreği yazıyor. Bu tarih mağazayı kontrol ettiğimiz gündür. FLEXUS’un planı tam olarak hangi gün değiştirdiği henüz doğrulanmadı.',
-        'Ocak ile mart arasındaki ayların tümü bu aralığa giriyor. 1 Ocak veya 31 Mart için duyurulmuş bir çıkış yok. Bir saat açıklanmadığı için Türkiye’deki açılış saati de hesaplanamıyor.'
+        '27 Aralık 2026’da Steam’de gördüğümüz 2027’nin ilk çeyreği hedefi, 31 Aralık’taki kontrolümüzde de aynıydı. FLEXUS’un planı tam olarak hangi gün değiştirdiği henüz doğrulanmadı.',
+        '12 Ocak 2027 tarihi Bonkworks’ün [[https://store.steampowered.com/app/5604610/|ALL PASSENGERS BUCKLE UP]] oyunu için geçerli. Dear Passengers için henüz kesin bir tarih yok. 1 Ocak veya 31 Mart için duyurulmuş bir çıkış yok. Bir saat açıklanmadığı için Türkiye’deki açılış saati de hesaplanamıyor.'
       ]},
       { id: 'platformlar', kicker: 'PLATFORMLAR', heading: 'Dear Passengers hangi platformlara çıkacak?', paragraphs: [
         'Windows PC üzerinden Steam şu anda onaylanan tek platform. Sistem gereksinimleri de Windows 10 64-bit ile başlıyor. Dear Passengers için PS5, Xbox Series, Nintendo Switch, macOS, Linux, Android veya iOS mağaza kaydı bulunmuyor. Başka platforma ilgi duyulması, resmî port duyurusu değildir.',
@@ -117,7 +117,7 @@ export const turkishGuides: TurkishGuide[] = [
       ]},
       { id: 'fiyat', kicker: 'TÜRKİYE FİYATI', heading: 'Dear Passengers kaç TL olacak?', paragraphs: [
         'FLEXUS fiyat açıklamadı ve Steam’de satın alma düğmesi yok. [[/tr/dear-passengers-parali-mi/|Dear Passengers paralı mı rehberi]], kullanıcı etiketini resmî iş modelinden ayırır; Türkiye tutarını, sürümleri ve indirimleri yalnız mağaza alanı açıldığında kaydeder.',
-        'Bu çıkış sayfası zamanlamayı sahiplenir. Steam Türkiye fiyatı, ücretsiz ya da ücretli model ve paket ayrıntıları ayrı ticari durum sayfasında tutulur; böylece aynı yanıt iki sayfada büyütülmez.'
+        'Steam’de istek listenize eklemek ücretsizdir. Bu işlem size bir oyun kopyası ya da kapalı teste katılma hakkı vermez.'
       ]},
       { id: 'demo', kicker: 'ÇIKIŞ ÖNCESİ ERİŞİM', heading: 'Demo veya erken erişim ne zaman gelecek?', paragraphs: [
         'Geliştirici daha önce Gamescom sürümünden ve halka açık demo planından söz etmişti. FLEXUS, 2 Ekim’de kapalı test planını da paylaştı ve resmî Discord kanalının takip edilmesini önerdi. Steam’de henüz demo indirme veya Playtest başvuru düğmesi yok.',

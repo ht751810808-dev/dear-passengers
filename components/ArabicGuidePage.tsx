@@ -1,3 +1,4 @@
+import { officialUrls } from '@/lib/game-facts';
 import Image from 'next/image';
 import Link from 'next/link';
 import type { ArabicGuide } from '@/app/ar/arabic-content';
@@ -77,7 +78,7 @@ export default function ArabicGuidePage({
 
   return <>
     <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(articleSchema) }} />
-    <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(breadcrumbSchema) }} />
+    {guide.slug && <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(breadcrumbSchema) }} />}
     <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(faqSchema) }} />
     <Header locale="ar" languageHref={guide.englishPath} />
     <main id="main-content" lang="ar" dir="rtl" className="arabic-content">
@@ -131,7 +132,7 @@ export default function ArabicGuidePage({
               <p>DearPassengers.net موقع مستقل غير تابع إلى FLEXUS أو Valve أو Steam. الصور الرسمية مستخدمة في سياق تحريري وتبقى حقوقها لأصحابها. يمكن إرسال رابط تصحيح عبر <Link href="/ar/contact/">صفحة التواصل العربية</Link>، ويُراجع قبل تغيير الحالة.</p>
             </section>
             <section id="faq"><span className="kicker">أسئلة شائعة</span><h2>أسئلة عن {guide.keyword}</h2><p>إجابات مباشرة بصياغة عربية، مع ترك المعلومات الغائبة مفتوحة بدلاً من ملئها بالتخمين.</p><FAQ items={guide.faqs} /></section>
-            <section id="sources"><span className="kicker">المصادر الأولى</span><h2>تحقق من البيانات الأصلية</h2><p>راجع <a href={STEAM_URL} target="_blank" rel="noopener noreferrer">صفحة Dear Passengers الرسمية على Steam</a> للمنصة واللغات والأنماط والمتطلبات، و<a href={FLEXUS_INTERVIEW} target="_blank" rel="noopener noreferrer">مقابلة FLEXUS المباشرة</a> لسياق الإصدار والديمو. وتوضح <a href={STEAM_NEWS_URL} target="_blank" rel="noopener noreferrer">إجابات FLEXUS على Steam في 2 أكتوبر</a> عدد اللاعبين وخطط الاختبارات المغلقة.</p>{['dear-passengers-news', 'dear-passengers-demo'].includes(guide.slug) && <p>راجع أيضاً <a href={STEAM_NEWS_URL} target="_blank" rel="noopener noreferrer">سجل أخبار Dear Passengers على Steam</a> لتاريخ آخر منشور، و<a href={GAMES_FROM_UKRAINE_URL} target="_blank" rel="noopener noreferrer">Games From Ukraine</a> لسياق مشاركة FLEXUS في Gamescom.</p>}</section>
+            <section id="sources"><span className="kicker">المصادر الأولى</span><h2>تحقق من البيانات الأصلية</h2><p>راجع <a href={STEAM_URL} target="_blank" rel="noopener noreferrer">صفحة Dear Passengers الرسمية على Steam</a> للمنصة واللغات والأنماط والمتطلبات، و<a href={FLEXUS_INTERVIEW} target="_blank" rel="noopener noreferrer">مقابلة FLEXUS المباشرة</a> لسياق الإصدار والديمو. وتوضح <a href={officialUrls.steamQA} target="_blank" rel="noopener noreferrer">إجابات FLEXUS على Steam في 2 أكتوبر</a> عدد اللاعبين وخطط الاختبارات المغلقة.</p>{['dear-passengers-news', 'dear-passengers-demo'].includes(guide.slug) && <p>راجع أيضاً <a href={STEAM_NEWS_URL} target="_blank" rel="noopener noreferrer">سجل أخبار Dear Passengers على Steam</a> لتاريخ آخر منشور، و<a href={GAMES_FROM_UKRAINE_URL} target="_blank" rel="noopener noreferrer">Games From Ukraine</a> لسياق مشاركة FLEXUS في Gamescom.</p>}</section>
             <section className="related-guide"><span className="kicker">الدليل العربي</span><h2>موضوعات مرتبطة</h2><p>هذه الصفحات تشكل مجموعة عربية مترابطة، ولكل منها سؤال مستقل ومصدر واضح.</p><div className="related-actions"><Link className="button" href="/ar/">الصفحة العربية الرئيسية →</Link>{guide.related.map((slug) => <Link className="button button-ghost" href={`/ar/${slug}/`} key={slug}>{labels[slug] || slug} →</Link>)}</div></section>
           </div>
         </div>

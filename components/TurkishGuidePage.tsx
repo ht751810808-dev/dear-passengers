@@ -1,3 +1,4 @@
+import { officialUrls } from '@/lib/game-facts';
 import Image from 'next/image';
 import Link from 'next/link';
 import type { TurkishGuide } from '@/app/tr/turkish-content';
@@ -76,7 +77,7 @@ export default function TurkishGuidePage({
 
   return <>
     <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(articleSchema) }} />
-    <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(breadcrumbSchema) }} />
+    {guide.slug && <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(breadcrumbSchema) }} />}
     <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(faqSchema) }} />
     <Header locale="tr" languageHref={guide.englishPath} />
     <main id="main-content" lang="tr" className="turkish-content">
@@ -135,7 +136,7 @@ export default function TurkishGuidePage({
               <p><RichText text="DearPassengers.net, FLEXUS, Valve veya Steam ile bağlantılı olmayan bağımsız bir rehberdir. Resmî görseller editoryal bağlamda kullanılır ve hakları sahiplerine aittir. Bir düzeltme, kaynak bağlantısıyla birlikte [[/tr/iletisim/|Türkçe iletişim sayfasından]] gönderilebilir; ortak bir gerçek değiştiğinde ilgili tüm dil sürümleri birlikte incelenir." /></p>
             </section>
             <section id="sss"><span className="kicker">SIK SORULAN SORULAR</span><h2>{guide.keyword} hakkında sorular</h2><p>Yanıtlar Türkiye’de kullanılan doğal oyun terimlerine göre yazıldı. Açıklanmayan bilgi, arama sonucunu doldurmak için tahmin edilmedi.</p><FAQ items={guide.faqs} /></section>
-            <section id="kaynaklar"><span className="kicker">BİRİNCİL KAYNAKLAR</span><h2>Bilgiyi kaynağından kontrol edin</h2><p><a href={STEAM_URL} target="_blank" rel="noopener noreferrer">Dear Passengers Türkçe Steam sayfası</a> platform, mod, Türkçe arayüz ve minimum gereksinimleri gösterir. <a href={FLEXUS_INTERVIEW} target="_blank" rel="noopener noreferrer">Doğrudan FLEXUS röportajı</a> demo ve geliştirme hedeflerine bağlam sağlar. <a href={STEAM_NEWS_URL} target="_blank" rel="noopener noreferrer">FLEXUS’un 2 Ekim tarihli soru-cevap yazısı</a> dört kişilik çevrimiçi oyun sınırını ve kapalı test planını açıklıyor.</p>{isNewsOrDemo && <p>Güncel durum için ayrıca <a href={STEAM_NEWS_URL} target="_blank" rel="noopener noreferrer">resmî Steam haber akışı</a> ve <a href={GAMESCOM_PARTICIPATION_URL} target="_blank" rel="noopener noreferrer">Games From Ukraine katılımcı bilgisi</a> kontrol edilir. Etkinlik kaynağı FLEXUS katılımını doğrular; Dear Passengers derlemesinin halka açık gösterimini doğrulamaz.</p>}</section>
+            <section id="kaynaklar"><span className="kicker">BİRİNCİL KAYNAKLAR</span><h2>Bilgiyi kaynağından kontrol edin</h2><p><a href={STEAM_URL} target="_blank" rel="noopener noreferrer">Dear Passengers Türkçe Steam sayfası</a> platform, mod, Türkçe arayüz ve minimum gereksinimleri gösterir. <a href={FLEXUS_INTERVIEW} target="_blank" rel="noopener noreferrer">Doğrudan FLEXUS röportajı</a> demo ve geliştirme hedeflerine bağlam sağlar. <a href={officialUrls.steamQA} target="_blank" rel="noopener noreferrer">FLEXUS’un 2 Ekim tarihli soru-cevap yazısı</a> dört kişilik çevrimiçi oyun sınırını ve kapalı test planını açıklıyor.</p>{isNewsOrDemo && <p>Güncel durum için ayrıca <a href={STEAM_NEWS_URL} target="_blank" rel="noopener noreferrer">resmî Steam haber akışı</a> ve <a href={GAMESCOM_PARTICIPATION_URL} target="_blank" rel="noopener noreferrer">Games From Ukraine katılımcı bilgisi</a> kontrol edilir. Etkinlik kaynağı FLEXUS katılımını doğrular; Dear Passengers derlemesinin halka açık gösterimini doğrulamaz.</p>}</section>
             <section className="related-guide"><span className="kicker">TÜRKÇE REHBER</span><h2>İlgili Dear Passengers konuları</h2><p>Her sayfa bağımsız bir soruya yanıt verir; bağlamsal bağlantılar aynı anahtar kelimenin birden fazla URL tarafından hedeflenmesini önler.</p><div className="related-actions"><Link className="button" href="/tr/">Türkçe ana sayfa →</Link>{guide.related.map((slug) => <Link className="button button-ghost" href={`/tr/${slug}/`} key={slug}>{labels[slug] || slug} →</Link>)}</div></section>
           </div>
         </div>

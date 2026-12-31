@@ -1,3 +1,4 @@
+import { officialUrls } from '@/lib/game-facts';
 import Image from 'next/image';
 import Link from 'next/link';
 import type { SpanishGuide } from '@/app/es/spanish-content';
@@ -7,7 +8,6 @@ import Footer from '@/components/Footer';
 import Header from '@/components/Header';
 
 const STEAM_URL = 'https://store.steampowered.com/app/4534960/Dear_Passengers/?l=spanish';
-const STEAM_NEWS_URL = 'https://steamcommunity.com/app/4534960/allnews/';
 const FLEXUS_INTERVIEW = 'https://gamedev.dou.ua/articles/dear-passengers-interview/';
 const GAMESCOM_PARTICIPATION_URL = 'https://www.ggconference.com/en/conference/games-from-ukraine-2026/participants/';
 
@@ -65,7 +65,7 @@ export default function SpanishGuidePage({ guide, canonicalPath }: { guide: Span
 
   return <>
     <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(articleSchema) }} />
-    <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(breadcrumbSchema) }} />
+    {guide.slug && <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(breadcrumbSchema) }} />}
     <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(faqSchema) }} />
     <Header locale="es" languageHref={guide.englishPath} />
     <main id="main-content" lang="es" className="spanish-content">
@@ -85,7 +85,7 @@ export default function SpanishGuidePage({ guide, canonicalPath }: { guide: Span
           <aside className="article-toc" aria-label="Contenido de la guía">
             <p>EN ESTA GUÍA</p><a href="#respuesta">Respuesta rápida</a>
             {guide.sections.map((section) => <a href={`#${section.id}`} key={section.id}>{section.heading}</a>)}
-            <a href="#busqueda-espanol">Contexto de búsqueda</a><a href="#preguntas">Preguntas frecuentes</a>
+            <a href="#busqueda-espanol">{guide.slug ? 'Contexto de búsqueda' : 'Cómo reconocer el juego'}</a><a href="#preguntas">Preguntas frecuentes</a>
             <a className="toc-cta" href={STEAM_URL} target="_blank" rel="noopener noreferrer">Añadir a la lista de deseados</a>
           </aside>
           <div className="article-prose prose">
@@ -114,7 +114,8 @@ export default function SpanishGuidePage({ guide, canonicalPath }: { guide: Span
               )}
             </section>)}
             <section id="busqueda-espanol">
-              <span className="kicker">CONTEXTO DE BÚSQUEDA EN ESPAÑOL</span><h2>¿Por qué usamos “{guide.keyword}”?</h2>
+              <span className="kicker">{guide.slug ? 'CONTEXTO DE BÚSQUEDA EN ESPAÑOL' : 'STEAM'}</span>
+              <h2>{guide.slug ? '¿Por qué usamos “' + guide.keyword + '”?' : '¿Cómo reconocer el juego de FLEXUS?'}</h2>
               {guide.localContext.map((paragraph) => <p key={paragraph}><RichText text={paragraph} /></p>)}
             </section>
             <section id="verificacion">
@@ -132,7 +133,7 @@ export default function SpanishGuidePage({ guide, canonicalPath }: { guide: Span
                 {guide.englishPath !== '/dear-passengers-release-date/' && <> Steam sitúa el <Link href="/es/dear-passengers-fecha-de-lanzamiento/">lanzamiento en el primer trimestre de 2027</Link>.</>}
               </p>
               <p>
-                Las <a href={STEAM_NEWS_URL} target="_blank" rel="noopener noreferrer">respuestas de FLEXUS del 2 de octubre</a> detallan la capacidad de las salas y los planes de pruebas cerradas.
+                Las <a href={officialUrls.steamQA} target="_blank" rel="noopener noreferrer">respuestas de FLEXUS del 2 de octubre</a> detallan la capacidad de las salas y los planes de pruebas cerradas.
                 La <a href={FLEXUS_INTERVIEW} target="_blank" rel="noopener noreferrer">entrevista de julio con FLEXUS</a> aporta contexto sobre los planes iniciales de la demo.
               </p>
               {isNewsOrDemo && <p>La lista de <a href={GAMESCOM_PARTICIPATION_URL} target="_blank" rel="noopener noreferrer">participantes de Games From Ukraine</a> confirma la presencia del estudio en Gamescom. No aclara si el público pudo probar el juego.</p>}

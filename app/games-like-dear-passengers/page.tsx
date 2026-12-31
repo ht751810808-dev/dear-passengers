@@ -8,6 +8,9 @@ import Header from '@/components/Header';
 import SourceLedger from '@/components/SourceLedger';
 
 const STEAM_URL = 'https://store.steampowered.com/app/4534960/Dear_Passengers/';
+const FLEXUS_QA_URL = 'https://store.steampowered.com/news/app/4534960/view/675133527946167235';
+const BUCKLE_UP_URL = 'https://store.steampowered.com/app/5604610/';
+const BUCKLE_UP_DEMO_URL = 'https://store.steampowered.com/app/5734740/';
 const PEAK_URL = 'https://store.steampowered.com/app/3527290/PEAK/';
 const REPO_URL = 'https://store.steampowered.com/app/3241660/REPO/';
 const LETHAL_URL = 'https://store.steampowered.com/app/1966720/Lethal_Company/';
@@ -21,7 +24,7 @@ const PAGE_URL = 'https://dearpassengers.net/games-like-dear-passengers/';
 export const metadata: Metadata = {
   title: { absolute: 'Games Like Dear Passengers: 8 Co-op Games Compared' },
   description:
-    'Compare eight games like Dear Passengers across teamwork, physics, service pressure, horror, flying, and social chaos while waiting for the Q1 2027 release.',
+    'Compare eight games like Dear Passengers by crew roles, physics and teamwork. Want an airplane demo on Steam? Check what Bonkworks offers for 1–6 players.',
   alternates: { canonical: '/games-like-dear-passengers/', languages: { en: '/games-like-dear-passengers/', ar: '/ar/games-like-dear-passengers/', de: '/de/spiele-wie-dear-passengers/', tr: '/tr/dear-passengers-benzeri-oyunlar/', 'pt-BR': '/pt-br/jogos-parecidos-com-dear-passengers/', es: '/es/juegos-parecidos-a-dear-passengers/', 'my-MM': '/my/games-like-dear-passengers/', 'x-default': '/games-like-dear-passengers/' } },
   openGraph: {
     title: 'Games Like Dear Passengers: Co-op Physics and Crew Games',
@@ -48,9 +51,14 @@ export const metadata: Metadata = {
 
 const faqs: FaqItem[] = [
   {
-    question: 'What is the closest game to Dear Passengers?',
+    question: 'Which released game is closest to Dear Passengers?',
     answer:
       'Spacelines from the Far Out is the closest thematic match because it also turns airline service into cooperative pressure. PEAK, R.E.P.O., and Human Fall Flat are closer to the physics-driven social chaos visible in Dear Passengers. No released game duplicates its exact cockpit, cabin, passenger, cargo, and weather combination.',
+  },
+  {
+    question: 'Is All Passengers Buckle Up the Dear Passengers demo?',
+    answer:
+      'No. Bonkworks publishes All Passengers Buckle Up and its playable demo, Steam app 5734740. The FLEXUS game uses app 4534960. As of December 31, Steam offered no public demo for that game.',
   },
   {
     question: 'What are the best physics games like Dear Passengers?',
@@ -83,10 +91,10 @@ const articleSchema = {
   '@context': 'https://schema.org',
   '@type': 'Article',
   headline: 'Games Like Dear Passengers: Eight Co-op Physics and Crew Games',
-  description: 'A source-led comparison of eight cooperative games to play while waiting for Dear Passengers.',
+  description: 'Compare eight released co-op games and check which airline game has a playable demo on Steam.',
   mainEntityOfPage: PAGE_URL,
   datePublished: '2026-07-20',
-  dateModified: '2026-12-27',
+  dateModified: '2026-12-31',
   author: {
     '@type': 'Organization',
     name: 'DearPassengers.net Editorial Team',
@@ -99,6 +107,7 @@ const articleSchema = {
     logo: { '@type': 'ImageObject', url: 'https://dearpassengers.net/images/logo.png' },
   },
   image: 'https://dearpassengers.net/images/og-image.png',
+  citation: [STEAM_URL, FLEXUS_QA_URL, BUCKLE_UP_URL, BUCKLE_UP_DEMO_URL],
 };
 
 const itemListSchema = {
@@ -185,6 +194,7 @@ export default function GamesLikePage() {
             <aside className="article-toc">
               <p>CONNECTION BOARD</p>
               <a href="#answer">Quick picks</a>
+              <a href="#airplane-demo">Playable airplane demo</a>
               <a href="#method">How we compare</a>
               <a href="#table">Comparison table</a>
               <a href="#intent-map">Similarity map</a>
@@ -197,7 +207,7 @@ export default function GamesLikePage() {
             </aside>
 
             <div className="article-prose prose">
-              <EditorialNote checked="December 27, 2026" note="This is an editorial comparison, not a claim that another developer copied Dear Passengers or that every listed game has identical features. Prices, discounts, platforms, player limits, and store features can change; use each linked Steam page for current purchasing information." />
+              <EditorialNote checked="December 31, 2026" note="This is an editorial comparison, not a claim that another developer copied Dear Passengers or that every listed game has identical features. Prices, discounts, platforms, player limits, and store features can change; use each linked Steam page for current purchasing information." />
 
               <section id="answer">
                 <span className="kicker">THE SHORTLIST</span>
@@ -214,7 +224,7 @@ export default function GamesLikePage() {
                   Dear Passengers is still unreleased, so this list compares its official premise rather than a final
                   review build. Steam confirms single-player and online co-op, a pilot working alongside cabin crew,
                   passenger and cargo choices, service work, dynamic weather, turbulence, air pockets, and physical
-                  emergencies. The October 2 developer Q&A identifies four players as the current maximum, references proximity
+                  emergencies. The <a href={FLEXUS_QA_URL}>October 2 developer Q&amp;A</a> identifies four players as the current maximum, references proximity
                   chat, and confirms progression between flights. Exact controls and route structure remain unspecified.
                 </p>
                 <p>
@@ -227,6 +237,29 @@ export default function GamesLikePage() {
                   If flying, shared cockpits, and vehicle stations matter more than general physics comedy, continue to
                   the dedicated <Link href="/co-op-flight-games">co-op flight games guide</Link>. It compares airline,
                   aircraft, rescue, and spaceship crew experiences without replacing this broader alternatives list.
+                </p>
+              </section>
+
+              <section id="airplane-demo">
+                <span className="kicker">PLAYABLE BEFORE RELEASE</span>
+                <h2>Which airplane co-op game has a demo on Steam?</h2>
+                <p>
+                  If you want to try an airplane “friendslop” game tonight, Bonkworks has a playable{' '}
+                  <a href={BUCKLE_UP_DEMO_URL}>All Passengers Buckle Up demo</a>. Check for app 5734740 when
+                  sending the link to friends. The <a href={BUCKLE_UP_URL}>full game</a> has its own listing,
+                  app 5604610, with a planned January 12, 2027 release. We’ve kept this preview separate from
+                  the eight released games below.
+                </p>
+                <div className="platform-table" role="table" aria-label="Airplane games on Steam, checked December 31, 2026">
+                  <div className="platform-head" role="row"><span role="columnheader">Game and studio</span><span role="columnheader">Players</span><span role="columnheader">Windows access</span></div>
+                  <div role="row"><strong role="cell"><a href={BUCKLE_UP_URL}>All Passengers Buckle Up</a> · Bonkworks</strong><span role="cell">1–6</span><span role="cell"><a href={BUCKLE_UP_DEMO_URL}>Demo available on Steam</a></span></div>
+                  <div role="row"><strong role="cell"><a href={STEAM_URL}>Dear Passengers</a> · FLEXUS</strong><span role="cell">1–4 currently planned</span><span role="cell">Wishlist only. No public demo</span></div>
+                </div>
+                <p>
+                  For a group of five or six, check the Bonkworks listing before you plan a session.
+                  FLEXUS currently describes a four-player limit and a Q1 2027 Windows release.
+                  For that game, follow the <Link href="/dear-passengers-demo/">Dear Passengers playtest updates</Link>{' '}
+                  or <Link href="/dear-passengers-steam/#compare-games">compare the Steam app numbers</Link>.
                 </p>
               </section>
 
@@ -439,7 +472,7 @@ export default function GamesLikePage() {
                 </p>
                 <p>
                   Voice is another difference to treat carefully. Other cooperative games may make voice distance part
-                  of their identity. FLEXUS references proximity chat in its <a href="https://steamcommunity.com/app/4534960/allnews/">October 2 Q&A</a>,
+                  of their identity. FLEXUS references proximity chat in its <a href={FLEXUS_QA_URL}>October 2 Q&amp;A</a>,
                   but does not explain its range or controls. That supports a comparison of communication concepts,
                   not a claim that their audio systems work identically.
                 </p>
@@ -465,7 +498,7 @@ export default function GamesLikePage() {
                 <span className="kicker">CONNECTION QUESTIONS</span>
                 <h2>Games Like Dear Passengers FAQ</h2>
                 <p>
-                  We reviewed the Dear Passengers release window on December 27, 2026. Check individual store pages
+                  We reviewed the Dear Passengers release window on December 31, 2026. Check individual store pages
                   for the latest modes, platforms, accessibility features and prices.
                 </p>
                 <FAQ items={faqs} />
@@ -476,7 +509,7 @@ export default function GamesLikePage() {
                 <h2>Follow Dear Passengers Before Takeoff</h2>
                 <p>
                   Review the confirmed gameplay loop, compare pilot and cabin duties, check multiplayer status, and
-                  follow the public demo that will eventually allow direct comparisons with these released games.
+                  check whether FLEXUS has opened a public demo or testing window.
                 </p>
                 <div className="related-actions">
                   <Link className="button" href="/dear-passengers-gameplay">Gameplay guide →</Link>

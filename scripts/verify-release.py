@@ -29,7 +29,7 @@ GAME = '/play/cabin-crisis/'
 FIRST = '2026-12-27'
 UA = 'Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36'
 LANGS = {'zh-cn': 'zh-CN', 'pt-br': 'pt-BR', 'my': 'my-MM',
-         **{x: x for x in ('ar', 'tr', 'es', 'de', 'ru', 'cs', 'it', 'fr')}}
+         **{x: x for x in ('ar', 'tr', 'es', 'de', 'ru', 'cs', 'it', 'fr', 'ja', 'ko')}}
 BLOCKED = re.compile(r'\b(noindex|none)\b', re.I)
 
 
@@ -157,7 +157,7 @@ def sitemap(xml):
         require(re.fullmatch(r'/(?:[a-z0-9-]+/)*', path) and path not in result and path != GAME,
                 f'noncanonical, excluded or repeated sitemap URL {path}')
         result[path] = dt.date.fromisoformat(entry.findtext('{*}lastmod', '')[:10]).isoformat()
-    require(len(result) >= 180 and '/' in result, 'sitemap incomplete')
+    require(len(result) >= 183 and '/' in result, 'sitemap incomplete')
     return result
 
 
@@ -218,7 +218,7 @@ def verify(live):
         pages[path] = snapshot(path, html)
     for path, date in paths.items():
         page = pages[path]
-        if date == FIRST:
+        if date >= FIRST:
             require(re.search('2027|၂၀၂၇|٢٠٢٧', page['body']), f'{path}: missing new launch window')
         require('↗' not in page['body'], f'{path}: unsupported arrow')
         alternates = dict(page['alternates'])
@@ -233,8 +233,8 @@ def verify(live):
             if href.startswith(ORIGIN + '/'):
                 target = urlsplit(href).path.rstrip('/') + '/'
                 require(target in pages or (OUT / target[1:-1]).is_file(), f'{path}: missing link {href}')
-    reviewed = sum(date == FIRST for date in paths.values())
-    print(f'Export verified: {len(paths)} canonical pages ({reviewed} dated {FIRST}), '
+    reviewed = sum(date >= FIRST for date in paths.values())
+    print(f'Export verified: {len(paths)} canonical pages ({reviewed} reviewed since {FIRST}), '
           f'{GAME} noindex, sitemap, robots and llms.', flush=True)
     if live:
         require(sitemap(fetch('/sitemap.xml', ('application/xml', 'text/xml'))[2]) == paths,

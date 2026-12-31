@@ -59,7 +59,7 @@ function FriendLinks({ title }: { title: string }) {
   );
 }
 
-export default function Footer({ locale = 'en' }: { locale?: 'en' | 'zh-CN' | 'de' | 'ar' | 'tr' | 'pt-BR' | 'es' | 'my-MM' | 'ru' | 'cs' | 'it' | 'fr' }) {
+export default function Footer({ locale = 'en' }: { locale?: 'en' | 'zh-CN' | 'de' | 'ar' | 'tr' | 'pt-BR' | 'es' | 'my-MM' | 'ru' | 'cs' | 'it' | 'fr' | 'ja' | 'ko' }) {
   const isChinese = locale === 'zh-CN';
   const isGerman = locale === 'de';
   const isArabic = locale === 'ar';
@@ -487,6 +487,42 @@ export default function Footer({ locale = 'en' }: { locale?: 'en' | 'zh-CN' | 'd
         <div className="container footer-bottom">
           <span>© 2026 DearPassengers.net</span>
           <span>နောက်ဆုံးစစ်ဆေးသည့်ရက် — ၂၀၂၆ ဒီဇင်ဘာ ၂၇ · အချိန်နှင့်အမျှ ပြောင်းလဲနိုင်သောအချက်များကို Steam တွင် ထပ်မံစစ်ဆေးပါ။</span>
+        </div>
+      </footer>
+    );
+  }
+
+  if (locale === 'ja' || locale === 'ko') {
+    const labels = locale === 'ja' ? {
+      disclaimer: 'FLEXUSやValveとは関係のない非公式ガイドです。',
+      sources: '公式情報', steam: 'japanese', store: 'Steamストア', news: 'Steamニュース',
+      guides: '英語のガイド', demo: '体験版とテスト', price: '価格と予約',
+      site: 'サイト情報', contact: 'お問い合わせ（英語）', privacy: 'プライバシーポリシー（英語）',
+    } : {
+      disclaimer: 'FLEXUS 또는 Valve와 무관한 비공식 가이드입니다.',
+      sources: '공식 정보', steam: 'koreana', store: 'Steam 상점', news: 'Steam 소식',
+      guides: '영어 가이드', demo: '체험판과 테스트', price: '가격과 예약 구매',
+      site: '사이트 정보', contact: '문의(영어)', privacy: '개인정보 처리방침(영어)',
+    };
+    return (
+      <footer className="site-footer" lang={locale}>
+        <div className="container footer-grid">
+          <div className="footer-brand"><Link className="brand" href="/" hrefLang="en">DEAR PASSENGERS</Link>
+            <p>{labels.disclaimer}</p>
+          </div>
+          <div><h2>{labels.sources}</h2>
+            <a href={STEAM_URL + '?l=' + labels.steam}>{labels.store}</a>
+            <a href={'https://steamcommunity.com/app/4534960/allnews/?l=' + labels.steam}>{labels.news}</a>
+          </div>
+          <div><h2>{labels.guides}</h2>
+            <Link href="/dear-passengers-demo/" hrefLang="en">{labels.demo}</Link>
+            <Link href="/dear-passengers-price/" hrefLang="en">{labels.price}</Link>
+          </div>
+          <div><h2>{labels.site}</h2>
+            <Link href="/contact/" hrefLang="en">{labels.contact}</Link>
+            <Link href="/privacy-policy/" hrefLang="en">{labels.privacy}</Link>
+            <PrivacySettingsButton locale={locale} className="footer-privacy-button" />
+          </div>
         </div>
       </footer>
     );

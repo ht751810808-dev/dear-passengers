@@ -126,7 +126,7 @@ const guide: Guide = {
   sources: [
     ['FLEXUS su Steam, versione Windows', 'https://store.steampowered.com/app/4534960/Dear_Passengers/?l=italian'],
     ['PlayStation Store Italia', 'https://store.playstation.com/it-it/search/dear%20passengers'],
-    ['Risposte di FLEXUS del 2 ottobre', 'https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1845383656386526'],
+    ['Risposte di FLEXUS del 2 ottobre', 'https://store.steampowered.com/news/app/4534960/view/675133527946167235'],
     ['Sito del gioco e canali ufficiali', 'https://dearpassengers.game/'],
   ],
   related: [

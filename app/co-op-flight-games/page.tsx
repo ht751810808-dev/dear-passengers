@@ -92,7 +92,7 @@ const articleSchema = {
   description: 'A source-checked comparison of co-op flight and crew games by setting, shared roles, vehicle control, and current availability.',
   mainEntityOfPage: PAGE_URL,
   datePublished: '2026-09-08',
-  dateModified: '2026-12-27',
+  dateModified: '2026-12-31',
   inLanguage: 'en',
   author: { '@type': 'Organization', name: 'DearPassengers.net Editorial Team', url: 'https://dearpassengers.net/about/' },
   publisher: {
@@ -118,6 +118,15 @@ const itemListSchema = {
   })),
 };
 
+const faqSchema = {
+  '@context': 'https://schema.org',
+  '@type': 'FAQPage',
+  mainEntity: faqs.map(({ question, answer }) => ({
+    '@type': 'Question', name: question,
+    acceptedAnswer: { '@type': 'Answer', text: answer },
+  })),
+};
+
 const breadcrumbSchema = {
   '@context': 'https://schema.org',
   '@type': 'BreadcrumbList',
@@ -133,6 +142,7 @@ export default function CoopFlightGamesPage() {
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(articleSchema) }} />
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(itemListSchema) }} />
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(breadcrumbSchema) }} />
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(faqSchema) }} />
       <Header />
 
       <main id="main-content" className="flight-category-page">

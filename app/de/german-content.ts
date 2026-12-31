@@ -123,13 +123,13 @@ export const germanGuides: GermanGuide[] = [
     related: ['dear-passengers-spiel', 'dear-passengers-vr', 'dear-passengers-ps5', ...sharedRelated.slice(0, 3), 'spiele-wie-dear-passengers'],
   },
   {
-    slug: 'dear-passengers-spielerzahl',
+    modifiedDate: '2026-12-31', verifiedDate: '31. Dezember 2026', slug: 'dear-passengers-spielerzahl',
     englishPath: '/dear-passengers-player-count/',
     chinesePath: '/zh-cn/dear-passengers-player-count/',
     keyword: 'Dear Passengers Spielerzahl',
     title: 'Dear Passengers Spielerzahl: Wie viele Spieler im Koop?',
     description: 'Dear Passengers Spielerzahl: Laut FLEXUS spielen derzeit bis zu vier Personen online zusammen. So funktionieren Zweierteams, Einladungen und Raumcodes.',
-    eyebrow: 'DEUTSCHER KOOP-CHECK · STAND 27.12.2026',
+    eyebrow: 'DEUTSCHER KOOP-CHECK · STAND 31.12.2026',
     h1: 'Dear Passengers Spielerzahl:',
     h1Accent: 'Wie viele Spieler können zusammen spielen?',
     intro: 'Laut FLEXUS können derzeit bis zu vier Personen gemeinsam fliegen. Ein Zweierteam reicht aus. Wer lieber allein spielt, kann den auf Steam gelisteten Einzelspielermodus nutzen.',
@@ -141,7 +141,7 @@ export const germanGuides: GermanGuide[] = [
       {
         id: 'anzahl', kicker: 'KURZ ERKLÄRT', heading: 'Wie hoch ist die Dear Passengers Spielerzahl?',
         paragraphs: [
-          'Steam listet Einzelspieler und Online-Koop. Die Zahl für den Online-Modus stammt aus der [[https://store.steampowered.com/news/app/4534960/|Fragerunde von FLEXUS]] vom 2. Oktober. Vier ist die derzeitige Obergrenze, keine Mindestbesetzung.',
+          'Steam listet Einzelspieler und Online-Koop. Die Zahl für den Online-Modus stammt aus der [[https://store.steampowered.com/news/app/4534960/view/675133527946167235|Fragerunde von FLEXUS]] vom 2. Oktober. Vier ist die derzeitige Obergrenze, keine Mindestbesetzung.',
           'Zu zweit kann eine Person den Flug überwachen und die andere den Kabinendienst übernehmen. Falls Fracht verrutscht oder die Passagiere gleichzeitig Hilfe brauchen, kann das Team die dringendste Aufgabe zuerst erledigen.',
           'In einer Vierergruppe lässt sich die Arbeit weiter aufteilen. FLEXUS plant derzeit keine festen Klassen. Änderungen am aktuellen Stand hält der [[/de/dear-passengers-news/|deutsche News-Tracker]] fest.'
         ]

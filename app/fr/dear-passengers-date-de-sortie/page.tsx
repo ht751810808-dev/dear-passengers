@@ -9,7 +9,7 @@ const guide: Guide = {
   description: 'Dear Passengers : date de sortie prévue entre janvier et mars 2027 sur PC. Retrouvez la fiche Steam, les projets de tests fermés et les infos sur la démo.',
   heading: 'Dear Passengers : date de sortie sur PC et démo',
   eyebrow: 'CALENDRIER DES SORTIES · FRANCE',
-  intro: 'FLEXUS prévoit de sortir Dear Passengers sur PC entre janvier et mars 2027. La fiche Steam indiquait auparavant 2026. Au 27 décembre 2026, le studio n’a précisé ni le jour du lancement ni le prix en euros. Vous pouvez déjà ajouter le jeu à votre liste de souhaits.',
+  intro: 'FLEXUS prévoit de sortir Dear Passengers sur PC entre janvier et mars 2027. La fiche Steam indiquait auparavant 2026. Au 31 décembre 2026, le studio n’a précisé ni le jour du lancement ni le prix en euros. Vous pouvez déjà ajouter le jeu à votre liste de souhaits.',
   imageAlt: 'Avion et bagages en plein vol sur la couverture du guide « Dear Passengers : date de sortie »',
   stats: [
     ['Sortie prévue', '1er trimestre 2027'],
@@ -38,7 +38,7 @@ const guide: Guide = {
         'Le premier trimestre 2027 concerne le jeu de FLEXUS sur PC Windows. Avant le décollage, vous choisissez les passagers et le fret. En vol, il faut garder le cap, assurer le service en cabine et empêcher les bagages de se promener dans l’allée à la première turbulence.',
         'Aucune date n’est annoncée pour la PS5, la Xbox ou la Nintendo Switch. Il en va de même pour les téléphones et les tablettes. Le studio prévoit la prise en charge des manettes sur PC. Ce projet ne confirme aucun portage sur console.',
       ],
-      link: ['Consulter les plateformes confirmées (en anglais)', '/dear-passengers-platforms/'],
+      link: ['Vérifier la disponibilité sur PS5 en France', '/fr/dear-passengers-ps5/'],
       caption: 'Dans l’éditeur Unity, des repères colorés entourent les passagers de chaque côté de l’allée.',
     },
     {
@@ -56,7 +56,7 @@ const guide: Guide = {
       id: 'calendrier',
       title: 'Dear Passengers : date de sortie repoussée à 2027',
       paragraphs: [
-        'La fiche Steam mentionnait d’abord 2026. En juillet, le fondateur du studio, Semen Kozyura, expliquait que l’équipe privilégierait la qualité du jeu si le calendrier devenait trop serré. Nous n’avons trouvé aucune explication officielle du changement de calendrier.',
+        'La fiche Steam mentionnait d’abord 2026. En juillet, le fondateur du studio, Semen Kozyura, expliquait que l’équipe privilégierait la qualité du jeu si le calendrier devenait trop serré. Dans un entretien publié le 16 décembre par Outsider Gaming, Kiryl, responsable des opérations chez FLEXUS, explique que la bande-annonce a suscité des attentes qui ont poussé l’équipe à revoir ses ambitions à la hausse.',
         'Le 2 octobre, FLEXUS a répondu aux joueurs sur les essais et la coopération. Son message du 30 octobre pour Halloween, dernier billet visible sur Steam lors de notre vérification, n’a donné aucun jour de lancement.',
         'Le 27 décembre, nous avons relevé la mention du premier trimestre 2027 dans la boutique. La date de modification de la fiche reste inconnue. Si un autre site affiche le 31 mars sans citer le studio, il peut simplement avoir repris le dernier jour du trimestre.',
       ],
@@ -71,7 +71,7 @@ const guide: Guide = {
         'À deux, l’un peut surveiller la trajectoire pendant que l’autre s’occupe de la cabine. À quatre, vous pouvez séparer le service des passagers de la surveillance des bagages. Le studio ne prévoit pas de classes fixes pour le moment.',
         'Pour une soirée à cinq, prévoyez une solution de repli. FLEXUS envisage des groupes plus grands, sans s’engager à les proposer dès le lancement. Steam ne mentionne pas de mode en écran partagé.',
       ],
-      link: ['Lire les réponses de FLEXUS du 2 octobre (en anglais)', 'https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1845383656386526'],
+      link: ['Lire les réponses de FLEXUS du 2 octobre (en anglais)', 'https://store.steampowered.com/news/app/4534960/view/675133527946167235'],
       caption: 'Le mode solo et la coopération en ligne figurent sur Steam. La limite de quatre vient de la réponse du studio.',
     },
     {
@@ -79,6 +79,7 @@ const guide: Guide = {
       title: 'Démo de Dear Passengers : date de sortie et tests fermés',
       paragraphs: [
         'FLEXUS avait évoqué une démo publique après la Gamescom 2026. La présence du studio au salon est documentée, mais la fiche Steam ne propose toujours aucun bouton pour télécharger cette démo. Aucune date n’a été communiquée pour sa mise à disposition.',
+        'La démo déjà jouable sous le numéro 5734740 appartient à ALL PASSENGERS BUCKLE UP. Le studio Bonkworks prévoit la sortie de son propre jeu le 12 janvier 2027. Pour suivre celui de FLEXUS, gardez la fiche 4534960.',
         'Pour les tests fermés, le studio conseille de surveiller son Discord officiel. Partez des liens publiés par FLEXUS. Si une invitation arrive, vérifiez le nom du jeu, les dates de la session et les conditions de participation avant de faire des projets.',
         'Steam n’affiche aucun formulaire public de demande d’accès au Playtest. Un code de salon sert à rejoindre des amis dans le jeu. Il ne donne pas accès à un test privé.',
       ],
@@ -144,11 +145,13 @@ const guide: Guide = {
     },
   ],
   sources: [
+    ['Entretien avec FLEXUS sur le report (en anglais)', 'https://outsidergaming.com/dear-passengers-copycat-steam/'],
+    ['La démo de Bonkworks sur Steam', 'https://store.steampowered.com/app/5734740/?l=french'],
     ['Présentation de FLEXUS par Games Gathering Kyiv', officialUrls.kyivWishlists],
     ['Classement des listes de souhaits sur Steam', officialUrls.steamTopWishlists],
     ['Fiche officielle de Dear Passengers, date de sortie sur PC', 'https://store.steampowered.com/app/4534960/Dear_Passengers/?l=french'],
     ['Actualités du studio sur Steam', 'https://steamcommunity.com/app/4534960/allnews/?l=french'],
-    ['Questions-réponses de FLEXUS du 2 octobre (en anglais)', 'https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1845383656386526'],
+    ['Questions-réponses de FLEXUS du 2 octobre (en anglais)', 'https://store.steampowered.com/news/app/4534960/view/675133527946167235'],
     ['Entretien avec Semen Kozyura (en ukrainien)', 'https://gamedev.dou.ua/articles/dear-passengers-interview/'],
     ['Entretien sur la démo (en anglais)', 'https://dev.ua/en/news/dear-passengers-1784100084'],
   ],

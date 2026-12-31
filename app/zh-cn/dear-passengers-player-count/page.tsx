@@ -99,7 +99,7 @@ const articleSchema = {
   description: '整理 Dear Passengers 玩家人数、单人游戏、在线合作、本地联机、跨平台和语音状态。',
   mainEntityOfPage: PAGE_URL,
   datePublished: '2026-07-20',
-  dateModified: '2026-12-27',
+  dateModified: '2026-12-31',
   inLanguage: 'zh-CN',
   author: {
     '@type': 'Organization',
@@ -199,7 +199,7 @@ export default function ChinesePlayerCountPage() {
                 <span className="kicker">先说结论</span>
                 <h2>Dear Passengers 可以几个人玩？</h2>
                 <p className="snippet-answer">
-                  按 FLEXUS 在 <a href="https://store.steampowered.com/news/app/4534960/">2026 年 10 月 2 日的开发者答疑</a>中给出的信息，<strong>Dear Passengers</strong> 目前最多支持 <strong>4 人在线合作</strong>。两个人就能组队，一个人则可以选择 Steam 列出的<strong>单人模式</strong>。
+                  按 FLEXUS 在 <a href="https://store.steampowered.com/news/app/4534960/view/675133527946167235">2026 年 10 月 2 日的开发者答疑</a>中给出的信息，<strong>Dear Passengers</strong> 目前最多支持 <strong>4 人在线合作</strong>。两个人就能组队，一个人则可以选择 Steam 列出的<strong>单人模式</strong>。
                 </p>
                 <p>
                   Dear Passengers 的公开设定非常适合多人分工：一名机组成员负责驾驶飞机，其他玩家在客舱服务乘客、

@@ -9,7 +9,7 @@ import SourceLedger from '@/components/SourceLedger';
 
 const STEAM_URL = 'https://store.steampowered.com/app/4534960/Dear_Passengers/';
 const STEAM_NEWS_URL = 'https://steamcommunity.com/app/4534960/allnews/';
-const ROUGH_AIR_PLAY_URL = 'https://play.google.com/store/apps/details?id=com.dearpassenger';
+const STEAM_QA_URL = 'https://store.steampowered.com/news/app/4534960/view/675133527946167235';
 const HAPPY_PASSENGERS_PLAY_URL = 'https://play.google.com/store/apps/details?id=com.devtemple.escape.arrows.game';
 const PAGE_URL = 'https://dearpassengers.net/dear-passengers-download/';
 
@@ -67,12 +67,12 @@ const faqs: FaqItem[] = [
   {
     question: 'Is Dear Passengers: Rough Air the FLEXUS mobile game?',
     answer:
-      'No official source connects Dear Passengers: Rough Air to the FLEXUS game. Google Play lists that pre-registration app under Kusya Games with package com.dearpassenger, while the confirmed Dear Passengers product is Steam app 4534960 by FLEXUS for Windows. The separate identity does not establish that the Android app is malicious; it means it is not verified as an official mobile port.',
+      'FLEXUS has announced no Android edition. Earlier Google Play records for com.dearpassenger named Kusya Games. We could not find that listing on December 31. An old screenshot showing preregistration offers no evidence of a FLEXUS release.',
   },
   {
     question: 'Is Happy Passengers Sim the Dear Passengers mobile game?',
     answer:
-      'No official source connects Happy Passengers Sim to the Dear Passengers game by FLEXUS. Google Play lists Happy Passengers Sim under DEV TEMPLE (SMC-PRIVATE) LIMITED, while Steam app 4534960 lists FLEXUS as both developer and publisher. This identity difference does not label the Android app malicious; it means it should not be presented as an official Dear Passengers mobile port.',
+      'No official source connects Happy Passengers Sim to the Dear Passengers game by FLEXUS. An earlier Google Play listing identified its developer as DEV TEMPLE (SMC-PRIVATE) LIMITED, while Steam app 4534960 lists FLEXUS as both developer and publisher. This identity difference does not label the Android app malicious; it means it should not be presented as an official Dear Passengers mobile port.',
   },
   {
     question: 'Can I download the Dear Passengers demo?',
@@ -108,7 +108,7 @@ const articleSchema = {
   description: 'A source-backed guide to the official Dear Passengers download status and safe access checks.',
   mainEntityOfPage: PAGE_URL,
   datePublished: '2026-07-21',
-  dateModified: '2026-12-27',
+  dateModified: '2026-12-31',
   author: {
     '@type': 'Organization',
     name: 'DearPassengers.net Editorial Team',
@@ -165,7 +165,7 @@ export default function DearPassengersDownloadPage() {
               <nav className="breadcrumbs" aria-label="Breadcrumb">
                 <Link href="/">Dear Passengers Game</Link><span>/</span><span>Download</span>
               </nav>
-              <div className="eyebrow"><span>●</span> ACCESS CONTROL · CHECKED DECEMBER 27, 2026</div>
+              <div className="eyebrow"><span>●</span> ACCESS CONTROL · CHECKED DECEMBER 31, 2026</div>
               <h1>Dear Passengers Download:<br /><em>Official Steam & APK Safety</em></h1>
               <p>
                 The official <strong>Dear Passengers download</strong> is not live yet. This independent checkpoint shows
@@ -202,8 +202,8 @@ export default function DearPassengersDownloadPage() {
 
             <div className="article-prose prose">
               <EditorialNote
-                checked="December 27, 2026"
-                note="The hero is an original editorial illustration, not an official screenshot. Access claims are checked against the Steam app that names FLEXUS as developer and publisher and against the developer identities shown on cited Google Play records. We do not download, execute, or endorse third-party installers."
+                checked="December 31, 2026"
+                note="The hero is an original editorial illustration, not an official screenshot. Access claims are checked against the Steam app that names FLEXUS as developer and publisher and compared with earlier Google Play records. We do not download, execute, or endorse third-party installers."
               />
 
               <section id="answer">
@@ -223,8 +223,8 @@ export default function DearPassengersDownloadPage() {
                 <p>
                   FLEXUS outlined plans for a public demo in July and closed tests in October. Neither announcement included
                   a public Dear Passengers download link. The <Link href="/dear-passengers-demo">Dear Passengers demo
-                  tracker</Link> owns event, beta, Playtest, and demo timing, while this page owns full-game access,
-                  installer verification, APK confusion, and the safest route to the official product.
+                  tracker</Link> explains how to follow the closed tests. For the full game, check the publisher and
+                  platform on Steam before relying on a file or access claim.
                 </p>
                 <div className="fact-callout">
                   <span>OFFICIAL ACCESS STATUS</span>
@@ -251,8 +251,8 @@ export default function DearPassengersDownloadPage() {
                 </p>
                 <p>
                   Before evaluating any file, <Link href="/dear-passengers-steam">verify Steam app 4534960</Link> and
-                  its current store controls. The dedicated store desk owns the App ID, developer and publisher match,
-                  wishlist status, language table, and the difference between official fields and user tags.
+                  look for FLEXUS in both the developer and publisher fields. A different number after <code>/app/</code>{' '}
+                  points to a different Steam record. Read its title and publisher before following a download link.
                 </p>
 
                 <div className="platform-table" role="table" aria-label="Official Dear Passengers download status">
@@ -303,28 +303,26 @@ export default function DearPassengersDownloadPage() {
                 <h2>Is There a Dear Passengers APK or Android Download?</h2>
                 <p>
                   FLEXUS has not announced a Dear Passengers Android version, Google Play listing, mobile beta, or APK.
-                  Current search results can show third-party mobile pages that use the same or a similar title. That is
-                  not proof that the listing contains a mobile port of the FLEXUS Dear Passengers game. Names are not
-                  unique identifiers; developer, publisher, platform, store app, and official links provide the identity.
+                  If a site advertises a Dear Passengers APK, check the developer, Android package name and source of
+                  the version number. FLEXUS has published neither an Android package ID nor a mobile version history.
+                  A version number printed on a download page has no official release to compare it with.
                 </p>
                 <p>
-                  The closest title collision is <a href={ROUGH_AIR_PLAY_URL} target="_blank" rel="noopener noreferrer">
-                  Dear Passengers: Rough Air on Google Play</a>. Google Play shows Kusya Games as its developer,
-                  package <code>com.dearpassenger</code>, a Pre-register button, and a July 24, 2026 update date. Those
-                  fields do not match the <a href={STEAM_URL} target="_blank" rel="noopener noreferrer">official Dear
-                  Passengers Steam page</a>, which identifies FLEXUS as developer and publisher under app 4534960 and
-                  currently confirms Windows PC. No FLEXUS-controlled source links to the Rough Air listing.
+                  Earlier Google Play records for <code>com.dearpassenger</code> named Kusya Games. The title appeared as{' '}
+                  <em>Dear Passengers: Rough Air</em> and later <em>Devoted Passengers: Rough Air</em>. We could not
+                  find that listing on December 31. An old preregistration screenshot cannot tell you whether the app
+                  is available today. The <a href={STEAM_URL}>official Steam page</a> identifies FLEXUS as developer and
+                  publisher of the Windows game, app 4534960.
                 </p>
                 <p>
-                  Search results can also surface <a href={HAPPY_PASSENGERS_PLAY_URL} target="_blank" rel="noopener noreferrer">
-                  Happy Passengers Sim on Google Play</a>. Google Play identifies its developer as DEV TEMPLE
-                  (SMC-PRIVATE) LIMITED and says the listing was updated August 6, 2026. Its name, developer, package,
-                  and store record are also different from the FLEXUS Dear Passengers product.
+                  An earlier <a href={HAPPY_PASSENGERS_PLAY_URL} target="_blank" rel="noopener noreferrer">Google Play listing for Happy Passengers Sim</a>{' '}
+                  named DEV TEMPLE (SMC-PRIVATE) LIMITED. Its package, <code>com.devtemple.escape.arrows.game</code>,
+                  is another example of how to distinguish games that share words in their titles.
                 </p>
                 <div className="platform-table" role="table" aria-label="Dear Passengers Steam and Google Play identity comparison">
                   <div className="platform-head" role="row"><span role="columnheader">Listing</span><span role="columnheader">Developer shown</span><span role="columnheader">Identity conclusion</span></div>
                   <div role="row"><strong role="cell">Dear Passengers · Steam 4534960</strong><span className="status-confirmed" role="cell">FLEXUS</span><span role="cell">Confirmed official PC game</span></div>
-                  <div role="row"><strong role="cell">Dear Passengers: Rough Air · Google Play</strong><span className="status-open" role="cell">Kusya Games</span><span role="cell">Separate pre-registration listing; no FLEXUS link found</span></div>
+                  <div role="row"><strong role="cell">Rough Air · com.dearpassenger</strong><span className="status-open" role="cell">Kusya Games</span><span role="cell">Historical listing only. Current access unverified</span></div>
                   <div role="row"><strong role="cell">Happy Passengers Sim · Google Play</strong><span className="status-open" role="cell">DEV TEMPLE</span><span role="cell">Different listing; no FLEXUS link found</span></div>
                 </div>
                 <p>
@@ -338,7 +336,7 @@ export default function DearPassengersDownloadPage() {
                   Confirmation would require a FLEXUS announcement and a platform listing that identifies the same
                   studio and product. A Dear Passengers icon, copied description, screenshot montage, preregistration
                   page, or emulator catalog is not sufficient by itself. Until that evidence exists, Android and iOS
-                  remain unannounced. The <Link href="/dear-passengers-mobile/">Dear Passengers mobile identity guide</Link>
+                  remain unannounced. The <Link href="/dear-passengers-mobile/">Dear Passengers mobile identity guide</Link>{' '}
                   compares current phone-store records, while the <Link href="/dear-passengers-release-date#platforms">Dear
                   Passengers platform tracker</Link> keeps the broader release status.
                 </p>
@@ -355,7 +353,7 @@ export default function DearPassengersDownloadPage() {
                 </p>
                 <p>
                   Steam currently has no Dear Passengers Download Demo button and no request-access panel for Steam
-                  Playtest. On October 2, FLEXUS directed players to Discord for news of planned closed tests. These
+                  Playtest. In the <a href={STEAM_QA_URL}>October 2 Q&amp;A</a>, FLEXUS directed players to Discord for news of planned closed tests. These
                   tests are separate from a public demo. Our <Link href="/dear-passengers-demo">full Dear
                   Passengers demo guide</Link> tracks who can play and how to get access.
                 </p>
@@ -446,7 +444,7 @@ export default function DearPassengersDownloadPage() {
                 <span className="kicker">PASSENGER QUESTIONS</span>
                 <h2>Dear Passengers Download FAQ</h2>
                 <p>
-                  These answers cover the FLEXUS game and reflect the official record checked December 27, 2026. The Dear
+                  These answers cover the FLEXUS game and reflect the official record checked December 31, 2026. The Dear
                   Passengers download status will be updated when Steam adds an access button or FLEXUS publishes a new
                   platform, demo, Playtest, price, preorder, or launch announcement.
                 </p>

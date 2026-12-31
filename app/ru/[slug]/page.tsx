@@ -35,6 +35,8 @@ export function generateMetadata({ params }: { params: { slug: string } }): Meta
     if (guide.englishPath === '/dear-passengers-release-date/') {
       languages.it = '/it/dear-passengers-data-di-uscita/';
       languages.fr = '/fr/dear-passengers-date-de-sortie/';
+      languages.ja = '/ja/dear-passengers-release-date/';
+      languages.ko = '/ko/dear-passengers-release-date/';
     }
     if (guide.englishPath === '/game-dear-passengers/') Object.assign(languages, {
       de: '/de/dear-passengers-spiel/', ar: '/ar/dear-passengers-game/', tr: '/tr/dear-passengers-oyunu/',

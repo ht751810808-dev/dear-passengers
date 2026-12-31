@@ -1,3 +1,4 @@
+import { officialUrls } from '@/lib/game-facts';
 import Image from 'next/image';
 import Link from 'next/link';
 import type { CzechGuide } from '@/app/cs/czech-content';
@@ -7,7 +8,6 @@ import Header from '@/components/Header';
 
 const STEAM_URL = 'https://store.steampowered.com/app/4534960/Dear_Passengers/?l=czech';
 const FLEXUS_INTERVIEW = 'https://gamedev.dou.ua/articles/dear-passengers-interview/';
-const STEAM_NEWS_URL = 'https://steamcommunity.com/app/4534960/allnews/';
 const GAMES_FROM_UKRAINE_URL = 'https://www.ggconference.com/en/conference/games-from-ukraine-2026/participants/';
 
 const labels: Record<string, string> = {
@@ -57,7 +57,7 @@ export default function CzechGuidePage({ guide, canonicalPath }: { guide: CzechG
 
   return <>
     <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(articleSchema) }} />
-    <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(breadcrumbSchema) }} />
+    {guide.slug && <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(breadcrumbSchema) }} />}
     <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(faqSchema) }} />
     <Header locale="cs" languageHref={guide.englishPath || '/'} />
     <main id="main-content" lang="cs" className="czech-content">
@@ -125,7 +125,7 @@ export default function CzechGuidePage({ guide, canonicalPath }: { guide: CzechG
                 {guide.englishPath !== '/dear-passengers-release-date/' && <> Podle Steamu má hra <Link href="/cs/dear-passengers-datum-vydani/">vyjít v prvním čtvrtletí roku 2027</Link>.</>}
               </p>
               <p>
-                V <a href={STEAM_NEWS_URL} target="_blank" rel="noopener noreferrer">odpovědích z 2. října</a> studio upřesnilo počet hráčů i plány uzavřených testů.
+                V <a href={officialUrls.steamQA} target="_blank" rel="noopener noreferrer">odpovědích z 2. října</a> studio upřesnilo počet hráčů i plány uzavřených testů.
                 <a href={FLEXUS_INTERVIEW} target="_blank" rel="noopener noreferrer"> Červencový rozhovor s FLEXUS</a> popisuje původní plány s demem.
               </p>
               {isDemo && <p>Účast FLEXUS na veletrhu dokládá seznam <a href={GAMES_FROM_UKRAINE_URL} target="_blank" rel="noopener noreferrer">Games From Ukraine</a>. Záznam o účasti studia nepotvrzuje veřejný přístup ke hře.</p>}

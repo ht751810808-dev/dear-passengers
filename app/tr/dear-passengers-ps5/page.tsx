@@ -16,7 +16,7 @@ export const metadata: Metadata = {
   description: 'Dear Passengers PS5 durumunu Türkçe kontrol edin: PlayStation Store, çıkış tarihi, fiyat, PS Plus, DualSense, kupa, eşli oyun ve çapraz platform.',
   alternates: {
     canonical: '/tr/dear-passengers-ps5/',
-    languages: { en: '/dear-passengers-ps5/', de: '/de/dear-passengers-ps5/', tr: '/tr/dear-passengers-ps5/', it: '/it/dear-passengers-ps5/', es: '/es/dear-passengers-ps5/', 'pt-BR': '/pt-br/dear-passengers-ps5/', 'x-default': '/dear-passengers-ps5/' },
+    languages: { en: '/dear-passengers-ps5/', de: '/de/dear-passengers-ps5/', tr: '/tr/dear-passengers-ps5/', it: '/it/dear-passengers-ps5/', es: '/es/dear-passengers-ps5/', 'pt-BR': '/pt-br/dear-passengers-ps5/', fr: '/fr/dear-passengers-ps5/', 'x-default': '/dear-passengers-ps5/' },
   },
   openGraph: {
     title: 'Dear Passengers PS5: Türkçe Çıkış ve Mağaza Durumu',

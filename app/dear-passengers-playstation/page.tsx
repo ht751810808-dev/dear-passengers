@@ -93,7 +93,7 @@ const articleSchema = {
   description: 'A source-led check of PlayStation Store, PS5, PS4, release and platform-feature evidence.',
   mainEntityOfPage: PAGE_URL,
   datePublished: '2026-08-25',
-  dateModified: '2026-12-27',
+  dateModified: '2026-12-31',
   author: { '@type': 'Organization', name: 'DearPassengers.net Editorial Team', url: 'https://dearpassengers.net/about/' },
   publisher: {
     '@type': 'Organization',
@@ -154,13 +154,13 @@ export default function PlayStationPage() {
               <h1>Dear Passengers PlayStation:<br /><em>PS5 & PS4 Status</em></h1>
               <p>
                 <strong>No Dear Passengers PlayStation edition is announced.</strong> FLEXUS currently identifies a
-                Windows PC game on Steam with a Q1 2027 window. Dear Passengers PlayStation searches show clear
-                interest, but there is no verified PlayStation Store page, PS5 or PS4 date, price, preorder, PS Plus
-                plan, DualSense specification, local co-op promise or crossplay announcement.
+                Windows PC game on Steam with a Q1 2027 window. There is no verified Dear Passengers PlayStation
+                Store page, PS5 or PS4 release date, price or preorder. FLEXUS has yet to announce PS Plus access,
+                DualSense features, local co-op or crossplay.
               </p>
               <div className="hero-actions">
                 <a className="button" href={PLAYSTATION_SEARCH_URL} target="_blank" rel="noopener noreferrer">Check PlayStation Store</a>
-                <Link className="button button-ghost" href="/dear-passengers-console/">Console parent →</Link>
+                <Link className="button button-ghost" href="/dear-passengers-console/">Compare consoles →</Link>
               </div>
               <div className="article-meta">
                 <span>Published August 25, 2026</span><span>Confirmed: Windows PC</span><span>PlayStation: not announced</span>
@@ -184,7 +184,7 @@ export default function PlayStationPage() {
             </aside>
 
             <div className="article-prose prose">
-              <EditorialNote checked="December 27, 2026" note="Confirmed means a matching FLEXUS or PlayStation record. Not announced does not mean cancelled, impossible or secretly scheduled." />
+              <EditorialNote checked="December 31, 2026" note="Our December 27 store check found no matching PlayStation listing. Look for FLEXUS or Sony to name the supported hardware." />
 
               <section id="answer">
                 <span className="kicker">DIRECT ANSWER</span>
@@ -203,11 +203,10 @@ export default function PlayStationPage() {
                   product commitment.
                 </p>
                 <p>
-                  This page owns one source keyword and one task: verifying Dear Passengers PlayStation availability.
-                  The <Link href="/dear-passengers-console/">console parent</Link> compares the three home-console
-                  ecosystems, and the <Link href="/dear-passengers-platforms/">platform hub</Link> covers PC, VR,
-                  mobile, Mac, Linux and Steam Deck. Dear Passengers PlayStation keeps the Sony-specific store,
-                  generation, subscription, controller and certification questions together.
+                  When checking a Dear Passengers PlayStation listing, look for your console model and region.
+                  A PS5 release would leave PS4 support open. Compare <Link href="/dear-passengers-console/">console versions</Link>{' '}
+                  or check the <Link href="/dear-passengers-platforms/">platform guide</Link> before planning a game night
+                  around a Dear Passengers PlayStation release.
                 </p>
               </section>
 
@@ -288,8 +287,8 @@ export default function PlayStationPage() {
                   can differ between the United States, Europe, Japan and other territories, while PS4 and PS5 may use
                   separate packages or upgrade rules. No regional listing, entitlement or upgrade path is published,
                   so this page does not promise cross-buy or backward compatibility. The dedicated{' '}
-                  <Link href="/dear-passengers-ps5/">Dear Passengers PS5 status guide</Link> owns the newer-console
-                  Store, DualSense, trophies, performance and PS Plus task.
+                  <Link href="/dear-passengers-ps5/">Dear Passengers PS5 status guide</Link> covers DualSense, trophies,
+                  performance and PS Plus availability.
                 </p>
               </section>
 
@@ -403,25 +402,25 @@ export default function PlayStationPage() {
                 <span className="kicker">SOURCE LEDGER</span>
                 <h2>Verify Dear Passengers PlayStation News at the Source</h2>
                 <p>
-                  The <a href={STEAM_URL} target="_blank" rel="noopener noreferrer">official Steam listing</a>
+                  The <a href={STEAM_URL} target="_blank" rel="noopener noreferrer">official Steam listing</a>{' '}
                   identifies Windows, FLEXUS, Q1 2027, single-player, online co-op and the current PC requirements. The{' '}
-                  <a href={OFFICIAL_SITE_URL} target="_blank" rel="noopener noreferrer">official product site</a>
+                  <a href={OFFICIAL_SITE_URL} target="_blank" rel="noopener noreferrer">official product site</a>{' '}
                   and <a href={FLEXUS_URL} target="_blank" rel="noopener noreferrer">FLEXUS studio site</a> lead
                   players to Steam rather than a Dear Passengers PlayStation product.
                 </p>
                 <p>
                   Check the <a href={PLAYSTATION_SEARCH_URL} target="_blank" rel="noopener noreferrer">official
                   PlayStation Store search</a> for a future holder record. The{' '}
-                  <a href={COMMUNITY_URL} target="_blank" rel="noopener noreferrer">Steam Community response</a>
+                  <a href={COMMUNITY_URL} target="_blank" rel="noopener noreferrer">Steam Community response</a>{' '}
                   keeps PS5 support open without promising it, while the{' '}
-                  <a href={INSIDER_URL} target="_blank" rel="noopener noreferrer">secondary console report</a>
+                  <a href={INSIDER_URL} target="_blank" rel="noopener noreferrer">secondary console report</a>{' '}
                   documents the same uncertainty. Neither source creates a Dear Passengers PlayStation release.
                 </p>
                 <p>
                   Continue to the <Link href="/dear-passengers-console/">console comparison</Link>, the{' '}
                   <Link href="/dear-passengers-steam/">official Steam identity guide</Link> or the{' '}
-                  <Link href="/dear-passengers-release-date/">release-date tracker</Link>. Each is a real next step,
-                  while Dear Passengers PlayStation remains the owner for Sony availability and store verification.
+                  <Link href="/dear-passengers-release-date/">release-date tracker</Link>. For Dear Passengers PlayStation news,
+                  look for Sony or FLEXUS to name the supported consoles.
                 </p>
               </section>
             </div>

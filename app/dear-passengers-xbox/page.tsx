@@ -79,7 +79,7 @@ const articleSchema = {
   description: 'An Xbox-specific source check covering the Microsoft Store, release, Game Pass, price, controls and online features.',
   mainEntityOfPage: PAGE_URL,
   datePublished: '2026-09-03',
-  dateModified: '2026-12-27',
+  dateModified: '2026-12-31',
   author: { '@type': 'Organization', name: 'DearPassengers.net Editorial Team', url: 'https://dearpassengers.net/about/' },
   publisher: { '@type': 'Organization', name: 'DearPassengers.net', url: 'https://dearpassengers.net/', logo: { '@type': 'ImageObject', url: 'https://dearpassengers.net/images/logo.png' } },
   image: 'https://dearpassengers.net/images/og-image.png',
@@ -125,13 +125,13 @@ export default function DearPassengersXboxPage() {
               <h1>Dear Passengers Xbox:<br /><em>Release & Game Pass Status</em></h1>
               <p>
                 <strong>No Dear Passengers Xbox edition is announced.</strong> FLEXUS currently identifies a Windows PC
-                game on Steam with a Q1 2027 release window. Dear Passengers Xbox interest is measurable, but there is no
-                verified Xbox product, console date, price, preorder, Game Pass plan, cloud version, controller profile,
-                performance target, local co-op promise or crossplay announcement.
+                game on Steam with a Q1 2027 release window. There is no verified Dear Passengers Xbox
+                store listing, console date, price or preorder. FLEXUS has yet to announce Game Pass availability,
+                cloud gaming, controller support for Xbox, local co-op or crossplay.
               </p>
               <div className="hero-actions">
                 <a className="button" href={XBOX_SEARCH_URL} target="_blank" rel="noopener noreferrer">Check Xbox Store</a>
-                <Link className="button button-ghost" href="/dear-passengers-console/">Console parent →</Link>
+                <Link className="button button-ghost" href="/dear-passengers-console/">Compare consoles →</Link>
               </div>
               <div className="article-meta"><span>Published September 3, 2026</span><span>PC: confirmed</span><span>Xbox: not announced</span></div>
             </div>
@@ -148,7 +148,7 @@ export default function DearPassengersXboxPage() {
             </aside>
 
             <div className="article-prose prose">
-              <EditorialNote checked="December 27, 2026" note="Confirmed means a matching FLEXUS or platform-holder record. Not announced means neither cancelled nor secretly scheduled." />
+              <EditorialNote checked="December 31, 2026" note="Our December 27 store check found no matching Xbox listing. Look for a FLEXUS or Microsoft announcement naming a supported console." />
 
               <section id="answer">
                 <span className="kicker">DIRECT ANSWER</span>
@@ -165,11 +165,10 @@ export default function DearPassengersXboxPage() {
                   record, Dear Passengers Xbox remains a player request rather than a product commitment.
                 </p>
                 <p>
-                  This guide owns a narrower task than the <Link href="/dear-passengers-console/">console status page</Link>.
-                  That parent compares Sony, Microsoft and Nintendo, while Dear Passengers Xbox answers Microsoft-specific
-                  questions: Series X|S and Xbox One identity, Microsoft Store availability, Game Pass, cloud gaming,
-                  controller features, performance and network support. The <Link href="/dear-passengers-platforms/">platform map</Link>{' '}
-                  retains PC, mobile, VR, Mac and Linux coverage.
+                  If you see a Dear Passengers Xbox offer, check which devices it covers. A PC license alone
+                  does not let you install a game on Series X|S or Xbox One. Compare the{' '}
+                  <Link href="/dear-passengers-console/">console options</Link> or check the{' '}
+                  <Link href="/dear-passengers-platforms/">platform guide</Link> before choosing where to play.
                 </p>
               </section>
 
